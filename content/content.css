@@ -1,0 +1,15 @@
+/* CF Mode content stylesheet.
+   This file is intentionally minimal for Phase 1.
+   Future UI and hiding logic can be added here. */
+:root {
+  --cfmode-accent: #4f46e5;
+}
+
+/* Placeholder class for future page overlays and UI hooks. */
+.cfmode-placeholder {
+  display: none;
+}
+
+.cfmode-hidden {
+  display: none !important;
+}
