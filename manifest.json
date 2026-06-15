@@ -32,10 +32,19 @@
     "service_worker": "background/background.js"
   },
 
+  "web_accessible_resources": [
+    {
+      "resources": ["ratings/ratings.json"],
+      "matches": ["https://leetcode.com/*"]
+    }
+  ],
+
   "content_scripts": [
     {
       "matches": [
-        "https://leetcode.com/problems/*"
+        "https://leetcode.com/problems/*",
+        "https://leetcode.com/problemset*",
+        "https://leetcode.com/problem-list/*"
       ],
       "js": [
         "shared/settings.js",

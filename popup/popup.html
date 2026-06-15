@@ -1,52 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
+  <head>
     <title>CF Mode</title>
-    <link rel="stylesheet" href="popup.css">
-</head>
-<body>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
     <div class="container">
-        <h2>CF Mode</h2>
-        <p>Version 1.0.0</p>
+      <h2>CF Mode</h2>
+      <p>Version 1.0.0</p>
 
-        <hr>
+      <hr />
 
-        <h3>Settings</h3>
+      <h3>Settings</h3>
 
-        <form id="settingsForm" class="settings-form">
-            <label class="setting">
-                <input type="checkbox" data-setting-key="hideTopics">
-                <span>Hide Topics</span>
-            </label>
+      <form id="settingsForm" class="settings-form">
+        <label class="setting">
+          <input type="checkbox" data-setting-key="hideTopics" />
+          <span>Hide Topics</span>
+        </label>
 
-            <label class="setting">
-                <input type="checkbox" data-setting-key="hideHints">
-                <span>Hide Hints</span>
-            </label>
+        <label class="setting">
+          <input type="checkbox" data-setting-key="hideHints" />
+          <span>Hide Hints</span>
+        </label>
 
-            <label class="setting">
-                <input type="checkbox" data-setting-key="hideCompanies">
-                <span>Hide Companies</span>
-            </label>
+        <label class="setting">
+          <input type="checkbox" data-setting-key="hideCompanies" />
+          <span>Hide Companies</span>
+        </label>
 
-            <label class="setting">
-                <input type="checkbox" data-setting-key="replaceDifficulty">
-                <span>Replace Difficulty</span>
-            </label>
+        <label class="setting">
+          <input type="checkbox" data-setting-key="replaceDifficulty" />
+          <span>Replace Difficulty</span>
+        </label>
 
-            <label class="setting">
-                <input type="checkbox" data-setting-key="hideAcceptanceRate">
-                <span>Hide Acceptance Rate</span>
-            </label>
+        <label class="setting">
+          <input type="checkbox" data-setting-key="hideAcceptanceRate" />
+          <span>Hide Acceptance Rate</span>
+        </label>
 
-            <label class="setting">
-                <input type="checkbox" data-setting-key="blindMode">
-                <span>Blind Mode (Enable All)</span>
-            </label>
-        </form>
+        <label class="setting">
+          <input type="checkbox" data-setting-key="hideHardnessTag" />
+          <span>Hide Hardness Tag</span>
+        </label>
+      </form>
     </div>
 
     <script src="../shared/settings.js"></script>
     <script src="popup.js"></script>
-</body>
+  </body>
 </html>
