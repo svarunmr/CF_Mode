@@ -4,6 +4,7 @@
 
   const LOG_PREFIX = "[CF Mode]";
   const FEATURE_ATTRIBUTE = "data-cfmode-feature";
+  const HIDDEN_BY_ATTRIBUTE = "data-cfmode-hidden-by";
   const HIDDEN_CLASS = "cfmode-hidden";
   const PROBLEM_PATH_PATTERN = /^\/problems\/[^/]+/;
 
@@ -135,6 +136,117 @@
     return Array.from(rows);
   }
 
+  function getBestProblemLink(container) {
+    const links = Array.from(
+      container.querySelectorAll('a[href*="/problems/"]'),
+    );
+
+    return links.find((link) => {
+      const href = link.getAttribute("href") || link.href || "";
+      return (
+        link.textContent.trim().length > 0 &&
+        !href.includes("/solution") &&
+        !href.includes("/editorial")
+      );
+    }) || links[0] || null;
+  }
+
+  function findProblemContainerForElement(element) {
+    let candidate = element.parentElement;
+    let depth = 0;
+
+    while (candidate && candidate !== document.body && depth < 10) {
+      if (getBestProblemLink(candidate)) {
+        return candidate;
+      }
+
+      candidate = candidate.parentElement;
+      depth++;
+    }
+
+    return null;
+  }
+
+  function findPercentageElements(root) {
+    const elements = [];
+    const seen = new Set();
+    const walk = document.createTreeWalker(
+      root,
+      NodeFilter.SHOW_TEXT,
+      null,
+      false,
+    );
+    let node;
+
+    while ((node = walk.nextNode())) {
+      const text = node.nodeValue.trim();
+
+      if (!/^\d+(?:\.\d+)?\s*%$/.test(text)) {
+        continue;
+      }
+
+      const parent = node.parentElement;
+
+      if (parent && !seen.has(parent)) {
+        seen.add(parent);
+        elements.push(parent);
+      }
+    }
+
+    return elements;
+  }
+
+  function isSkippablePercentageElement(el) {
+    if (!isVisibleElement(el)) {
+      return true;
+    }
+
+    if (el.closest("button, a, nav, header, footer")) {
+      return true;
+    }
+
+    return false;
+  }
+
+  function getProblemLinkForElement(element) {
+    let candidate = element.parentElement;
+    let depth = 0;
+
+    while (candidate && candidate !== document.body && depth < 12) {
+      const links = Array.from(
+        candidate.querySelectorAll('a[href*="/problems/"]'),
+      ).filter((link) => {
+        const href = link.getAttribute("href") || link.href || "";
+        return (
+          link.textContent.trim().length > 0 &&
+          !href.includes("/solution") &&
+          !href.includes("/editorial")
+        );
+      });
+
+      if (links.length === 1) {
+        return links[0];
+      }
+
+      if (links.length > 1) {
+        const precedingLinks = links.filter((link) => {
+          return Boolean(link.compareDocumentPosition(element) & Node.DOCUMENT_POSITION_FOLLOWING);
+        });
+
+        if (precedingLinks.length > 0) {
+          return precedingLinks[precedingLinks.length - 1];
+        }
+
+        return links[0];
+      }
+
+      candidate = candidate.parentElement;
+      depth++;
+    }
+
+    return null;
+  }
+
   function log(message) {
     console.log(`${LOG_PREFIX} ${message}`);
   }
@@ -234,6 +346,7 @@
 
       let candidate = label;
       let depth = 0;
+      let foundAcceptanceValue = false;
 
       while (candidate && candidate !== document.body && depth < 5) {
         const candidateText = candidate.textContent.trim();
@@ -243,11 +356,16 @@
         const hasPercentValue = /\d+(?:\.\d+)?%/.test(candidateText);
 
         if (hasAcceptanceLabel && hasPercentValue) {
+          foundAcceptanceValue = true;
           break;
         }
 
         candidate = candidate.parentElement;
         depth++;
+      }
+
+      if (!foundAcceptanceValue) {
+        continue;
       }
 
       const target =
@@ -256,6 +374,43 @@
       if (!seen.has(target)) {
         seen.add(target);
         results.push(target);
+      }
+    }
+
+    if (isProblemsetPage()) {
+      const rows = findProblemsetRows();
+
+      rows.forEach((row) => {
+        const link = getBestProblemLink(row);
+
+        if (!link) {
+          return;
+        }
+
+        findPercentageElements(row).forEach((percentageEl) => {
+          if (!seen.has(percentageEl)) {
+            seen.add(percentageEl);
+            results.push(percentageEl);
+          }
+        });
+      });
+
+      findPercentageElements(document.body).forEach((percentageEl) => {
+        const link = getProblemLinkForElement(percentageEl);
+
+        if (link && !seen.has(percentageEl)) {
+          seen.add(percentageEl);
+          results.push(percentageEl);
+        }
+      });
+
+      if (results.length === 0) {
+        findPercentageElements(document.body).forEach((percentageEl) => {
+          if (!isSkippablePercentageElement(percentageEl) && !seen.has(percentageEl)) {
+            seen.add(percentageEl);
+            results.push(percentageEl);
+          }
+        });
       }
     }
 
@@ -297,10 +452,42 @@
     return true;
   }
 
+  function replaceDifficultyFromListingDifficultyElements() {
+    const difficultyElements = findDifficultyTextElements(document.body).filter((el) => {
+      const originalText = el.getAttribute("data-original-text");
+      const currentText = el.textContent.trim();
+      return ["Easy", "Medium", "Hard", "Med."].includes(originalText || currentText);
+    });
+    let appliedCount = 0;
+
+    console.log("[CF Debug] listing difficulty elements detected", difficultyElements.length);
+
+    difficultyElements.forEach((diffEl, index) => {
+      const link = getProblemLinkForElement(diffEl);
+      const slug = getProblemSlugFromLink(link);
+      const rating = getRatingForSlug(slug);
+
+      console.log("[CF Debug] listing row slug", slug);
+      console.log("[CF Debug] listing row rating", rating);
+
+      if (!slug || rating === null) {
+        console.log("[CF Debug] replacement skipped", `listing:${slug || index}`, "reason skipped:", "missing rating");
+        return;
+      }
+
+      if (applyDifficultyReplacement(diffEl, rating, `listing:${slug}`)) {
+        appliedCount++;
+      }
+    });
+
+    console.log("[CF Debug] listing replacements applied", appliedCount);
+  }
+
   // --- Feature Implementations ---
   function replaceDifficultyWithRating() {
     window.__cfDifficultyReplaceCount++;
     if (!ratingsMap) return; // Wait for ratings to load
+    restoreHardnessTag(false);
 
     if (isProblemsetPage()) {
       // 1. Identify virtualized rows dynamically without relying on brittle inner classes
@@ -422,6 +609,7 @@
           }
         }
       }
+      replaceDifficultyFromListingDifficultyElements();
       return;
     }
 
@@ -712,7 +900,10 @@
 
     // Only log if there's an actual unmanaged element to process to prevent observer loop spam
     const unmanagedCount = elements.filter(
-      (el) => !el.hasAttribute(FEATURE_ATTRIBUTE),
+      (el) => (
+        el.getAttribute(FEATURE_ATTRIBUTE) !== "hideAcceptanceRate" &&
+        el.getAttribute(HIDDEN_BY_ATTRIBUTE) !== "hideAcceptanceRate"
+      ),
     ).length;
 
     if (unmanagedCount > 0) {
@@ -732,7 +923,7 @@
 
   function restoreAcceptanceRate() {
     const elements = document.querySelectorAll(
-      `[${FEATURE_ATTRIBUTE}="hideAcceptanceRate"]`,
+      `[${FEATURE_ATTRIBUTE}="hideAcceptanceRate"], [${HIDDEN_BY_ATTRIBUTE}="hideAcceptanceRate"]`,
     );
     console.log("[CF Debug] feature deactivation", "hideAcceptanceRate");
     console.log(
@@ -743,6 +934,7 @@
     elements.forEach((el) => {
       el.classList.remove(HIDDEN_CLASS);
       el.removeAttribute(FEATURE_ATTRIBUTE);
+      el.removeAttribute(HIDDEN_BY_ATTRIBUTE);
       console.log(
         "[CF Debug] DOM elements restored",
         "hideAcceptanceRate",
@@ -754,21 +946,12 @@
 
   function hideHardnessTag() {
     // Hide all difficulty badge elements
-    // This finds both:
-    // 1. Original difficulty text (Easy, Medium, Hard, Med.) if replaceDifficulty is OFF
-    // 2. Elements marked by replaceDifficulty if replaceDifficulty is ON
+    // This hides original difficulty text only. Numeric ratings created by
+    // replaceDifficulty should remain visible.
 
     const elements = [];
 
-    // First, find elements marked by replaceDifficulty
-    const replacedElements = document.querySelectorAll(
-      `[${FEATURE_ATTRIBUTE}="replaceDifficulty"]`,
-    );
-    replacedElements.forEach((el) => {
-      elements.push(el);
-    });
-
-    // Then find unmanaged difficulty text elements
+    // Find unmanaged difficulty text elements
     const difficulties = ["Easy", "Medium", "Hard", "Med."];
     const walk = document.createTreeWalker(
       document.body,
@@ -792,24 +975,21 @@
     let hidCount = 0;
     elements.forEach((el) => {
       // Skip if already hidden by hideHardnessTag
-      if (el.getAttribute(FEATURE_ATTRIBUTE) === "hideHardnessTag") {
+      if (el.getAttribute(HIDDEN_BY_ATTRIBUTE) === "hideHardnessTag") {
         return;
       }
 
-      // For elements managed by replaceDifficulty, just hide them
-      if (el.getAttribute(FEATURE_ATTRIBUTE) === "replaceDifficulty") {
-        el.classList.add(HIDDEN_CLASS);
+      const currentFeature = el.getAttribute(FEATURE_ATTRIBUTE);
+
+      if (!currentFeature) {
         el.setAttribute(FEATURE_ATTRIBUTE, "hideHardnessTag");
-        hidCount++;
+      } else if (currentFeature !== "replaceDifficulty") {
         return;
       }
 
-      // For unmanaged difficulty elements, hide them
-      if (!el.hasAttribute(FEATURE_ATTRIBUTE)) {
-        if (hideElementForFeature(el, "hideHardnessTag")) {
-          hidCount++;
-        }
-      }
+      el.classList.add(HIDDEN_CLASS);
+      el.setAttribute(HIDDEN_BY_ATTRIBUTE, "hideHardnessTag");
+      hidCount++;
     });
 
     if (hidCount > 0) {
@@ -817,9 +997,9 @@
     }
   }
 
-  function restoreHardnessTag() {
+  function restoreHardnessTag(shouldSchedule = true) {
     const elements = document.querySelectorAll(
-      `[${FEATURE_ATTRIBUTE}="hideHardnessTag"]`,
+      `[${HIDDEN_BY_ATTRIBUTE}="hideHardnessTag"], [${FEATURE_ATTRIBUTE}="hideHardnessTag"]`,
     );
     console.log(
       "[CF Debug] restoreHardnessTag showing",
@@ -827,8 +1007,11 @@
       "elements",
     );
 
+    let restoredCount = 0;
+
     elements.forEach((el) => {
       el.classList.remove(HIDDEN_CLASS);
+      el.removeAttribute(HIDDEN_BY_ATTRIBUTE);
 
       // If this was originally a replaceDifficulty element, restore that attribute
       if (el.hasAttribute("data-original-text")) {
@@ -836,7 +1019,12 @@
       } else {
         el.removeAttribute(FEATURE_ATTRIBUTE);
       }
+      restoredCount++;
     });
+
+    if (shouldSchedule && restoredCount > 0 && currentSettings.replaceDifficulty) {
+      scheduleApplyFeatures();
+    }
   }
 
   // --- Feature Registry ---
@@ -891,6 +1079,16 @@
     }
 
     applyTimeout = setTimeout(onMutation, 150);
+  }
+
+  function scheduleListingRefresh() {
+    if (!isProblemsetPage()) {
+      return;
+    }
+
+    scheduleApplyFeatures();
+    setTimeout(scheduleApplyFeatures, 350);
+    setTimeout(scheduleApplyFeatures, 900);
   }
 
   function handleUrlChange() {
@@ -1048,6 +1246,9 @@
           patchHistoryMethod("pushState");
           patchHistoryMethod("replaceState");
           window.addEventListener("popstate", handleUrlChange);
+          document.addEventListener("click", scheduleListingRefresh, true);
+          document.addEventListener("change", scheduleListingRefresh, true);
+          document.addEventListener("input", scheduleListingRefresh, true);
 
           state.observer.observe(document.body, {
             childList: true,

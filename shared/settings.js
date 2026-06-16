@@ -5,7 +5,7 @@
     hideCompanies: true,
     replaceDifficulty: true,
     hideAcceptanceRate: true,
-    hideHardnessTag: true,
+    hideHardnessTag: false,
   });
 
   const SETTINGS_KEYS = Object.freeze(Object.keys(DEFAULT_SETTINGS));
