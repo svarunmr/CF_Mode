@@ -232,6 +232,10 @@
         return links[0];
       }
 
+      if (links.length > 10) {
+        return null; // Hit the main page layout or list container, stop searching
+      }
+
       if (links.length > 1) {
         const precedingLinks = links.filter((link) => {
           return Boolean(link.compareDocumentPosition(element) & Node.DOCUMENT_POSITION_FOLLOWING);
@@ -450,7 +454,10 @@
       console.log("[CF Debug] listing row rating", rating);
 
       if (!slug) {
-        console.log("[CF Debug] replacement skipped", `listing:${index}`, "reason skipped:", "missing slug");
+        console.log("[CF Debug] replacement skipped (missing slug), using '?'", `listing:${index}`);
+        if (applyDifficultyReplacement(diffEl, "?", `listing:unknown_${index}`)) {
+          appliedCount++;
+        }
         return;
       }
 
@@ -794,8 +801,9 @@
               `[CF Debug] main problem difficulty (no link found) | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
             );
           } else {
-            console.log(`[CF Debug] ignoring stray label | index: ${diffIndex}`);
-            return;
+            console.log(`[CF Debug] replacing stray label with ? | index: ${diffIndex}`);
+            effectiveSlug = "unknown";
+            effectiveRating = "?";
           }
         }
 
