@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if using build tools later)
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+
+# Packed extension
+*.crx
+*.pem
+*.zip
