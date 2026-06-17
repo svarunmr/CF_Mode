@@ -4,6 +4,16 @@
   const HIDDEN_BY_ATTRIBUTE = "data-cfmode-hidden-by";
   const HIDDEN_CLASS = "cfmode-hidden";
   const PROBLEM_PATH_PATTERN = /^\/problems\/[^/]+/;
+  const DIFFICULTY_LABELS = ["Easy", "Medium", "Hard", "Med.", "Med"];
+
+  function isProblemLink(link) {
+    const href = link.getAttribute("href") || link.href || "";
+    return (
+      link.textContent.trim().length > 0 &&
+      !href.includes("/solution") &&
+      !href.includes("/editorial")
+    );
+  }
 
   const state = {
     observer: null,
@@ -37,7 +47,7 @@
   }
 
   function findDifficultyTextElements(root) {
-    const difficulties = ["Easy", "Medium", "Hard", "Med.", "Med"];
+    const difficulties = DIFFICULTY_LABELS;
     const elements = [];
     const seen = new Set();
     
@@ -117,14 +127,7 @@
       return null;
     }
 
-    return links.find((link) => {
-      const href = link.getAttribute("href") || link.href || "";
-      return (
-        link.textContent.trim().length > 0 &&
-        !href.includes("/solution") &&
-        !href.includes("/editorial")
-      );
-    }) || links[0] || null;
+    return links.find((link) => isProblemLink(link)) || links[0] || null;
   }
 
 
@@ -180,14 +183,7 @@
     while (candidate && candidate !== document.body && depth < 25) {
       const allLinks = Array.from(candidate.querySelectorAll('a[href*="/problems/"]'));
 
-      const links = allLinks.filter((link) => {
-        const href = link.getAttribute("href") || link.href || "";
-        return (
-          link.textContent.trim().length > 0 &&
-          !href.includes("/solution") &&
-          !href.includes("/editorial")
-        );
-      });
+      const links = allLinks.filter((link) => isProblemLink(link));
 
       if (links.length === 1) {
         return links[0];
@@ -391,7 +387,7 @@
     const difficultyElements = findDifficultyTextElements(document.body).filter((el) => {
       const originalText = el.getAttribute("data-original-text");
       const currentText = el.textContent.trim();
-      return ["Easy", "Medium", "Hard", "Med.", "Med"].includes(originalText || currentText);
+      return DIFFICULTY_LABELS.includes(originalText || currentText);
     });
     let appliedCount = 0;
 
@@ -451,49 +447,9 @@
 
         // LeetCode rows might have solution links or other generic links.
         // The main problem link usually exactly matches /problems/slug/
-        let link = null;
-        for (const l of linksInRow) {
-          const href = l.getAttribute("href") || l.href || "";
-          const text = l.textContent.trim();
-          console.log(
-            `[CF Debug Row ${i}]   Link: href="${href}", text="${text}"`,
-          );
-
-          // Check if the link has text and does not contain /solution/ or /editorial/
-          if (
-            text.length > 0 &&
-            !href.includes("/solution") &&
-            !href.includes("/editorial")
-          ) {
-            link = l;
-            console.log(`[CF Debug Row ${i}]   ✓ Selected this link`);
-            break;
-          }
-        }
-
-        // Fallback to first text-containing link if none matched the strict criteria
-        if (!link) {
-          for (const l of linksInRow) {
-            if (l.textContent.trim().length > 0) {
-              link = l;
-              console.log(
-                `[CF Debug Row ${i}]   Selected first text-containing link (fallback)`,
-              );
-              break;
-            }
-          }
-        }
-
-        // Absolute fallback
-        if (!link && linksInRow.length > 0) {
-          link = linksInRow[0];
-          console.log(
-            `[CF Debug Row ${i}]   Selected first link (absolute fallback)`,
-          );
-        }
+        let link = linksInRow.find((l) => isProblemLink(l)) || linksInRow[0] || null;
 
         if (!link) {
-          console.log(`[CF Debug Row ${i}]   No link found, skipping row`);
           continue;
         }
 
@@ -562,7 +518,7 @@
       (el) => {
         const originalText = el.getAttribute("data-original-text");
         const currentText = el.textContent.trim();
-        return ["Easy", "Medium", "Hard", "Med."].includes(
+        return DIFFICULTY_LABELS.includes(
           originalText || currentText,
         );
       },
@@ -630,14 +586,7 @@
         if (currentParent) {
           const parentLinks = Array.from(
             currentParent.querySelectorAll('a[href*="/problems/"]'),
-          ).filter((link) => {
-            const href = link.getAttribute("href") || link.href || "";
-            return (
-              !href.includes("/solution") &&
-              !href.includes("/editorial") &&
-              link.textContent.trim().length > 0
-            );
-          });
+          ).filter((link) => isProblemLink(link));
 
           if (parentLinks.length > 0) {
             nearestLink = parentLinks[0];
@@ -655,14 +604,7 @@
           while (searchRoot && searchDepth < 6 && !nearestLink) {
             const allProblemLinks = Array.from(
               searchRoot.querySelectorAll('a[href*="/problems/"]'),
-            ).filter((link) => {
-              const href = link.getAttribute("href") || link.href || "";
-              return (
-                !href.includes("/solution") &&
-                !href.includes("/editorial") &&
-                link.textContent.trim().length > 0
-              );
-            });
+            ).filter((link) => isProblemLink(link));
 
             if (allProblemLinks.length > 0) {
               // Find links that appear before this difficulty element in DOM order
@@ -789,7 +731,7 @@
       .forEach((el) => {
         const originalText = el.getAttribute("data-original-text");
 
-        if (!["Easy", "Medium", "Hard", "Med."].includes(originalText)) {
+        if (!DIFFICULTY_LABELS.includes(originalText)) {
           return;
         }
 
@@ -901,7 +843,7 @@
     const elements = [];
 
     // Find unmanaged difficulty text elements
-    const difficulties = ["Easy", "Medium", "Hard", "Med."];
+    const difficulties = DIFFICULTY_LABELS;
     const walk = document.createTreeWalker(
       document.body,
       NodeFilter.SHOW_TEXT,
@@ -1175,7 +1117,7 @@
                     ? mutation.target.nodeValue.trim()
                     : "";
                   const isRelevantText =
-                    ["Easy", "Medium", "Hard", "Med.", "Acceptance"].some((t) =>
+                    [...DIFFICULTY_LABELS, "Acceptance"].some((t) =>
                       text.includes(t),
                     ) || /^\d+(?:\.\d+)?%$/.test(text);
 
