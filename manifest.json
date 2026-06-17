@@ -44,7 +44,10 @@
       "matches": [
         "https://leetcode.com/problems/*",
         "https://leetcode.com/problemset*",
-        "https://leetcode.com/problem-list/*"
+        "https://leetcode.com/problem-list/*",
+        "https://leetcode.com/study-plan/*",
+        "https://leetcode.com/tag/*",
+        "https://leetcode.com/company/*"
       ],
       "js": [
         "shared/settings.js",

@@ -65,30 +65,33 @@
   }
 
   function findDifficultyTextElements(root) {
-    const difficulties = ["Easy", "Medium", "Hard", "Med."];
+    const difficulties = ["Easy", "Medium", "Hard", "Med.", "Med"];
     const elements = [];
-    const walk = document.createTreeWalker(
-      root,
-      NodeFilter.SHOW_TEXT,
-      null,
-      false,
-    );
-    let node;
-
-    while ((node = walk.nextNode())) {
-      const text = node.nodeValue.trim();
-
-      if (!difficulties.includes(text)) {
-        continue;
+    const seen = new Set();
+    
+    // First, pick up elements we already replaced
+    const replacedElements = Array.from(root.querySelectorAll('[data-original-text]'));
+    replacedElements.forEach((el) => {
+      const originalText = el.getAttribute("data-original-text").trim();
+      if (difficulties.includes(originalText)) {
+        seen.add(el);
+        elements.push(el);
       }
+    });
 
-      const parent = node.parentElement;
-
-      if (parent) {
-        elements.push(parent);
+    const allElements = root.querySelectorAll('*');
+    for (const el of allElements) {
+      if (el.children.length > 5) continue; // Only check deep leaves
+      
+      const text = el.textContent.trim();
+      if (difficulties.includes(text)) {
+        if (!seen.has(el)) {
+          seen.add(el);
+          elements.push(el);
+        }
       }
     }
-
+    
     return elements;
   }
 
@@ -97,8 +100,7 @@
       return false;
     }
 
-    const rect = el.getBoundingClientRect();
-    return rect.width > 0 && rect.height > 0;
+    return true; // Bypass layout checks to prevent race conditions with React rendering
   }
 
   function findProblemsetRows() {
@@ -117,13 +119,18 @@
       let candidate = link.parentElement;
       let depth = 0;
 
-      while (candidate && candidate !== document.body && depth < 8) {
+      while (candidate && candidate !== document.body && depth < 25) {
         const problemLinks = candidate.querySelectorAll(
           'a[href*="/problems/"]',
         );
+
+        if (problemLinks.length > 5) {
+          break; // Stop searching if we hit a list container
+        }
+
         const difficultyElements = findDifficultyTextElements(candidate);
 
-        if (problemLinks.length === 1 && difficultyElements.length > 0) {
+        if (problemLinks.length >= 1 && difficultyElements.length >= 1) {
           rows.add(candidate);
           break;
         }
@@ -141,6 +148,10 @@
       container.querySelectorAll('a[href*="/problems/"]'),
     );
 
+    if (links.length === 0 || links.length > 5) {
+      return null;
+    }
+
     return links.find((link) => {
       const href = link.getAttribute("href") || link.href || "";
       return (
@@ -155,7 +166,7 @@
     let candidate = element.parentElement;
     let depth = 0;
 
-    while (candidate && candidate !== document.body && depth < 10) {
+    while (candidate && candidate !== document.body && depth < 25) {
       if (getBestProblemLink(candidate)) {
         return candidate;
       }
@@ -170,26 +181,19 @@
   function findPercentageElements(root) {
     const elements = [];
     const seen = new Set();
-    const walk = document.createTreeWalker(
-      root,
-      NodeFilter.SHOW_TEXT,
-      null,
-      false,
-    );
-    let node;
 
-    while ((node = walk.nextNode())) {
-      const text = node.nodeValue.trim();
+    const allElements = root.querySelectorAll('*');
+    for (const el of allElements) {
+      if (el.children.length > 5) continue; // Optimization: only check deep leaves
 
-      if (!/^\d+(?:\.\d+)?\s*%$/.test(text)) {
-        continue;
-      }
-
-      const parent = node.parentElement;
-
-      if (parent && !seen.has(parent)) {
-        seen.add(parent);
-        elements.push(parent);
+      // Remove all non-numeric characters to reliably extract percentage
+      // even if there's hidden text like `<span class="sr-only">Acceptance</span>`
+      const text = el.textContent.replace(/[^0-9.%]/g, '');
+      if (/^\d+(?:\.\d+)?%$/.test(text)) {
+        if (!seen.has(el)) {
+          seen.add(el);
+          elements.push(el);
+        }
       }
     }
 
@@ -201,7 +205,7 @@
       return true;
     }
 
-    if (el.closest("button, a, nav, header, footer")) {
+    if (el.closest("button, nav, header, footer")) {
       return true;
     }
 
@@ -212,10 +216,10 @@
     let candidate = element.parentElement;
     let depth = 0;
 
-    while (candidate && candidate !== document.body && depth < 12) {
-      const links = Array.from(
-        candidate.querySelectorAll('a[href*="/problems/"]'),
-      ).filter((link) => {
+    while (candidate && candidate !== document.body && depth < 25) {
+      const allLinks = Array.from(candidate.querySelectorAll('a[href*="/problems/"]'));
+
+      const links = allLinks.filter((link) => {
         const href = link.getAttribute("href") || link.href || "";
         return (
           link.textContent.trim().length > 0 &&
@@ -256,8 +260,7 @@
   }
 
   function isProblemsetPage() {
-    // Matches /problemset/*, /problem-list/*, and other listing pages
-    return /^\/problemset|^\/problem-list/.test(location.pathname);
+    return /^\/(problemset|problem-list|study-plan|tag|company)/.test(window.location.pathname);
   }
 
   // --- Core Utilities ---
@@ -303,6 +306,9 @@
 
     el.setAttribute(FEATURE_ATTRIBUTE, featureName);
     el.classList.add(HIDDEN_CLASS);
+    el.style.setProperty("display", "none", "important");
+    el.style.setProperty("visibility", "hidden", "important");
+    el.style.setProperty("opacity", "0", "important");
     console.log(
       "[CF Debug] DOM elements modified",
       featureName,
@@ -318,6 +324,9 @@
     elements.forEach((el) => {
       el.classList.remove(HIDDEN_CLASS);
       el.removeAttribute(FEATURE_ATTRIBUTE);
+      el.style.removeProperty("display");
+      el.style.removeProperty("visibility");
+      el.style.removeProperty("opacity");
     });
   }
 
@@ -377,42 +386,12 @@
       }
     }
 
-    if (isProblemsetPage()) {
-      const rows = findProblemsetRows();
-
-      rows.forEach((row) => {
-        const link = getBestProblemLink(row);
-
-        if (!link) {
-          return;
-        }
-
-        findPercentageElements(row).forEach((percentageEl) => {
-          if (!seen.has(percentageEl)) {
-            seen.add(percentageEl);
-            results.push(percentageEl);
-          }
-        });
-      });
-
-      findPercentageElements(document.body).forEach((percentageEl) => {
-        const link = getProblemLinkForElement(percentageEl);
-
-        if (link && !seen.has(percentageEl)) {
-          seen.add(percentageEl);
-          results.push(percentageEl);
-        }
-      });
-
-      if (results.length === 0) {
-        findPercentageElements(document.body).forEach((percentageEl) => {
-          if (!isSkippablePercentageElement(percentageEl) && !seen.has(percentageEl)) {
-            seen.add(percentageEl);
-            results.push(percentageEl);
-          }
-        });
+    findPercentageElements(document.body).forEach((percentageEl) => {
+      if (!isSkippablePercentageElement(percentageEl) && !seen.has(percentageEl)) {
+        seen.add(percentageEl);
+        results.push(percentageEl);
       }
-    }
+    });
 
     return results;
   }
@@ -456,7 +435,7 @@
     const difficultyElements = findDifficultyTextElements(document.body).filter((el) => {
       const originalText = el.getAttribute("data-original-text");
       const currentText = el.textContent.trim();
-      return ["Easy", "Medium", "Hard", "Med."].includes(originalText || currentText);
+      return ["Easy", "Medium", "Hard", "Med.", "Med"].includes(originalText || currentText);
     });
     let appliedCount = 0;
 
@@ -764,8 +743,8 @@
           );
         }
 
-        let effectiveSlug = slug;
-        let effectiveRating = rating;
+        let effectiveSlug = null;
+        let effectiveRating = null;
 
         // If we found an associated link, extract slug and rating from IT (not from page)
         if (nearestLink) {
@@ -781,36 +760,42 @@
               `[CF Debug LINK SEARCH] linkedSlug ${linkedSlug} != pageSlug ${slug}, getRatingForSlug returned: ${linkedRating}`,
             );
 
-            if (linkedRating !== null) {
-              effectiveSlug = linkedSlug;
-              effectiveRating = linkedRating;
-              relatedProblemsProcessed++;
+            effectiveSlug = linkedSlug;
+            effectiveRating = linkedRating !== null ? linkedRating : "?";
+            relatedProblemsProcessed++;
 
-              console.log(
-                `[CF Debug] related problem found | index: ${diffIndex} | row slug: ${linkedSlug} | row rating: ${linkedRating} | page slug: ${slug} | page rating: ${rating}`,
-              );
-            } else {
-              console.log(
-                `[CF Debug LINK SEARCH] getRatingForSlug returned null for ${linkedSlug}, using page rating as fallback`,
-              );
-            }
+            console.log(
+              `[CF Debug] related problem found | index: ${diffIndex} | row slug: ${linkedSlug} | row rating: ${linkedRating} | page slug: ${slug} | page rating: ${rating}`,
+            );
           } else if (linkedSlug === slug) {
             // This difficulty belongs to the main problem
+            effectiveSlug = slug;
+            effectiveRating = rating;
             mainProblemDifficultyElements.push(diffEl);
             console.log(
               `[CF Debug] main problem difficulty | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
             );
           } else {
+            // Found a link, but couldn't parse slug. It's a row, but unknown.
+            effectiveSlug = "unknown";
+            effectiveRating = "?";
             console.log(
-              `[CF Debug LINK SEARCH] linkedSlug is ${linkedSlug}, using page rating`,
+              `[CF Debug LINK SEARCH] linkedSlug is null, cannot parse slug`,
             );
           }
         } else {
           // No link found - assume this is for the main problem
-          mainProblemDifficultyElements.push(diffEl);
-          console.log(
-            `[CF Debug] main problem difficulty (no link found) | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
-          );
+          if (mainProblemDifficultyElements.length === 0) {
+            effectiveSlug = slug;
+            effectiveRating = rating;
+            mainProblemDifficultyElements.push(diffEl);
+            console.log(
+              `[CF Debug] main problem difficulty (no link found) | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
+            );
+          } else {
+            console.log(`[CF Debug] ignoring stray label | index: ${diffIndex}`);
+            return;
+          }
         }
 
         // === DIAGNOSTIC LOGGING ===
@@ -935,6 +920,9 @@
       el.classList.remove(HIDDEN_CLASS);
       el.removeAttribute(FEATURE_ATTRIBUTE);
       el.removeAttribute(HIDDEN_BY_ATTRIBUTE);
+      el.style.removeProperty("display");
+      el.style.removeProperty("visibility");
+      el.style.removeProperty("opacity");
       console.log(
         "[CF Debug] DOM elements restored",
         "hideAcceptanceRate",
