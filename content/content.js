@@ -1,12 +1,14 @@
 (() => {
+
   const LOG_PREFIX = "[CF Mode]";
   const FEATURE_ATTRIBUTE = "data-cfmode-feature";
   const HIDDEN_BY_ATTRIBUTE = "data-cfmode-hidden-by";
   const HIDDEN_CLASS = "cfmode-hidden";
   const PROBLEM_PATH_PATTERN = /^\/problems\/[^/]+/;
-  const DIFFICULTY_LABELS = ["Easy", "Medium", "Hard", "Med.", "Med"];
+  
+  const DIFFICULTIES = ["Easy", "Medium", "Hard", "Med.", "Med"];
 
-  function isProblemLink(link) {
+  function isValidProblemLink(link) {
     const href = link.getAttribute("href") || link.href || "";
     return (
       link.textContent.trim().length > 0 &&
@@ -40,6 +42,8 @@
     return rating === 0 || rating ? rating : null;
   }
 
+
+
   function getProblemSlugFromLink(link) {
     const href = link?.getAttribute("href") || link?.href || "";
     const match = href.match(/\/problems\/([^/?#]+)/);
@@ -47,7 +51,6 @@
   }
 
   function findDifficultyTextElements(root) {
-    const difficulties = DIFFICULTY_LABELS;
     const elements = [];
     const seen = new Set();
     
@@ -55,7 +58,7 @@
     const replacedElements = Array.from(root.querySelectorAll('[data-original-text]'));
     replacedElements.forEach((el) => {
       const originalText = el.getAttribute("data-original-text").trim();
-      if (difficulties.includes(originalText)) {
+      if (DIFFICULTIES.includes(originalText)) {
         seen.add(el);
         elements.push(el);
       }
@@ -66,7 +69,7 @@
       if (el.children.length > 5) continue; // Only check deep leaves
       
       const text = el.textContent.trim();
-      if (difficulties.includes(text)) {
+      if (DIFFICULTIES.includes(text)) {
         if (!seen.has(el)) {
           seen.add(el);
           elements.push(el);
@@ -77,6 +80,9 @@
     return elements;
   }
 
+  function isVisibleElement(el) {
+    return true; // Bypass layout checks to prevent race conditions with React rendering
+  }
 
   function findProblemsetRows() {
     const roleRows = Array.from(document.querySelectorAll('div[role="row"]'));
@@ -127,8 +133,9 @@
       return null;
     }
 
-    return links.find((link) => isProblemLink(link)) || links[0] || null;
+    return links.find(isValidProblemLink) || links[0] || null;
   }
+
 
 
   function findPercentageElements(root) {
@@ -154,7 +161,7 @@
   }
 
   function isSkippablePercentageElement(el) {
-    if (!(el instanceof HTMLElement)) {
+    if (!isVisibleElement(el)) {
       return true;
     }
 
@@ -183,7 +190,7 @@
     while (candidate && candidate !== document.body && depth < 25) {
       const allLinks = Array.from(candidate.querySelectorAll('a[href*="/problems/"]'));
 
-      const links = allLinks.filter((link) => isProblemLink(link));
+      const links = allLinks.filter(isValidProblemLink);
 
       if (links.length === 1) {
         return links[0];
@@ -207,6 +214,9 @@
 
     return null;
   }
+
+
+
   function isProblemPage() {
     return PROBLEM_PATH_PATTERN.test(location.pathname);
   }
@@ -261,11 +271,6 @@
     el.style.setProperty("display", "none", "important");
     el.style.setProperty("visibility", "hidden", "important");
     el.style.setProperty("opacity", "0", "important");
-    console.log(
-      "[CF Debug] DOM elements modified",
-      featureName,
-      el.textContent.trim(),
-    );
     return true;
   }
 
@@ -349,25 +354,13 @@
   }
 
   function applyDifficultyReplacement(el, rating, context) {
-    if (!(el instanceof HTMLElement)) {
-      console.log(
-        "[CF Debug] replacement skipped",
-        context,
-        "reason skipped:",
-        "element not visible",
-      );
+    if (!isVisibleElement(el)) {
       return false;
     }
 
     const currentFeature = el.getAttribute(FEATURE_ATTRIBUTE);
 
     if (currentFeature && currentFeature !== "replaceDifficulty") {
-      console.log(
-        "[CF Debug] replacement skipped",
-        context,
-        "reason skipped:",
-        `owned by ${currentFeature}`,
-      );
       return false;
     }
 
@@ -379,7 +372,6 @@
     // Store the context (which problem this rating belongs to) for later reference
     el.setAttribute("data-problem-context", context);
     el.textContent = rating;
-    console.log("[CF Debug] replacement applied", context, "rating:", rating);
     return true;
   }
 
@@ -387,22 +379,18 @@
     const difficultyElements = findDifficultyTextElements(document.body).filter((el) => {
       const originalText = el.getAttribute("data-original-text");
       const currentText = el.textContent.trim();
-      return DIFFICULTY_LABELS.includes(originalText || currentText);
+      return DIFFICULTIES.includes(originalText || currentText);
     });
     let appliedCount = 0;
 
-    console.log("[CF Debug] listing difficulty elements detected", difficultyElements.length);
 
     difficultyElements.forEach((diffEl, index) => {
       const link = getProblemLinkForElement(diffEl);
       const slug = getProblemSlugFromLink(link);
       const rating = getRatingForSlug(slug);
 
-      console.log("[CF Debug] listing row slug", slug);
-      console.log("[CF Debug] listing row rating", rating);
 
       if (!slug) {
-        console.log("[CF Debug] replacement skipped (missing slug), using '?'", `listing:${index}`);
         if (applyDifficultyReplacement(diffEl, "?", `listing:unknown_${index}`)) {
           appliedCount++;
         }
@@ -416,12 +404,10 @@
       }
     });
 
-    console.log("[CF Debug] listing replacements applied", appliedCount);
   }
 
   // --- Feature Implementations ---
   function replaceDifficultyWithRating() {
-    window.__cfDifficultyReplaceCount++;
     if (!ratingsMap) return; // Wait for ratings to load
     restoreHardnessTag(false);
 
@@ -429,7 +415,6 @@
       // 1. Identify virtualized rows dynamically without relying on brittle inner classes
       const rows = findProblemsetRows();
 
-      console.log(`[CF Debug] Found ${rows.length} problemset rows`);
 
       let visibleCount = 0;
 
@@ -441,13 +426,31 @@
           row.querySelectorAll('a[href*="/problems/"]'),
         );
 
-        console.log(
-          `[CF Debug Row ${i}] Found ${linksInRow.length} links in row`,
-        );
 
         // LeetCode rows might have solution links or other generic links.
         // The main problem link usually exactly matches /problems/slug/
-        let link = linksInRow.find((l) => isProblemLink(l)) || linksInRow[0] || null;
+        let link = null;
+        for (const l of linksInRow) {
+          if (isValidProblemLink(l)) {
+            link = l;
+            break;
+          }
+        }
+
+        // Fallback to first text-containing link if none matched the strict criteria
+        if (!link) {
+          for (const l of linksInRow) {
+            if (l.textContent.trim().length > 0) {
+              link = l;
+              break;
+            }
+          }
+        }
+
+        // Absolute fallback
+        if (!link && linksInRow.length > 0) {
+          link = linksInRow[0];
+        }
 
         if (!link) {
           continue;
@@ -457,9 +460,6 @@
         const rowSlug = getProblemSlugFromLink(link);
         const rowRating = getRatingForSlug(rowSlug);
 
-        console.log(
-          `[CF Debug Row ${i}] href="${href}" -> slug="${rowSlug}" -> rating=${rowRating}`,
-        );
 
         if (rowSlug) {
           const displayRating = rowRating !== null ? rowRating : "?";
@@ -473,26 +473,19 @@
 
           if (unmanagedCount > 0) {
             if (isVisibleElement(row) && visibleCount < 20) {
-              console.log(`[CF Debug] row ${i}`);
               // Provide snippet of the row HTML
               const snippet = row.outerHTML
                 ? row.outerHTML.substring(0, 200)
                 : "";
-              console.log(`row HTML snippet: ${snippet}...`);
 
               const allLinksInfo = linksInRow.map((l) => {
                 const h = l.getAttribute("href") || l.href || "";
                 const t = l.textContent.trim();
                 return `[href: ${h}, text: "${t}"]`;
               });
-              console.log(`all problem links: ${allLinksInfo.join(", ")}`);
 
-              console.log(`chosen link: ${link.textContent.trim()}`);
               console.log(`chosen href: ${href}`);
-              console.log(`extracted slug: ${rowSlug}`);
-              console.log(`rating: ${rowRating}`);
 
-              console.log(`${rowSlug} -> ${rowRating}`);
               visibleCount++;
             }
 
@@ -518,7 +511,7 @@
       (el) => {
         const originalText = el.getAttribute("data-original-text");
         const currentText = el.textContent.trim();
-        return DIFFICULTY_LABELS.includes(
+        return DIFFICULTIES.includes(
           originalText || currentText,
         );
       },
@@ -533,15 +526,7 @@
       state.lastLoggedProblemSlug !== slug ||
       unmanagedDifficulties.length > 0
     ) {
-      console.log("[CF Debug] page URL:", location.href);
-      console.log("[CF Debug] slug:", slug);
-      console.log("[CF Debug] lookup key:", slug);
-      console.log("[CF Debug] rating value:", rating);
-      console.log(
-        "[CF Debug] whether value came from cache:",
-        ratingsMap !== null,
-      );
-      console.log("[CF Debug] whether value came from fallback:", false); // We don't have a fallback mechanism right now, it returns null
+ // We don't have a fallback mechanism right now, it returns null
       state.lastLoggedProblemSlug = slug;
     }
 
@@ -570,10 +555,6 @@
     let relatedProblemsProcessed = 0;
 
     if (unmanagedDifficulties.length > 0) {
-      console.log(
-        `[CF Debug] problem page: processing ${unmanagedDifficulties.length} unmanaged difficulty elements`,
-      );
-      console.log(`[CF Debug] page slug: ${slug}, page rating: ${rating}`);
 
       // For each unmanaged difficulty element, find its associated problem link
       unmanagedDifficulties.forEach((diffEl, diffIndex) => {
@@ -586,13 +567,10 @@
         if (currentParent) {
           const parentLinks = Array.from(
             currentParent.querySelectorAll('a[href*="/problems/"]'),
-          ).filter((link) => isProblemLink(link));
+          ).filter(isValidProblemLink);
 
           if (parentLinks.length > 0) {
             nearestLink = parentLinks[0];
-            console.log(
-              `[CF Debug LINK SEARCH] Found link in immediate parent: ${nearestLink.href} for diffEl ${diffIndex}`,
-            );
           }
         }
 
@@ -604,7 +582,7 @@
           while (searchRoot && searchDepth < 6 && !nearestLink) {
             const allProblemLinks = Array.from(
               searchRoot.querySelectorAll('a[href*="/problems/"]'),
-            ).filter((link) => isProblemLink(link));
+            ).filter(isValidProblemLink);
 
             if (allProblemLinks.length > 0) {
               // Find links that appear before this difficulty element in DOM order
@@ -622,15 +600,9 @@
               // If we found links before the difficulty, take the LAST one (closest to difficulty)
               if (linksBeforeDiffEl.length > 0) {
                 nearestLink = linksBeforeDiffEl[linksBeforeDiffEl.length - 1];
-                console.log(
-                  `[CF Debug LINK SEARCH] Found link before diffEl at depth ${searchDepth}: ${nearestLink.href} for diffEl ${diffIndex}`,
-                );
               } else if (allProblemLinks.length > 0) {
                 // Fallback: if no link before, take the first one
                 nearestLink = allProblemLinks[0];
-                console.log(
-                  `[CF Debug LINK SEARCH] Found link (fallback) at depth ${searchDepth}: ${nearestLink.href} for diffEl ${diffIndex}`,
-                );
               }
             }
 
@@ -640,9 +612,6 @@
         }
 
         if (!nearestLink) {
-          console.log(
-            `[CF Debug LINK SEARCH] No link found for diffEl ${diffIndex}`,
-          );
         }
 
         let effectiveSlug = null;
@@ -651,39 +620,24 @@
         // If we found an associated link, extract slug and rating from IT (not from page)
         if (nearestLink) {
           const linkedSlug = getProblemSlugFromLink(nearestLink);
-          console.log(
-            `[CF Debug LINK SEARCH] nearestLink href: ${nearestLink.href}, extracted linkedSlug: ${linkedSlug}`,
-          );
 
           if (linkedSlug && linkedSlug !== slug) {
             // This is a related problem (different slug)
             const linkedRating = getRatingForSlug(linkedSlug);
-            console.log(
-              `[CF Debug LINK SEARCH] linkedSlug ${linkedSlug} != pageSlug ${slug}, getRatingForSlug returned: ${linkedRating}`,
-            );
 
             effectiveSlug = linkedSlug;
             effectiveRating = linkedRating !== null ? linkedRating : "?";
             relatedProblemsProcessed++;
 
-            console.log(
-              `[CF Debug] related problem found | index: ${diffIndex} | row slug: ${linkedSlug} | row rating: ${linkedRating} | page slug: ${slug} | page rating: ${rating}`,
-            );
           } else if (linkedSlug === slug) {
             // This difficulty belongs to the main problem
             effectiveSlug = slug;
             effectiveRating = pageDisplayRating;
             mainProblemDifficultyElements.push(diffEl);
-            console.log(
-              `[CF Debug] main problem difficulty | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
-            );
           } else {
             // Found a link, but couldn't parse slug. It's a row, but unknown.
             effectiveSlug = "unknown";
             effectiveRating = "?";
-            console.log(
-              `[CF Debug LINK SEARCH] linkedSlug is null, cannot parse slug`,
-            );
           }
         } else {
           // No link found - assume this is for the main problem
@@ -691,11 +645,7 @@
             effectiveSlug = slug;
             effectiveRating = pageDisplayRating;
             mainProblemDifficultyElements.push(diffEl);
-            console.log(
-              `[CF Debug] main problem difficulty (no link found) | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
-            );
           } else {
-            console.log(`[CF Debug] replacing stray label with ? | index: ${diffIndex}`);
             effectiveSlug = "unknown";
             effectiveRating = "?";
           }
@@ -705,9 +655,6 @@
         const rowHref = nearestLink
           ? nearestLink.getAttribute("href") || nearestLink.href || ""
           : "NO_LINK";
-        console.log(
-          `[CF Debug ROW] pageSlug: ${slug}, pageRating: ${rating}, rowIndex: ${diffIndex}, rowHref: ${rowHref}, rowSlug: ${effectiveSlug}, rowRating: ${effectiveRating}`,
-        );
 
         // Apply the CORRECT rating for this specific element
         applyDifficultyReplacement(
@@ -718,9 +665,6 @@
       });
 
       if (relatedProblemsProcessed > 0) {
-        console.log(
-          `[CF Debug] processed ${relatedProblemsProcessed} related problems individually`,
-        );
       }
     }
 
@@ -731,7 +675,7 @@
       .forEach((el) => {
         const originalText = el.getAttribute("data-original-text");
 
-        if (!DIFFICULTY_LABELS.includes(originalText)) {
+        if (!DIFFICULTIES.includes(originalText)) {
           return;
         }
 
@@ -795,15 +739,9 @@
     ).length;
 
     if (unmanagedCount > 0) {
-      console.log("[CF Debug] feature activation", "hideAcceptanceRate");
-      console.log(
-        "[CF Debug] hideAcceptanceRate detected unmanaged elements",
-        unmanagedCount,
-      );
 
       elements.forEach((el) => {
         if (hideElementForFeature(el, "hideAcceptanceRate")) {
-          console.log("[CF Debug] acceptance hidden", el.textContent.trim());
         }
       });
     }
@@ -813,11 +751,6 @@
     const elements = document.querySelectorAll(
       `[${FEATURE_ATTRIBUTE}="hideAcceptanceRate"], [${HIDDEN_BY_ATTRIBUTE}="hideAcceptanceRate"]`,
     );
-    console.log("[CF Debug] feature deactivation", "hideAcceptanceRate");
-    console.log(
-      "[CF Debug] hideAcceptanceRate elements to restore",
-      elements.length,
-    );
 
     elements.forEach((el) => {
       el.classList.remove(HIDDEN_CLASS);
@@ -826,12 +759,6 @@
       el.style.removeProperty("display");
       el.style.removeProperty("visibility");
       el.style.removeProperty("opacity");
-      console.log(
-        "[CF Debug] DOM elements restored",
-        "hideAcceptanceRate",
-        el.textContent.trim(),
-      );
-      console.log("[CF Debug] acceptance restored", el.textContent.trim());
     });
   }
 
@@ -843,7 +770,6 @@
     const elements = [];
 
     // Find unmanaged difficulty text elements
-    const difficulties = DIFFICULTY_LABELS;
     const walk = document.createTreeWalker(
       document.body,
       NodeFilter.SHOW_TEXT,
@@ -854,7 +780,7 @@
 
     while ((node = walk.nextNode())) {
       const text = node.nodeValue.trim();
-      if (difficulties.includes(text)) {
+      if (DIFFICULTIES.includes(text)) {
         const parent = node.parentElement;
         if (parent && !elements.includes(parent)) {
           elements.push(parent);
@@ -884,18 +810,12 @@
     });
 
     if (hidCount > 0) {
-      console.log("[CF Debug] hideHardnessTag hid", hidCount, "elements");
     }
   }
 
   function restoreHardnessTag(shouldSchedule = true) {
     const elements = document.querySelectorAll(
       `[${HIDDEN_BY_ATTRIBUTE}="hideHardnessTag"], [${FEATURE_ATTRIBUTE}="hideHardnessTag"]`,
-    );
-    console.log(
-      "[CF Debug] restoreHardnessTag showing",
-      elements.length,
-      "elements",
     );
 
     let restoredCount = 0;
@@ -953,7 +873,6 @@
   let applyTimeout = null;
 
   function applyFeatures() {
-    window.__cfApplyFeaturesCount++;
     if (!isProblemPage() && !isProblemsetPage()) return;
     featureRegistry.forEach((feature) => {
       if (currentSettings[feature.settingKey]) {
@@ -987,7 +906,6 @@
       return;
     }
 
-    console.log("[CF Debug] page URL", location.href);
     state.lastUrl = location.href;
     scheduleApplyFeatures();
   }
@@ -1014,7 +932,6 @@
       const url = chrome.runtime.getURL("ratings/ratings.json");
       const response = await fetch(url);
       ratingsMap = await response.json();
-      console.log("[CF Mode Debug] Ratings loaded successfully.");
     } catch (e) {
       console.error("[CF Mode] Failed to load ratings.json", e);
       ratingsMap = {};
@@ -1033,16 +950,12 @@
         const defaults = window.CFModeSettings.DEFAULT_SETTINGS;
 
         chrome.storage.sync.get(defaults, (settings) => {
-          console.log("[CF Mode Debug] Storage loaded:", settings);
           currentSettings = {
             ...window.CFModeSettings.DEFAULT_SETTINGS,
             ...settings,
           };
-          console.log("[CF Mode Debug] Effective settings:", currentSettings);
 
           state.observer = new MutationObserver((mutations) => {
-            window.__cfObserverCount++;
-
             let shouldTrigger = false;
 
             if (state.lastUrl !== location.href) {
@@ -1062,9 +975,6 @@
                   targetEl.closest(`[${FEATURE_ATTRIBUTE}]`);
 
                 // Log the mutation specifics as requested
-                console.log(
-                  `[CF Debug] observer event | type: ${mutation.type} | target: ${targetEl ? targetEl.tagName : "unknown"} | attr: ${mutation.attributeName || "none"} | CF managed: ${!!isManaged}`,
-                );
 
                 // Ignore mutations on nodes managed by CF Mode
                 if (isManaged) {
@@ -1117,7 +1027,7 @@
                     ? mutation.target.nodeValue.trim()
                     : "";
                   const isRelevantText =
-                    [...DIFFICULTY_LABELS, "Acceptance"].some((t) =>
+                    [...DIFFICULTIES, "Acceptance"].some((t) =>
                       text.includes(t),
                     ) || /^\d+(?:\.\d+)?%$/.test(text);
 
@@ -1159,11 +1069,8 @@
               hideCompanies: true,
               replaceDifficulty: true,
               hideAcceptanceRate: true,
+              hideHardnessTag: false,
             };
-        console.log(
-          "[CF Mode Debug] Using fallback settings:",
-          currentSettings,
-        );
         applyFeatures();
       }
     })
@@ -1178,6 +1085,7 @@
             hideCompanies: true,
             replaceDifficulty: true,
             hideAcceptanceRate: true,
+            hideHardnessTag: false,
           };
       applyFeatures();
     });
@@ -1185,7 +1093,6 @@
   chrome.storage.onChanged.addListener((changes, area) => {
     if (area === "sync") {
       for (let [key, { newValue }] of Object.entries(changes)) {
-        console.log("[CF Debug] setting value changed", key, newValue);
         currentSettings[key] = newValue;
       }
       applyFeatures();
