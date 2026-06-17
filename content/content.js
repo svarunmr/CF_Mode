@@ -449,12 +449,14 @@
       console.log("[CF Debug] listing row slug", slug);
       console.log("[CF Debug] listing row rating", rating);
 
-      if (!slug || rating === null) {
-        console.log("[CF Debug] replacement skipped", `listing:${slug || index}`, "reason skipped:", "missing rating");
+      if (!slug) {
+        console.log("[CF Debug] replacement skipped", `listing:${index}`, "reason skipped:", "missing slug");
         return;
       }
 
-      if (applyDifficultyReplacement(diffEl, rating, `listing:${slug}`)) {
+      const displayRating = rating !== null ? rating : "?";
+
+      if (applyDifficultyReplacement(diffEl, displayRating, `listing:${slug}`)) {
         appliedCount++;
       }
     });
@@ -544,7 +546,8 @@
           `[CF Debug Row ${i}] href="${href}" -> slug="${rowSlug}" -> rating=${rowRating}`,
         );
 
-        if (rowSlug && rowRating !== null) {
+        if (rowSlug) {
+          const displayRating = rowRating !== null ? rowRating : "?";
           // 3. Robustly find the difficulty element using exact text matching via TreeWalker
           const difficultyElements = findDifficultyTextElements(row);
 
@@ -581,7 +584,7 @@
             difficultyElements.forEach((diffEl) => {
               applyDifficultyReplacement(
                 diffEl,
-                rowRating,
+                displayRating,
                 `problemset:${rowSlug}`,
               );
             });
@@ -633,9 +636,7 @@
 
     state.lastProblemSlug = slug;
 
-    if (!rating) {
-      return;
-    }
+    const pageDisplayRating = rating !== null ? rating : "?";
 
     // --- PROBLEM PAGE PROCESSING ---
     // Key Fix: Do not reuse page rating for every element.
@@ -770,7 +771,7 @@
           } else if (linkedSlug === slug) {
             // This difficulty belongs to the main problem
             effectiveSlug = slug;
-            effectiveRating = rating;
+            effectiveRating = pageDisplayRating;
             mainProblemDifficultyElements.push(diffEl);
             console.log(
               `[CF Debug] main problem difficulty | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
@@ -787,7 +788,7 @@
           // No link found - assume this is for the main problem
           if (mainProblemDifficultyElements.length === 0) {
             effectiveSlug = slug;
-            effectiveRating = rating;
+            effectiveRating = pageDisplayRating;
             mainProblemDifficultyElements.push(diffEl);
             console.log(
               `[CF Debug] main problem difficulty (no link found) | index: ${diffIndex} | slug: ${slug} | rating: ${rating}`,
