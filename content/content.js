@@ -213,6 +213,17 @@
   }
 
   function getProblemLinkForElement(element) {
+    // Heuristic to detect sidebar progress cards: they display fractions like 63/97
+    let checkParent = element.parentElement;
+    let checkDepth = 0;
+    while (checkParent && checkDepth < 3) {
+      if (/\d+\/\d+/.test(checkParent.textContent)) {
+        return null; // This is a progress metric, not a problem list row
+      }
+      checkParent = checkParent.parentElement;
+      checkDepth++;
+    }
+
     let candidate = element.parentElement;
     let depth = 0;
 
@@ -230,10 +241,6 @@
 
       if (links.length === 1) {
         return links[0];
-      }
-
-      if (links.length > 10) {
-        return null; // Hit the main page layout or list container, stop searching
       }
 
       if (links.length > 1) {
