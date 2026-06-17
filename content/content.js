@@ -1,33 +1,9 @@
 (() => {
-  console.log("=== CF MODE BUILD 001 ===");
-  console.log("Loaded:", location.href);
-
   const LOG_PREFIX = "[CF Mode]";
   const FEATURE_ATTRIBUTE = "data-cfmode-feature";
   const HIDDEN_BY_ATTRIBUTE = "data-cfmode-hidden-by";
   const HIDDEN_CLASS = "cfmode-hidden";
   const PROBLEM_PATH_PATTERN = /^\/problems\/[^/]+/;
-
-  window.__cfObserverCount = 0;
-  window.__cfApplyFeaturesCount = 0;
-  window.__cfDifficultyReplaceCount = 0;
-
-  setTimeout(() => {
-    const managedNodes = document.querySelectorAll(
-      `[${FEATURE_ATTRIBUTE}="replaceDifficulty"]`,
-    ).length;
-    console.log("=== 30 SEC METRICS ===");
-    console.log("observer count:", window.__cfObserverCount);
-    console.log("applyFeatures count:", window.__cfApplyFeaturesCount);
-    console.log(
-      "replaceDifficultyWithRating count:",
-      window.__cfDifficultyReplaceCount,
-    );
-    console.log("current URL:", location.href);
-    console.log("last processed slug:", state.lastProblemSlug);
-    console.log("managed difficulty nodes:", managedNodes);
-    console.log("======================");
-  }, 30000);
 
   const state = {
     observer: null,
@@ -52,10 +28,6 @@
 
     const rating = ratingsMap[slug];
     return rating === 0 || rating ? rating : null;
-  }
-
-  function getRatingsMapSize() {
-    return ratingsMap ? Object.keys(ratingsMap).length : 0;
   }
 
   function getProblemSlugFromLink(link) {
@@ -95,13 +67,6 @@
     return elements;
   }
 
-  function isVisibleElement(el) {
-    if (!(el instanceof HTMLElement)) {
-      return false;
-    }
-
-    return true; // Bypass layout checks to prevent race conditions with React rendering
-  }
 
   function findProblemsetRows() {
     const roleRows = Array.from(document.querySelectorAll('div[role="row"]'));
@@ -162,21 +127,6 @@
     }) || links[0] || null;
   }
 
-  function findProblemContainerForElement(element) {
-    let candidate = element.parentElement;
-    let depth = 0;
-
-    while (candidate && candidate !== document.body && depth < 25) {
-      if (getBestProblemLink(candidate)) {
-        return candidate;
-      }
-
-      candidate = candidate.parentElement;
-      depth++;
-    }
-
-    return null;
-  }
 
   function findPercentageElements(root) {
     const elements = [];
@@ -201,7 +151,7 @@
   }
 
   function isSkippablePercentageElement(el) {
-    if (!isVisibleElement(el)) {
+    if (!(el instanceof HTMLElement)) {
       return true;
     }
 
@@ -261,11 +211,6 @@
 
     return null;
   }
-
-  function log(message) {
-    console.log(`${LOG_PREFIX} ${message}`);
-  }
-
   function isProblemPage() {
     return PROBLEM_PATH_PATTERN.test(location.pathname);
   }
@@ -408,7 +353,7 @@
   }
 
   function applyDifficultyReplacement(el, rating, context) {
-    if (!isVisibleElement(el)) {
+    if (!(el instanceof HTMLElement)) {
       console.log(
         "[CF Debug] replacement skipped",
         context,
