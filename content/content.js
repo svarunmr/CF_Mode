@@ -160,12 +160,22 @@
     return elements;
   }
 
+  // Protects the Monaco code editor from being manipulated
+  function isInsideEditor(el) {
+    if (!el || !el.closest) return false;
+    return el.closest('.monaco-editor, .react-monaco-editor-container, .view-lines, [data-track-load="code_editor"], .CodeMirror') !== null;
+  }
+
   function isSkippablePercentageElement(el) {
     if (!isVisibleElement(el)) {
       return true;
     }
 
     if (el.closest("button, nav, header, footer")) {
+      return true;
+    }
+
+    if (isInsideEditor(el)) {
       return true;
     }
 
@@ -306,7 +316,7 @@
       }
 
       const label = node.parentElement;
-      if (!label) {
+      if (!label || isInsideEditor(label)) {
         continue;
       }
 
@@ -782,7 +792,7 @@
       const text = node.nodeValue.trim();
       if (DIFFICULTIES.includes(text)) {
         const parent = node.parentElement;
-        if (parent && !elements.includes(parent)) {
+        if (parent && !isInsideEditor(parent) && !elements.includes(parent)) {
           elements.push(parent);
         }
       }
