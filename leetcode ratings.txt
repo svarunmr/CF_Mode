@@ -1,4 +1,240 @@
 
+today
+ 2587	
+4004	leetcode.com Minimum Moves to Balance Circular Array II
+
+today
+ 2797	
+4005	leetcode.com Minimum Operations to Make Array Equal III
+
+July 26, 2026
+ 592
+ 4000	leetcode.com Largest Integer With Given Digit Sum  Weekly Contest 512
+
+July 26, 2026
+ 1460	
+4001	leetcode.com Aggregate Two Time Series  Weekly Contest 512
+
+July 26, 2026
+ 1907	
+4002	leetcode.com Count Valid Sequences  Weekly Contest 512
+
+July 26, 2026
+ 2126	
+4003	leetcode.com Minimum Cost Path with Alternating Directions III  Weekly Contest 512
+
+July 19, 2026
+ 891
+ 3996	leetcode.com Even Number of Knight Moves  Weekly Contest 511
+
+July 19, 2026
+ 1320	
+3997	leetcode.com Count Dominant Nodes in a Binary Tree  Weekly Contest 511
+
+July 19, 2026
+ 1855	
+3998	leetcode.com Transform Binary String Using Subsequence Sort  Weekly Contest 511
+
+July 19, 2026
+ 2161	
+3999	leetcode.com Minimum Number of String…s Through Transformations  Weekly Contest 511
+
+July 18, 2026
+ 663
+ 3992	leetcode.com Rearrange String to Avoid Character Pair  Biweekly Contest 187
+
+July 18, 2026
+ 1344	
+3993	leetcode.com Maximum Value of an Alternating Sequence  Biweekly Contest 187
+
+July 18, 2026
+ 1679	
+3994	leetcode.com Minimum Adjacent Swaps to Partition Array  Biweekly Contest 187
+
+July 18, 2026
+ 2104	
+3995	leetcode.com Minimum Cost to Convert String III  Biweekly Contest 187
+
+July 12, 2026
+ 1904	
+3991	leetcode.com Sort Array Using Prefix Reversals
+
+July 12, 2026
+ 2558	
+3990	leetcode.com Create Grid With Exactly K Paths II
+
+July 12, 2026
+ 542
+ 3986	leetcode.com Number of Elapsed Seconds Between Two Times  Weekly Contest 510
+
+July 12, 2026
+ 1502	
+3987	leetcode.com Minimum Total Cost to Process All Elements  Weekly Contest 510
+
+July 12, 2026
+ 2019	
+3989	leetcode.com Maximum Consistent Columns in a Grid  Weekly Contest 510
+
+July 12, 2026
+ 2066	
+3988	leetcode.com Create Grid With Exactly K Paths I  Weekly Contest 510
+
+July 5, 2026
+ 427
+ 3982	leetcode.com Sum of Integers with Maximum Digit Range  Weekly Contest 509
+
+July 5, 2026
+ 1743	
+3983	leetcode.com Subsequence After One Replacement  Weekly Contest 509
+
+July 5, 2026
+ 1942	
+3984	leetcode.com Divisible Game  Weekly Contest 509
+
+July 5, 2026
+ 2212	
+3985	leetcode.com Palindromic Subarray Sum  Weekly Contest 509
+
+July 4, 2026
+ 453
+ 3978	leetcode.com Unique Middle Element  Biweekly Contest 186
+
+July 4, 2026
+ 1195	
+3979	leetcode.com Maximum Valid Pair Sum  Biweekly Contest 186
+
+July 4, 2026
+ 1848	
+3980	leetcode.com Minimum Operations to Transform Binary String  Biweekly Contest 186
+
+July 4, 2026
+ 2143	
+3981	leetcode.com Count Distinct Ways to Fo…m Target from Two Strings  Biweekly Contest 186
+
+June 28, 2026
+ 809
+ 3974	leetcode.com Maximum Total Sum of K Selected Elements  Weekly Contest 508array greedy sorting
+
+June 28, 2026
+ 1449	
+3975	leetcode.com Filter Occupied Intervals  Weekly Contest 508array sorting
+
+June 28, 2026
+ 1942	
+3976	leetcode.com Maximum Subarray Sum After Multiplier  Weekly Contest 508array dynamic programming
+
+June 28, 2026
+ 2083	
+3977	leetcode.com Minimum Time to Reach Target With Limited Power  Weekly Contest 508array dynamic programming graph theory heap (priority queue) shortest path
+
+June 24, 2026
+ 2561	
+3973	leetcode.com Distinct Gate Paths to LCA   array bit manipulation depth-first search dynamic programming math tree
+
+June 21, 2026
+ 2626	
+3972	leetcode.com Valid Subarrays With Matching Sum Digits II   array hash table prefix sum sliding window
+
+June 21, 2026
+ 932
+ 3968	leetcode.com Maximum Manhattan Distance After All Moves  Weekly Contest 507
+
+June 21, 2026
+ 1244	
+3969	leetcode.com Valid Subarrays With Matching Sum Digits I  Weekly Contest 507
+
+June 21, 2026
+ 1814	
+3970	leetcode.com Shortest Path With At Most K Consecutive Identical Characters  Weekly Contest 507
+
+June 21, 2026
+ 2198	
+3971	leetcode.com Maximum Total Value  Weekly Contest 507
+
+June 20, 2026
+ 2759	
+3967	leetcode.com Finish Time of Tasks II   
+
+June 20, 2026
+ 709
+ 3963	leetcode.com Create Grid With Exactly One Path  Biweekly Contest 185
+
+June 20, 2026
+ 1492	
+3964	leetcode.com Minimum Lights to Illuminate a Road  Biweekly Contest 185
+
+June 20, 2026
+ 1656	
+3965	leetcode.com Finish Time of Tasks I  Biweekly Contest 185
+
+June 20, 2026
+ 2007	
+3966	leetcode.com Count Good Integers in a Range  Biweekly Contest 185
+
+June 14, 2026
+ 3183	
+959	leetcode.com Check Good Integer  Weekly Contest 506
+
+June 14, 2026
+ 1740	
+3960	leetcode.com Frequency Balance Subarray  Weekly Contest 506
+
+June 14, 2026
+ 1892	
+3961	leetcode.com Maximize Sum of Device Ratings  Weekly Contest 506
+
+June 14, 2026
+ 2773	
+3962	leetcode.com Maximum Subarray Sum After at Most K Swaps  Weekly Contest 506
+
+June 10, 2026
+ 1896	
+3958	leetcode.com Minimum Cost to Split into Ones II   math
+
+June 7, 2026
+ 531
+ 3954	leetcode.com Sum of Compatible Numbers in Range I  Weekly Contest 505
+
+June 7, 2026
+ 1319	
+3955	leetcode.com Valid Binary Strings With Cost Limit  Weekly Contest 505
+
+June 7, 2026
+ 2070	
+3956	leetcode.com Maximum Sum of M Non-Overlapping Subarrays I  Weekly Contest 505
+
+June 7, 2026
+ 2613	
+3957	leetcode.com Maximum Sum of M Non-Overlapping Subarrays II  Weekly Contest 505
+
+June 6, 2026
+ 558
+ 3950	leetcode.com Exactly One Consecutive Set Bits Pair  Biweekly Contest 184
+
+June 6, 2026
+ 1419	
+3951	leetcode.com Minimum Energy to Maintain Brightness  Biweekly Contest 184
+
+June 6, 2026
+ 1684	
+3952	leetcode.com Maximum Total Value of Covered Indices  Biweekly Contest 184
+
+June 6, 2026
+ 2402	
+3953	leetcode.com Maximum Score with Co-Prime Element  Biweekly Contest 184
+
+June 2, 2026
+ 2520	
+3949	leetcode.com Subtree Inversion Sum II   array depth-first search dynamic programming tree
+
+May 31, 2026
+ 325
+ 3945	leetcode.com Digit Frequency Score  Weekly Contest 504hash table math
+
+May 31, 2026
+ 1657	
+3946	leetcode.com Maximum Number of Items From Sale I  Weekly Contest 504array dynamic programming greedy
+
 July 28, 2024
  3808	
 3235	leetcode.com Check if the Rectangle Corner Is Reachable  Weekly Contest 408
@@ -778,7 +1014,7 @@ Aug. 29, 2024
 array dynamic programming
 May 26, 2026
  2549	
-3944	leetcode.com Minimum Operations to Mak…ray Modulo Alternating II   
+3944	leetcode.com Minimum Operations to Make array Modulo Alternating II   
 array enumeration
 April 1, 2025
  2549	

@@ -5,6 +5,7 @@
   const HIDDEN_BY_ATTRIBUTE = "data-cfmode-hidden-by";
   const HIDDEN_CLASS = "cfmode-hidden";
   const PROBLEM_PATH_PATTERN = /^\/problems\/[^/]+/;
+  const DISCUSSION_TEXT_PATTERN = /^Discuss(?:ion)?(?:\s*\(\d+\+?\))?$/i;
   
   const DIFFICULTIES = ["Easy", "Medium", "Hard", "Med.", "Med"];
 
@@ -232,7 +233,7 @@
   }
 
   function isProblemsetPage() {
-    return /^\/(problemset|problem-list|study-plan|tag|company)/.test(window.location.pathname);
+    return /^\/(problemset|problem-list|explore|studyplan|study-plan|tag|company)/.test(window.location.pathname);
   }
 
   // --- Core Utilities ---
@@ -357,6 +358,68 @@
       if (!isSkippablePercentageElement(percentageEl) && !seen.has(percentageEl)) {
         seen.add(percentageEl);
         results.push(percentageEl);
+      }
+    });
+
+    return results;
+  }
+
+  function getNormalizedText(el) {
+    return (el?.textContent || "").replace(/\s+/g, " ").trim();
+  }
+
+  function isDiscussionText(text) {
+    return DISCUSSION_TEXT_PATTERN.test((text || "").replace(/\s+/g, " ").trim());
+  }
+
+  function getDiscussionHideTarget(el) {
+    if (!el || isInsideEditor(el)) {
+      return null;
+    }
+
+    const interactiveTarget = el.closest(
+      'a, button, [role="tab"], [role="button"], [role="menuitem"]',
+    );
+
+    if (interactiveTarget && !isInsideEditor(interactiveTarget)) {
+      return interactiveTarget;
+    }
+
+    return el;
+  }
+
+  function findDiscussionElements() {
+    const results = [];
+    const seen = new Set();
+
+    function addTarget(el) {
+      const target = getDiscussionHideTarget(el);
+
+      if (
+        target &&
+        target !== document.body &&
+        !seen.has(target)
+      ) {
+        seen.add(target);
+        results.push(target);
+      }
+    }
+
+    document
+      .querySelectorAll('a[href*="/discuss"], a[href*="/discussion"]')
+      .forEach(addTarget);
+
+    const candidates = document.body.querySelectorAll(
+      'a, button, [role="tab"], [role="button"], [role="menuitem"], div, span',
+    );
+
+    candidates.forEach((el) => {
+      if (el.children.length > 3) {
+        return;
+      }
+
+      if (isDiscussionText(getNormalizedText(el))) {
+        addTarget(el);
       }
     });
 
@@ -730,6 +793,15 @@
     restoreByFeatureName("hideCompanies");
   }
 
+  function hideDiscussion() {
+    findDiscussionElements().forEach((el) => {
+      hideElementForFeature(el, "hideDiscussion");
+    });
+  }
+  function restoreDiscussion() {
+    restoreByFeatureName("hideDiscussion");
+  }
+
   function hideHints() {
     hideByExactText(/^Hint(\s+\d+)?$/, "hideHints");
   }
@@ -860,6 +932,11 @@
       settingKey: "hideCompanies",
       run: hideCompanies,
       restore: restoreCompanies,
+    },
+    {
+      settingKey: "hideDiscussion",
+      run: hideDiscussion,
+      restore: restoreDiscussion,
     },
     {
       settingKey: "hideHints",
@@ -1039,7 +1116,9 @@
                   const isRelevantText =
                     [...DIFFICULTIES, "Acceptance"].some((t) =>
                       text.includes(t),
-                    ) || /^\d+(?:\.\d+)?%$/.test(text);
+                    ) ||
+                    /\bDiscuss(?:ion)?\b/.test(text) ||
+                    /^\d+(?:\.\d+)?%$/.test(text);
 
                   if (isRelevantText) {
                     shouldTrigger = true;
@@ -1077,6 +1156,7 @@
               hideTopics: true,
               hideHints: true,
               hideCompanies: true,
+              hideDiscussion: true,
               replaceDifficulty: true,
               hideAcceptanceRate: true,
               hideHardnessTag: false,
@@ -1093,6 +1173,7 @@
             hideTopics: true,
             hideHints: true,
             hideCompanies: true,
+            hideDiscussion: true,
             replaceDifficulty: true,
             hideAcceptanceRate: true,
             hideHardnessTag: false,

@@ -1,6 +1,6 @@
 # CF Mode — Competitive Mode for LeetCode
 
-A Chrome extension that transforms LeetCode into a distraction-free, competition-style environment. Hide difficulty labels, topics, hints, companies, and acceptance rates — or replace difficulty with real **Codeforces-style ratings** so you can practice without bias.
+A Chrome extension that transforms LeetCode into a distraction-free, competition-style environment. Hide difficulty labels, topics, hints, companies, discussions, and acceptance rates — or replace difficulty with real **Codeforces-style ratings** so you can practice without bias.
 
 ---
 
@@ -15,6 +15,7 @@ When you see **"Easy"** or **"Hard"** before solving a problem, you unconsciousl
 | Acceptance Rate: 70.55% | *(hidden)* |
 | Hints available | *(hidden)* |
 | Companies: Google, Meta | *(hidden)* |
+| Discussion tab | *(hidden)* |
 
 Now you approach every problem like you would in a **Codeforces contest**, an **ICPC round**, or a **real technical interview** — with zero metadata leaking the solution path.
 
@@ -28,6 +29,7 @@ Now you approach every problem like you would in a **Codeforces contest**, an **
 | **Hide Topics** | Hides the topic tags (Array, DP, Graph, etc.) that give away the approach. | ✅ On by default |
 | **Hide Hints** | Hides the hints section so you can't peek. | ✅ On by default |
 | **Hide Companies** | Hides the companies tag (Google, Meta, etc.). | ✅ On by default |
+| **Hide Discussion** | Hides the problem discussion tab/link so you can't peek at community solutions. | ✅ On by default |
 | **Hide Acceptance Rate** | Hides acceptance rate percentages from problem pages and lists. | ✅ On by default |
 | **Hide Hardness Tag** | Completely hides the difficulty label instead of replacing it with a rating. | ⬜ Off by default |
 
@@ -42,7 +44,8 @@ CF Mode is not limited to individual problem pages. It works across:
 - `/problems/*` — Individual problem pages
 - `/problemset` — The main problem set
 - `/problem-list/*` — Curated problem lists (e.g. Blind 75, Neetcode 150)
-- `/study-plan/*` — Study plan pages
+- `/explore/*` — Explore cards such as Top Interview Questions
+- `/studyplan/*` and `/study-plan/*` — Study plan pages
 - `/tag/*` — Tag-filtered pages
 - `/company/*` — Company-specific lists
 
@@ -74,7 +77,7 @@ Ratings, acceptance rate hiding, and all other features work consistently across
 CF Mode uses a **MutationObserver** to watch for DOM changes on LeetCode pages. Because LeetCode is a React SPA (Single Page Application), the DOM is constantly being rebuilt. CF Mode handles this seamlessly:
 
 1. **Ratings data** is bundled as a JSON file (`ratings/ratings.json`) containing real contest ratings for thousands of LeetCode problems.
-2. On each DOM mutation, the extension scans for difficulty labels, topic chips, hint sections, company tags, and acceptance rate elements.
+2. On each DOM mutation, the extension scans for difficulty labels, topic chips, hint sections, company tags, discussion links, and acceptance rate elements.
 3. Difficulty labels are replaced with the corresponding contest rating. If no rating exists for a problem, it displays `?`.
 4. All other hideable elements are tagged with a data attribute and hidden via CSS (`display: none !important`).
 5. When a feature is toggled off, the original content is cleanly restored.
@@ -128,6 +131,7 @@ Settings are persisted via `chrome.storage.sync` and survive browser restarts. D
   "hideTopics": true,
   "hideHints": true,
   "hideCompanies": true,
+  "hideDiscussion": true,
   "replaceDifficulty": true,
   "hideAcceptanceRate": true,
   "hideHardnessTag": false

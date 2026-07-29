@@ -14,7 +14,7 @@ The goal is to make LeetCode feel closer to:
 Instead of seeing:
 
 ```
-[Medium] [Topics] [Companies] [Hint] [70.55% Acceptance]
+[Medium] [Topics] [Companies] [Discussion] [Hint] [70.55% Acceptance]
 ```
 
 Users see:
@@ -60,7 +60,8 @@ The extension injects into all relevant LeetCode pages:
 - `https://leetcode.com/problems/*` — Individual problem pages
 - `https://leetcode.com/problemset*` — Main problem set
 - `https://leetcode.com/problem-list/*` — Curated lists (Blind 75, etc.)
-- `https://leetcode.com/study-plan/*` — Study plans
+- `https://leetcode.com/explore/*` — Explore cards such as Top Interview Questions
+- `https://leetcode.com/studyplan/*` and `https://leetcode.com/study-plan/*` — Study plans
 - `https://leetcode.com/tag/*` — Tag-filtered listings
 - `https://leetcode.com/company/*` — Company-specific listings
 
@@ -91,11 +92,15 @@ Hides the hint section on problem pages.
 
 Hides the "Companies" chip showing which companies have asked this problem.
 
-### 5. Hide Acceptance Rate (`hideAcceptanceRate`)
+### 5. Hide Discussion (`hideDiscussion`)
+
+Hides the problem discussion tab/link so users cannot peek at community solutions while solving.
+
+### 6. Hide Acceptance Rate (`hideAcceptanceRate`)
 
 Hides acceptance rate percentages from both problem pages and problem list rows. Uses aggressive inline style hiding (`display: none !important`) to override LeetCode's React-managed styles.
 
-### 6. Hide Hardness Tag (`hideHardnessTag`)
+### 7. Hide Hardness Tag (`hideHardnessTag`)
 
 Completely hides the difficulty label instead of replacing it with a rating. Off by default — useful for users who want zero difficulty information.
 
@@ -110,6 +115,7 @@ DEFAULT_SETTINGS = {
   hideTopics: true,
   hideHints: true,
   hideCompanies: true,
+  hideDiscussion: true,
   replaceDifficulty: true,
   hideAcceptanceRate: true,
   hideHardnessTag: false,

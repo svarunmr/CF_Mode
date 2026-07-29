@@ -3,6 +3,7 @@
     hideTopics: true,
     hideHints: true,
     hideCompanies: true,
+    hideDiscussion: true,
     replaceDifficulty: true,
     hideAcceptanceRate: true,
     hideHardnessTag: false,
