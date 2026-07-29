@@ -37,7 +37,7 @@ July 19, 2026
 
 July 19, 2026
  2161	
-3999	leetcode.com Minimum Number of String…s Through Transformations  Weekly Contest 511
+3999	leetcode.com Minimum Number of String Groups Through Transformations  Weekly Contest 511
 
 July 18, 2026
  663
@@ -109,7 +109,7 @@ July 4, 2026
 
 July 4, 2026
  2143	
-3981	leetcode.com Count Distinct Ways to Fo…m Target from Two Strings  Biweekly Contest 186
+3981	leetcode.com Count Distinct Ways to Form Target from Two Strings  Biweekly Contest 186
 
 June 28, 2026
  809
@@ -173,7 +173,7 @@ June 20, 2026
 
 June 14, 2026
  3183	
-959	leetcode.com Check Good Integer  Weekly Contest 506
+959	leetcode.com Regions Cut By Slashes  Weekly Contest 506
 
 June 14, 2026
  1740	
@@ -293,7 +293,7 @@ Jan. 28, 2024
  
 Dec. 15, 2024
  2934	
-3389	leetcode.com Minimum Operations to Mak…aracter Frequencies Equal  Weekly Contest 428
+3389	leetcode.com Minimum Operations to Make Character Frequencies Equal  Weekly Contest 428
  
 March 15, 2025
  2929	
@@ -329,7 +329,7 @@ Jan. 12, 2025
  
 Oct. 31, 2021
  2863	
-2060	leetcode.com Check if an Original Stri…Given Two Encoded Strings  Weekly Contest 265
+2060	leetcode.com Check if an Original String Exists Given Two Encoded Strings  Weekly Contest 265
  
 April 2, 2023
  2860	
@@ -337,7 +337,7 @@ April 2, 2023
  
 Jan. 4, 2025
  2840	
-3410	leetcode.com Maximize Subarray Sum Aft…ccurrences of One Element  Biweekly Contest 147
+3410	leetcode.com Maximize Subarray Sum After Removing All Occurrences of One Element  Biweekly Contest 147
  
 Aug. 21, 2021
  2828	
@@ -396,7 +396,7 @@ Oct. 14, 2023
  
 March 9, 2025
  2760	
-3480	leetcode.com Maximize Subarrays After…ving One Conflicting Pair  Weekly Contest 440
+3480	leetcode.com Maximize Subarrays After Removing One Conflicting Pair  Weekly Contest 440
  
 April 14, 2024
  2760	
@@ -424,7 +424,7 @@ Dec. 8, 2024
  
 Aug. 7, 2021
  2737	
-1960	leetcode.com Maximum Product of the Le…wo Palindromic Substrings  Biweekly Contest 58
+1960	leetcode.com Maximum Product of the Length of Two Palindromic Substrings  Biweekly Contest 58
  
 Jan. 5, 2025
  2724	
@@ -440,7 +440,7 @@ Dec. 24, 2023
 array dynamic programming graph shortest path string trie
 Jan. 21, 2024
  2719	
-3017	leetcode.com Count the Number of House…at a Certain Distance II  Weekly Contest 381
+3017	leetcode.com Count the Number of Houses at a Certain Distance II  Weekly Contest 381
 graph prefix sum
 Nov. 22, 2025
  2714	
@@ -448,7 +448,7 @@ Nov. 22, 2025
 dynamic programming math
 May 26, 2024
  2713	
-3165	leetcode.com Maximum Sum of Subsequenc…ith Non-adjacent Elements  Weekly Contest 399
+3165	leetcode.com Maximum Sum of Subsequence With Non-adjacent Elements  Weekly Contest 399
 array divide and conquer dynamic programming segment tree
 Feb. 19, 2023
  2712	
@@ -464,7 +464,7 @@ Sept. 1, 2024
 array dynamic programming
 Feb. 2, 2025
  2710	
-3445	leetcode.com Maximum Difference Betwee…Even and Odd Frequency II  Weekly Contest 435
+3445	leetcode.com Maximum Difference Between Even and Odd Frequency II  Weekly Contest 435
 enumeration prefix sum sliding window string
 March 29, 2020
  2710	
@@ -511,7 +511,7 @@ July 20, 2025
 array geometry hash table math
 April 6, 2025
  2677	
-3509	leetcode.com Maximum Product of Subseq…lternating Sum Equal to K  Weekly Contest 444
+3509	leetcode.com Maximum Product of Subsequences With an Alternating Sum Equal to K  Weekly Contest 444
 array dynamic programming hash table
 May 5, 2024
  2677	
@@ -546,7 +546,7 @@ April 17, 2021
 combinatorics math string
 Jan. 19, 2025
  2659	
-3430	leetcode.com Maximum and Minimum Sums…at Most Size K Subarrays  Weekly Contest 433
+3430	leetcode.com Maximum and Minimum Sums of at Most Size K Subarrays  Weekly Contest 433
 array math monotonic stack stack
 May 12, 2024
  2659	
@@ -562,7 +562,7 @@ May 22, 2022
 array monotonic stack prefix sum stack
 Jan. 28, 2024
  2650	
-3018	leetcode.com Maximum Number of Removal…s That Can Be Processed I   
+3018	leetcode.com Maximum Number of Removal Queries That Can Be Processed I
 array dynamic programming
 July 31, 2025
  2650	
@@ -701,7 +701,7 @@ March 24, 2024
 counting sort greedy sorting string
 July 28, 2024
  2620	
-3231	leetcode.com Minimum Number of Increas…Subsequence to Be Removed   
+3231	leetcode.com Minimum Number of Increasing Subsequence to Be Removed
 array binary search
 Aug. 6, 2023
  2620	
@@ -717,7 +717,7 @@ Oct. 22, 2023
 dynamic programming string two pointers
 June 21, 2020
  2617	
-1489	leetcode.com Find Critical and Pseudo-…in Minimum Spanning Tree  Weekly Contest 194
+1489	leetcode.com Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree  Weekly Contest 194
 graph minimum spanning tree sorting strongly connected component union find
 Sept. 26, 2021
  2617	
@@ -748,11 +748,11 @@ Jan. 7, 2023
 array hash table math sliding window stack
 May 21, 2023
  2612	
-2691	leetcode.com Immutability Helper javascript   
+2691	leetcode.com Immutability Helper   
 javascript
 Jan. 2, 2022
  2612	
-2123	leetcode.com Minimum Operations to Rem…e Adjacent Ones in Matrix   
+2123	leetcode.com Minimum Operations to Remove Adjacent Ones in Matrix   
 array graph matrix
 Dec. 23, 2018
  2612	
@@ -760,11 +760,11 @@ Dec. 23, 2018
 dynamic programming math memoization
 Dec. 10, 2022
  2612	
-2494	leetcode.com Merge Overlapping Events in the Same Hall database   
+2494	leetcode.com Dynamic Unpivoting of a Table   
 database
 July 2, 2023
  2611	
-2752	leetcode.com Customers with Maximum Nu…tions on Consecutive Days database   
+2752	leetcode.com Customers with Maximum Number of Transactions on Consecutive Days   
 database
 Dec. 23, 2023
  2610	
@@ -784,7 +784,7 @@ Aug. 19, 2023
 array binary search prefix sum sorting
 Nov. 5, 2023
  2606	
-2921	leetcode.com Maximum Profitable Triple…With Increasing Prices II   
+2921	leetcode.com Maximum Profitable Triplets With Increasing Prices II   
 array binary indexed tree segment tree
 April 9, 2023
  2605	
@@ -800,7 +800,7 @@ April 10, 2022
 array binary search greedy sorting two pointers
 Jan. 1, 2025
  2598	
-3406	leetcode.com Find the Lexicographicall…st String From the Box II   
+3406	leetcode.com Find the Lexicographically Largest String From the Box II
 string two pointers
 Sept. 30, 2018
  2597	
@@ -808,11 +808,11 @@ Sept. 30, 2018
 dynamic programming game theory graph math memoization topological sort
 July 30, 2023
  2596	
-2793	leetcode.com Status of Flight Tickets database   
+2793	leetcode.com Status of Flight Tickets   
 database
 Nov. 21, 2024
  2596	
-3359	leetcode.com Find Sorted Submatrices W…Maximum Element at Most K   
+3359	leetcode.com Find Sorted Submatrices With Maximum Element at Most K
 array matrix monotonic stack stack
 Oct. 13, 2024
  2595	
@@ -820,7 +820,7 @@ Oct. 13, 2024
 array hash table heap (priority queue) sliding window
 Oct. 3, 2021
  2592	
-2030	leetcode.com Smallest K-Length Subsequ…h Occurrences of a Letter  Weekly Contest 261
+2030	leetcode.com Smallest K-Length Subsequence With Occurrences of a Letter  Weekly Contest 261
 greedy monotonic stack stack string
 July 14, 2024
  2592	
@@ -828,7 +828,7 @@ July 14, 2024
 database
 Jan. 6, 2024
  2591	
-2991	leetcode.com Top Three Wineries database   
+2991	leetcode.com Top Three Wineries   
 database
 Sept. 20, 2020
  2590	
@@ -868,7 +868,7 @@ Aug. 7, 2021
 array binary search enumeration geometry math ordered set sliding window
 May 25, 2025
  2580	
-3563	leetcode.com Lexicographically Smalles…g After Adjacent Removals  Weekly Contest 451
+3563	leetcode.com Lexicographically Smallest String After Adjacent Removals  Weekly Contest 451
 dynamic programming string
 Dec. 20, 2020
  2579	
@@ -876,7 +876,7 @@ Dec. 20, 2020
 dynamic programming
 June 10, 2023
  2578	
-2720	leetcode.com Popularity Percentage database   
+2720	leetcode.com Popularity Percentage   
 database
 Jan. 9, 2021
  2578	
@@ -884,11 +884,11 @@ Jan. 9, 2021
 array dynamic programming
 Aug. 13, 2023
  2578	
-2814	leetcode.com Minimum Time Takes to Rea…tination Without Drowning   
+2814	leetcode.com Minimum Time Takes to Reach Destination Without Drowning   
 array breadth-first search matrix
 Jan. 30, 2022
  2577	
-2153	leetcode.com The Number of Passengers in Each Bus II database   
+2153	leetcode.com The Number of Passengers in Each Bus II   
 database
 Nov. 29, 2020
  2577	
@@ -955,7 +955,7 @@ Nov. 17, 2025
 divide and conquer hash table math stack string
 June 12, 2021
  2562	
-1896	leetcode.com Minimum Cost to Change th…Final Value of Expression  Biweekly Contest 54
+1896	leetcode.com Minimum Cost to Change the Final Value of Expression  Biweekly Contest 54
 dynamic programming math stack string
 Oct. 23, 2024
  2561	
@@ -967,7 +967,7 @@ Aug. 25, 2024
 array counting enumeration hash table sorting
 Jan. 6, 2024
  2557	
-2994	leetcode.com Friday Purchases II database   
+2994	leetcode.com Friday Purchases II   
 database
 Oct. 8, 2024
  2556	
@@ -1054,7 +1054,7 @@ March 14, 2021
 array greedy hash table prefix sum
 Jan. 6, 2024
  2547	
-2995	leetcode.com Viewers Turned Streamers database   
+2995	leetcode.com Viewers Turned Streamers   
 database
 April 1, 2026
  2545	
@@ -1066,7 +1066,7 @@ March 2, 2024
 database
 March 30, 2025
  2544	
-3505	leetcode.com Minimum Operations to Mak…Within K Subarrays Equal  Weekly Contest 443
+3505	leetcode.com Longest Palindrome After Substring Concatenation II  Weekly Contest 443
 array dynamic programming hash table heap (priority queue) math sliding window
 Oct. 28, 2023
  2543	
@@ -1093,7 +1093,7 @@ July 30, 2023
 binary tree depth-first search divide and conquer tree
 Sept. 28, 2024
  2538	
-3303	leetcode.com Find the Occurrence of Fi…st Almost Equal Substring  Biweekly Contest 140
+3303	leetcode.com Find the Occurrence of First Almost Equal Substring  Biweekly Contest 140
 string string matching
 April 9, 2023
  2538	
@@ -1101,7 +1101,7 @@ April 9, 2023
 array divide and conquer geometry math ordered set sorting
 Jan. 20, 2024
  2537	
-3013	leetcode.com Divide an Array Into Suba…rays With Minimum Cost II  Biweekly Contest 122
+3013	leetcode.com Divide an Array Into Subarrays With Minimum Cost II  Biweekly Contest 122
 array hash table heap (priority queue) sliding window
 April 7, 2024
  2537	
@@ -1109,11 +1109,11 @@ April 7, 2024
 binary search hash table prefix sum string
 July 2, 2023
  2536	
-2756	leetcode.com Query Batching javascript   
+2756	leetcode.com Query Batching   
 javascript
 April 23, 2023
  2536	
-2650	leetcode.com Design Cancellable Function javascript  
+2650	leetcode.com Design Cancellable Function  
 javascript
 May 13, 2025
  2533	
@@ -1136,7 +1136,7 @@ June 27, 2021
 combinatorics dynamic programming graph math topological sort tree
 Oct. 10, 2021
  2525	
-2035	leetcode.com Partition Array Into Two…o Minimize Sum Difference  Weekly Contest 262
+2035	leetcode.com Partition Array Into Two Arrays to Minimize Sum Difference  Weekly Contest 262
 array binary search bit manipulation bitmask dynamic programming ordered set two pointers
 Aug. 3, 2024
  2523	
@@ -1148,7 +1148,7 @@ Nov. 26, 2022
 depth-first search graph tree trie
 Aug. 25, 2024
  2521	
-3266	leetcode.com Final Array State After K…tiplication Operations II  Weekly Contest 412
+3266	leetcode.com Final Array State After K Multiplication Operations II  Weekly Contest 412
 array heap (priority queue) simulation
 Jan. 22, 2022
  2521	
@@ -1172,7 +1172,7 @@ April 24, 2022
 bit manipulation bitmask dynamic programming graph theory
 July 2, 2023
  2516	
-2759	leetcode.com Convert JSON String to Object javascript   
+2759	leetcode.com Convert JSON String to Object   
 javascript
 Jan. 25, 2020
  2515	
@@ -1204,7 +1204,7 @@ Dec. 25, 2021
 math
 April 27, 2025
  2508	
-3534	leetcode.com Path Existence Queries in a Graph II  Weekly Contest 447
+3534	leetcode.com Path Existence Queries in a Graph I  Weekly Contest 447
 array binary search graph greedy sorting
 Sept. 4, 2021
  2507	
@@ -1232,15 +1232,15 @@ Oct. 17, 2020
 design math segment tree
 June 13, 2021
  2495	
-1900	leetcode.com The Earliest and Latest R…nds Where Players Compete  Weekly Contest 245
+1900	leetcode.com The Earliest and Latest Rounds Where Players Compete  Weekly Contest 245
 dynamic programming memoization
 April 30, 2022
  2494	
-2253	leetcode.com Dynamic Unpivoting of a Table database   
+2253	leetcode.com Dynamic Unpivoting of a Table   
 database
 Dec. 26, 2021
  2493	
-2118	leetcode.com Build the Equation database   
+2118	leetcode.com Build the Equation   
 database
 July 13, 2025
  2492	
@@ -1252,7 +1252,7 @@ Jan. 2, 2022
 depth-first search graph topological sort
 April 30, 2022
  2490	
-2252	leetcode.com Dynamic Pivoting of a Table database   
+2252	leetcode.com Dynamic Pivoting of a Table   
 database
 Jan. 30, 2022
  2489	
@@ -1296,7 +1296,7 @@ Oct. 15, 2022
 array depth-first search enumeration math tree
 Jan. 4, 2025
  2481	
-3409	leetcode.com Longest Subsequence With…asing Adjacent Difference  Biweekly Contest 147
+3409	leetcode.com Longest Subsequence With Decreasing Adjacent Difference  Biweekly Contest 147
 array dynamic programming
 Sept. 25, 2022
  2479	
@@ -1475,7 +1475,7 @@ May 24, 2026
 3943	leetcode.com Number of Pairs After Increment  Weekly Contest 503
 July 19, 2020
  2430	
-1521	leetcode.com Find a Value of a Mysteri…unction Closest to Target  Weekly Contest 198
+1521	leetcode.com Find a Value of a Mysterious Function Closest to Target  Weekly Contest 198
 array binary search bit manipulation segment tree
 Feb. 19, 2023
  2429	
@@ -1521,7 +1521,7 @@ Nov. 23, 2024
 3362	leetcode.com Zero Array Transformation III  Biweekly Contest 144
 May 31, 2020
  2415	
-1467	leetcode.com Probability of a Two Boxe…Number of Distinct Balls  Weekly Contest 191
+1467	leetcode.com Probability of a Two Boxes Having The Same Number of Distinct Balls  Weekly Contest 191
 array backtracking combinatorics dynamic programming math probability and statistics
 May 28, 2023
  2414	
@@ -1533,7 +1533,7 @@ March 13, 2022
 graph shortest path
 May 18, 2025
  2413	
-3553	leetcode.com Minimum Weighted Subgraph…ith the Required Paths II  Weekly Contest 450
+3553	leetcode.com Minimum Weighted Subgraph With the Required Paths II  Weekly Contest 450
 array depth-first search tree
 March 12, 2023
  2413	
@@ -1570,7 +1570,7 @@ Nov. 23, 2024
 3363	leetcode.com Find the Maximum Number of Fruits Collected  Biweekly Contest 144
 April 14, 2024
  2404	
-3116	leetcode.com Kth Smallest Amount With…Denomination Combination  Weekly Contest 393
+3116	leetcode.com Kth Smallest Amount With Single Denomination Combination  Weekly Contest 393
 array binary search bit manipulation combinatorics math number theory
 Jan. 4, 2026
  2403	
@@ -1601,14 +1601,14 @@ July 19, 2020
 greedy string
 Oct. 27, 2024
  2400	
-3337	leetcode.com Total Characters in Strin…After Transformations II  Weekly Contest 421
+3337	leetcode.com Total Characters in String After Transformations II  Weekly Contest 421
 counting dynamic programming hash table math string
 Jan. 18, 2026
  2400	
-3816	leetcode.com Lexicographically Smalles…ting Duplicate Characters  Weekly Contest 485
+3816	leetcode.com Lexicographically Smallest String After Deleting Duplicate Characters  Weekly Contest 485
 March 30, 2025
  2399	
-3504	leetcode.com Longest Palindrome After…ubstring Concatenation II  Weekly Contest 443
+3504	leetcode.com Longest Palindrome After Substring Concatenation I  Weekly Contest 443
 dynamic programming string two pointers
 Nov. 12, 2022
  2399	
@@ -1620,7 +1620,7 @@ Feb. 26, 2023
 array breadth-first search graph heap (priority queue) matrix shortest path
 July 9, 2022
  2398	
-2334	leetcode.com Subarray With Elements Gr…er Than Varying Threshold  Biweekly Contest 82
+2334	leetcode.com Subarray With Elements Greater Than Varying Threshold  Biweekly Contest 82
 array monotonic stack stack union find
 Feb. 18, 2023
  2394	
@@ -1628,7 +1628,7 @@ Feb. 18, 2023
 array segment tree
 Feb. 4, 2023
  2394	
-2556	leetcode.com Disconnect Path in a Bina…atrix by at Most One Flip  Biweekly Contest 97
+2556	leetcode.com Disconnect Path in a Binary Matrix by at Most One Flip  Biweekly Contest 97
 array breadth-first search depth-first search dynamic programming matrix
 Nov. 20, 2016
  2391	
@@ -1725,7 +1725,7 @@ Aug. 18, 2024
 dynamic programming greedy math number theory string
 Oct. 29, 2023
  2370	
-2920	leetcode.com Maximum Points After Coll…ting Coins From All Nodes  Weekly Contest 369
+2920	leetcode.com Maximum Points After Collecting Coins From All Nodes  Weekly Contest 369
 array bit manipulation depth-first search dynamic programming tree
 April 30, 2022
  2370	
@@ -1733,7 +1733,7 @@ April 30, 2022
 array binary search breadth-first search matrix
 Sept. 13, 2020
  2369	
-1585	leetcode.com Check If String Is Transf…Substring Sort Operations  Weekly Contest 206
+1585	leetcode.com Check If String Is Transformable With Substring Sort Operations  Weekly Contest 206
 greedy sorting string
 May 11, 2025
  2366	
@@ -1741,7 +1741,7 @@ May 11, 2025
 depth-first search graph greedy sorting
 May 16, 2021
  2366	
-1866	leetcode.com Number of Ways to Rearran…cks With K Sticks Visible  Weekly Contest 241
+1866	leetcode.com Number of Ways to Rearrange Sticks With K Sticks Visible  Weekly Contest 241
 combinatorics dynamic programming math
 June 28, 2020
  2366	
@@ -1753,7 +1753,7 @@ April 16, 2022
 array enumeration graph sorting
 July 5, 2020
  2364	
-1505	leetcode.com Minimum Possible Integer…Adjacent Swaps On Digits  Weekly Contest 196
+1505	leetcode.com Minimum Possible Integer After at Most K Adjacent Swaps On Digits  Weekly Contest 196
 binary indexed tree greedy segment tree string
 Feb. 27, 2022
  2360	
@@ -1797,7 +1797,7 @@ Feb. 18, 2024
 array hash function rolling hash string string matching trie
 Nov. 2, 2025
  2351	
-3734	leetcode.com Lexicographically Smalles…ation Greater Than Target  Weekly Contest 474
+3734	leetcode.com Lexicographically Smallest Palindromic Permutation Greater Than Target  Weekly Contest 474
 enumeration string two pointers
 June 7, 2025
  2350	
@@ -1820,7 +1820,7 @@ May 23, 2026
 3939	leetcode.com Count Non Adjacent Subsets in a Rooted Tree  Biweekly Contest 183
 Feb. 2, 2025
  2346	
-3444	leetcode.com Minimum Increments for Ta…get Multiples in an Array  Weekly Contest 435
+3444	leetcode.com Minimum Increments for Target Multiples in an Array  Weekly Contest 435
 array bit manipulation bitmask dynamic programming math number theory
 June 22, 2024
  2345	
@@ -1848,7 +1848,7 @@ Nov. 19, 2023
 array binary indexed tree binary search heap (priority queue) monotonic stack segment tree stack
 July 19, 2025
  2341	
-3621	leetcode.com Number of Integers With P…pcount-Depth Equal to K I  Biweekly Contest 161
+3621	leetcode.com Number of Integers With Popcount-Depth Equal to K I  Biweekly Contest 161
 combinatorics dynamic programming math
 Nov. 20, 2022
  2338	
@@ -1871,7 +1871,7 @@ Oct. 28, 2018
 array divide and conquer math
 Oct. 30, 2022
  2328	
-2458	leetcode.com Height of Binary Tree Aft…r Subtree Removal Queries  Weekly Contest 317
+2458	leetcode.com Height of Binary Tree After Subtree Removal Queries  Weekly Contest 317
 array binary tree breadth-first search depth-first search tree
 Dec. 20, 2020
  2328	
@@ -1887,7 +1887,7 @@ Jan. 7, 2018
 recursion string
 Nov. 17, 2019
  2326	
-1263	leetcode.com Minimum Moves to Move a B…to Their Target Location  Weekly Contest 163
+1263	leetcode.com Minimum Moves to Move a Box to Their Target Location  Weekly Contest 163
 array breadth-first search heap (priority queue) matrix
 March 13, 2022
  2323	
@@ -1899,7 +1899,7 @@ Jan. 10, 2021
 array backtracking bit manipulation bitmask dynamic programming
 Aug. 7, 2021
  2323	
-1959	leetcode.com Minimum Total Space Waste…ith K Resizing Operations  Biweekly Contest 58
+1959	leetcode.com Minimum Total Space Wasted With K Resizing Operations  Biweekly Contest 58
 array dynamic programming
 March 2, 2024
  2322	
@@ -1954,7 +1954,7 @@ Aug. 30, 2020
 array binary search tree binary tree combinatorics divide and conquer dynamic programming math memoization tree union find
 Oct. 8, 2023
  2309	
-2897	leetcode.com Apply Operations on Array…o Maximize Sum of Squares  Weekly Contest 366
+2897	leetcode.com Apply Operations on Array to Maximize Sum of Squares  Weekly Contest 366
 array bit manipulation greedy hash table
 April 29, 2023
  2307	
@@ -1973,7 +1973,7 @@ Aug. 20, 2017
 dynamic programming string
 Jan. 14, 2024
  2304	
-3007	leetcode.com Maximum Number That Sum o…s Less Than or Equal to K  Weekly Contest 380
+3007	leetcode.com Maximum Number That Sum of the Prices Is Less Than or Equal to K  Weekly Contest 380
 binary search bit manipulation dynamic programming
 July 4, 2021
  2303	
@@ -1997,7 +1997,7 @@ Nov. 26, 2017
 hash table recursion stack string
 Sept. 17, 2023
  2299	
-2862	leetcode.com Maximum Element-Sum of a…omplete Subset of Indices  Weekly Contest 363
+2862	leetcode.com Maximum Element-Sum of a Complete Subset of Indices  Weekly Contest 363
 array math number theory
 Dec. 24, 2022
  2299	
@@ -2005,11 +2005,11 @@ Dec. 24, 2022
 binary search math number theory
 Feb. 23, 2025
  2298	
-3463	leetcode.com Check If Digits Are Equal…tring After Operations II  Weekly Contest 438
+3463	leetcode.com Check If Digits Are Equal in String After Operations II  Weekly Contest 438
 combinatorics math number theory string
 April 26, 2026
  2297	
-3915	leetcode.com Maximum Sum of Alternatin…With Distance at Least K  Weekly Contest 499
+3915	leetcode.com Maximum Sum of Alternating Subsequence With Distance at Least K  Weekly Contest 499
 Jan. 16, 2022
  2296	
 2141	leetcode.com Maximum Running Time of N Computers  Weekly Contest 276
@@ -2052,14 +2052,14 @@ March 14, 2026
 dynamic programming math
 Dec. 29, 2024
  2288	
-3405	leetcode.com Count the Number of Array…atching Adjacent Elements  Weekly Contest 430
+3405	leetcode.com Count the Number of Arrays with K Matching Adjacent Elements  Weekly Contest 430
 Oct. 3, 2020
  2285	
 1606	leetcode.com Find Servers That Handled Most Number of Requests  Biweekly Contest 36
 array greedy heap (priority queue) ordered set
 May 2, 2020
  2284	
-1434	leetcode.com Number of Ways to Wear Di…ferent Hats to Each Other  Biweekly Contest 25
+1434	leetcode.com Number of Ways to Wear Different Hats to Each Other  Biweekly Contest 25
 array bit manipulation bitmask dynamic programming
 Oct. 17, 2021
  2283	
@@ -2103,10 +2103,10 @@ Aug. 17, 2024
 array dynamic programming enumeration matrix
 Aug. 31, 2025
  2276	
-3670	leetcode.com Maximum Product of Two In…egers With No Common Bits  Weekly Contest 465
+3670	leetcode.com Maximum Product of Two Integers With No Common Bits  Weekly Contest 465
 Oct. 26, 2025
  2276	
-3729	leetcode.com Count Distinct Subarrays…ible by K in Sorted Array  Weekly Contest 473
+3729	leetcode.com Count Distinct Subarrays Divisible by K in Sorted Array  Weekly Contest 473
 array hash table prefix sum
 Sept. 21, 2019
  2275	
@@ -2201,7 +2201,7 @@ March 17, 2019
 dynamic programming math
 Feb. 17, 2024
  2257	
-3041	leetcode.com Maximize Consecutive Elem…Array After Modification  Biweekly Contest 124
+3041	leetcode.com Maximize Consecutive Elements in an Array After Modification  Biweekly Contest 124
 array dynamic programming sorting
 June 30, 2024
  2257	
@@ -2265,7 +2265,7 @@ Aug. 8, 2020
 bit manipulation hash table string
 May 17, 2020
  2244	
-1453	leetcode.com Maximum Number of Darts I…e of a Circular Dartboard  Weekly Contest 189
+1453	leetcode.com Maximum Number of Darts Inside of a Circular Dartboard  Weekly Contest 189
 array geometry math
 May 15, 2022
  2243	
@@ -2281,7 +2281,7 @@ May 13, 2018
 depth-first search dynamic programming graph tree
 Feb. 6, 2022
  2242	
-2167	leetcode.com Minimum Time to Remove Al…Containing Illegal Goods  Weekly Contest 279
+2167	leetcode.com Minimum Time to Remove All Cars Containing Illegal Goods  Weekly Contest 279
 dynamic programming string
 April 27, 2025
  2242	
@@ -2376,7 +2376,7 @@ Aug. 30, 2020
 array breadth-first search depth-first search matrix strongly connected component
 Feb. 5, 2022
  2225	
-2163	leetcode.com Minimum Difference in Sum…After Removal of Elements  Biweekly Contest 71
+2163	leetcode.com Minimum Difference in Sums After Removal of Elements  Biweekly Contest 71
 array dynamic programming heap (priority queue)
 Sept. 7, 2025
  2223	
@@ -2387,7 +2387,7 @@ Aug. 14, 2022
 array graph theory matrix sorting topological sort union-find
 Nov. 11, 2023
  2222	
-2930	leetcode.com Number of Strings Which C…nged to Contain Substring  Biweekly Contest 117
+2930	leetcode.com Number of Strings Which Can Be Rearranged to Contain Substring  Biweekly Contest 117
 combinatorics dynamic programming math
 March 15, 2026
  2221	
@@ -2442,7 +2442,7 @@ Feb. 21, 2021
 dynamic programming string
 Sept. 19, 2021
  2209	
-2010	leetcode.com The Number of Seniors and…rs to Join the Company II database   
+2010	leetcode.com The Number of Seniors and Juniors to Join the Company II
 database
 Dec. 11, 2022
  2209	
@@ -2470,7 +2470,7 @@ Aug. 19, 2018
 array math sorting
 Aug. 27, 2023
  2202	
-2835	leetcode.com Minimum Operations to For…bsequence With Target Sum  Weekly Contest 360
+2835	leetcode.com Minimum Operations to Form Subsequence With Target Sum  Weekly Contest 360
 array bit manipulation greedy
 Dec. 13, 2020
  2202	
@@ -2478,7 +2478,7 @@ Dec. 13, 2020
 array dynamic programming sorting
 April 19, 2020
  2201	
-1420	leetcode.com Build Array Where You Can…mum Exactly K Comparisons  Weekly Contest 185
+1420	leetcode.com Build Array Where You Can Find The Maximum Exactly K Comparisons  Weekly Contest 185
 dynamic programming prefix sum
 Nov. 7, 2021
  2200	
@@ -2512,7 +2512,7 @@ May 10, 2026
 3928	leetcode.com Minimum Cost to Buy Apples II  Weekly Contest 501
 Sept. 29, 2024
  2190	
-3306	leetcode.com Count of Substrings Conta…Vowel and K Consonants II  Weekly Contest 417
+3306	leetcode.com Count of Substrings Containing Every Vowel and K Consonants II  Weekly Contest 417
 hash table sliding window string
 Dec. 26, 2021
  2190	
@@ -2539,7 +2539,7 @@ Jan. 17, 2026
 3812	leetcode.com Minimum Edge Toggles on a Tree  Biweekly Contest 174
 Feb. 1, 2026
  2186	
-3830	leetcode.com Longest Alternating Subar…oving At Most One Element  Weekly Contest 487
+3830	leetcode.com Longest Alternating Subarray After Removing At Most One Element  Weekly Contest 487
 array dynamic programming enumeration
 Oct. 22, 2017
  2185	
@@ -2567,7 +2567,7 @@ March 27, 2022
 array dynamic programming prefix sum
 June 28, 2020
  2173	
-1498	leetcode.com Number of Subsequences Th…y the Given Sum Condition  Weekly Contest 195
+1498	leetcode.com Number of Subsequences That Satisfy the Given Sum Condition  Weekly Contest 195
 array binary search sorting two pointers
 Oct. 15, 2017
  2171	
@@ -2613,7 +2613,7 @@ Oct. 1, 2017
 breadth-first search depth-first search graph union find
 Dec. 1, 2024
  2163	
-3373	leetcode.com Maximize the Number of Ta…After Connecting Trees II  Weekly Contest 426
+3373	leetcode.com Maximize the Number of Target Nodes After Connecting Trees II  Weekly Contest 426
 breadth-first search depth-first search tree
 April 13, 2024
  2162	
@@ -2641,7 +2641,7 @@ Sept. 16, 2018
 enumeration math
 May 3, 2020
  2161	
-1439	leetcode.com Find the Kth Smallest Sum…a Matrix With Sorted Rows  Weekly Contest 187
+1439	leetcode.com Find the Kth Smallest Sum of a Matrix With Sorted Rows  Weekly Contest 187
 array binary search heap (priority queue) matrix
 May 10, 2020
  2160	
@@ -2689,7 +2689,7 @@ Nov. 14, 2020
 database
 Sept. 6, 2020
  2152	
-1579	leetcode.com Remove Max Number of Edge…p Graph Fully Traversable  Weekly Contest 205
+1579	leetcode.com Remove Max Number of Edges to Keep Graph Fully Traversable  Weekly Contest 205
 graph union find
 Sept. 23, 2018
  2150	
@@ -2767,7 +2767,7 @@ Aug. 14, 2022
 dynamic programming math
 Dec. 6, 2025
  2139	
-3768	leetcode.com Minimum Inversion Count i…Subarrays of Fixed Length  Biweekly Contest 171
+3768	leetcode.com Minimum Inversion Count in Subarrays of Fixed Length  Biweekly Contest 171
 array segment tree sliding window
 March 29, 2026
  2138	
@@ -2802,7 +2802,7 @@ March 24, 2024
 array string trie
 April 25, 2026
  2129	
-3911	leetcode.com K-th Smallest Remaining E…teger in Subarray Queries  Biweekly Contest 181
+3911	leetcode.com K-th Smallest Remaining Even Integer in Subarray Queries  Biweekly Contest 181
 Nov. 26, 2017
  2129	
 732	leetcode.com My Calendar III  
@@ -2832,7 +2832,7 @@ Dec. 28, 2025
 3791	leetcode.com Number of Balanced Integers in a Range  Weekly Contest 482
 Nov. 6, 2016
  2125	
-446	leetcode.com Arithmetic Slices II - Subsequence  Smarking Alg…hm Contest 3
+446	leetcode.com Arithmetic Slices II - Subsequence  Smarking Algorithm Contest 3
 array dynamic programming
 Nov. 19, 2023
  2125	
@@ -2844,7 +2844,7 @@ July 18, 2021
 array dynamic programming
 Oct. 22, 2023
  2124	
-2910	leetcode.com Minimum Number of Groups…Create a Valid Assignment  Weekly Contest 368
+2910	leetcode.com Minimum Number of Groups to Create a Valid Assignment  Weekly Contest 368
 array greedy hash table
 Oct. 2, 2022
  2124	
@@ -2868,11 +2868,11 @@ Aug. 21, 2021
 dynamic programming graph shortest path topological sort
 Nov. 9, 2024
  2121	
-3347	leetcode.com Maximum Frequency of an E…Performing Operations II  Biweekly Contest 143
+3347	leetcode.com Maximum Frequency of an Element After Performing Operations II  Biweekly Contest 143
 array binary search prefix sum sliding window sorting
 Aug. 29, 2021
  2121	
-1986	leetcode.com Minimum Number of Work Se…sions to Finish the Tasks  Weekly Contest 256
+1986	leetcode.com Minimum Number of Work Sessions to Finish the Tasks  Weekly Contest 256
 array backtracking bit manipulation bitmask dynamic programming
 Aug. 20, 2016
  2121	
@@ -2907,7 +2907,7 @@ Sept. 28, 2025
 3699	leetcode.com Number of ZigZag Arrays I  Weekly Contest 469
 April 26, 2025
  2116	
-3529	leetcode.com Count Cells in Overlappin…l and Vertical Substrings  Biweekly Contest 155
+3529	leetcode.com Count Cells in Overlapping Horizontal and Vertical Substrings  Biweekly Contest 155
 array hash function matrix rolling hash string string matching
 July 24, 2021
  2116	
@@ -2923,7 +2923,7 @@ Nov. 14, 2020
 array breadth-first search dynamic programming
 Feb. 5, 2023
  2113	
-2557	leetcode.com Maximum Number of Integer…to Choose From a Range II   
+2557	leetcode.com Maximum Number of Integers to Choose From a Range II
 array binary search greedy sorting
 Aug. 25, 2019
  2113	
@@ -2931,7 +2931,7 @@ Aug. 25, 2019
 design hash table heap (priority queue) stack
 Oct. 8, 2023
  2111	
-2892	leetcode.com Minimizing Array After Re…Pairs With Their Product   
+2892	leetcode.com Minimizing Array After Replacing Pairs With Their Product
 array dynamic programming greedy
 June 25, 2022
  2111	
@@ -3003,11 +3003,11 @@ June 25, 2023
 array simulation sorting stack
 May 2, 2021
  2102	
-1850	leetcode.com Minimum Adjacent Swaps to…h the Kth Smallest Number  Weekly Contest 239
+1850	leetcode.com Minimum Adjacent Swaps to Reach the Kth Smallest Number  Weekly Contest 239
 greedy string two pointers
 March 1, 2020
  2102	
-1368	leetcode.com Minimum Cost to Make at L…One Valid Path in a Grid  Weekly Contest 178
+1368	leetcode.com Minimum Cost to Make at Least One Valid Path in a Grid  Weekly Contest 178
 array breadth-first search graph heap (priority queue) matrix shortest path
 Nov. 13, 2021
  2102	
@@ -3019,7 +3019,7 @@ Jan. 27, 2019
 array bit manipulation hash table
 Oct. 23, 2016
  2101	
-440	leetcode.com K-th Smallest in Lexicographical Order  Smarking Alg…ithm Contest
+440	leetcode.com K-th Smallest in Lexicographical Order  Smarking Algorithm Contest
 trie
 May 27, 2018
  2101	
@@ -3031,7 +3031,7 @@ July 24, 2022
 array binary search bit manipulation hash table
 July 20, 2025
  2100	
-3624	leetcode.com Number of Integers With P…count-Depth Equal to K II  Weekly Contest 459
+3624	leetcode.com Number of Integers With Popcount-Depth Equal to K II  Weekly Contest 459
 array segment tree
 Aug. 20, 2016
  2099	
@@ -3095,7 +3095,7 @@ June 20, 2021
 array binary search tree binary tree ordered set tree
 Feb. 21, 2021
  2090	
-1770	leetcode.com Maximum Score from Perfor…Multiplication Operations  Weekly Contest 229
+1770	leetcode.com Maximum Score from Performing Multiplication Operations  Weekly Contest 229
 array dynamic programming
 Feb. 4, 2023
  2089	
@@ -3115,7 +3115,7 @@ Nov. 1, 2020
 array combinatorics dynamic programming math
 Sept. 18, 2021
  2087	
-2009	leetcode.com Minimum Number of Operati…to Make Array Continuous  Biweekly Contest 61
+2009	leetcode.com Minimum Number of Operations to Make Array Continuous  Biweekly Contest 61
 array binary search hash table sliding window
 April 1, 2023
  2087	
@@ -3131,10 +3131,10 @@ April 15, 2023
 javascript
 Feb. 28, 2026
  2086	
-3854	leetcode.com Minimum Operations to Mak…Array Parity Alternating  Biweekly Contest 177
+3854	leetcode.com Minimum Operations to Make Array Parity Alternating  Biweekly Contest 177
 Sept. 2, 2023
  2086	
-2842	leetcode.com Count K-Subsequences of a…tring With Maximum Beauty  Biweekly Contest 112
+2842	leetcode.com Count K-Subsequences of a String With Maximum Beauty  Biweekly Contest 112
 combinatorics greedy hash table math string
 Feb. 4, 2018
  2086	
@@ -3146,7 +3146,7 @@ Jan. 30, 2022
 array backtracking bit manipulation bitmask dynamic programming geometry hash table math
 Jan. 9, 2021
  2085	
-1718	leetcode.com Construct the Lexicograph…ly Largest Valid Sequence  Biweekly Contest 43
+1718	leetcode.com Construct the Lexicographically Largest Valid Sequence  Biweekly Contest 43
 array backtracking
 Nov. 8, 2025
  2085	
@@ -3154,7 +3154,7 @@ Nov. 8, 2025
 array divide and conquer hash table merge sort prefix sum segment tree
 Aug. 3, 2024
  2085	
-3240	leetcode.com Minimum Number of Flips t…inary Grid Palindromic II  Biweekly Contest 136
+3240	leetcode.com Minimum Number of Flips to Make Binary Grid Palindromic II  Biweekly Contest 136
 array matrix two pointers
 March 28, 2021
  2084	
@@ -3166,7 +3166,7 @@ Aug. 24, 2019
 graph heap (priority queue) minimum spanning tree union find
 Oct. 23, 2022
  2084	
-2449	leetcode.com Minimum Number of Operati…ns to Make Arrays Similar  Weekly Contest 316
+2449	leetcode.com Minimum Number of Operations to Make Arrays Similar  Weekly Contest 316
 array greedy sorting
 Nov. 5, 2017
  2083	
@@ -3228,7 +3228,7 @@ Jan. 29, 2017
 array breadth-first search depth-first search graph heap (priority queue) matrix shortest path string
 Oct. 31, 2020
  2077	
-1639	leetcode.com Number of Ways to Form a…String Given a Dictionary  Biweekly Contest 38
+1639	leetcode.com Number of Ways to Form a Target String Given a Dictionary  Biweekly Contest 38
 array dynamic programming string
 Jan. 30, 2022
  2077	
@@ -3302,7 +3302,7 @@ March 2, 2024
 database
 May 6, 2018
  2069	
-828	leetcode.com Count Unique Characters o…strings of a Given String  Weekly Contest 83
+828	leetcode.com Count Unique Characters of All Substrings of a Given String  Weekly Contest 83
 dynamic programming hash table string
 Aug. 11, 2024
  2069	
@@ -3329,7 +3329,7 @@ Dec. 2, 2024
 database
 Dec. 15, 2025
  2065	
-3778	leetcode.com Minimum Distance Excludin…One Maximum Weighted Edge   
+3778	leetcode.com Minimum Distance Excluding One Maximum Weighted Edge
 May 9, 2021
  2065	
 1856	leetcode.com Maximum Subarray Min-Product  Weekly Contest 240
@@ -3340,7 +3340,7 @@ Nov. 5, 2023
 database
 April 13, 2024
  2063	
-3113	leetcode.com Find the Number of Subarr…dary Elements Are Maximum  Biweekly Contest 128
+3113	leetcode.com Find the Number of Subarrays Where Boundary Elements Are Maximum  Biweekly Contest 128
 array binary search monotonic stack stack
 Sept. 10, 2017
  2063	
@@ -3463,7 +3463,7 @@ May 1, 2022
 dynamic programming hash table string
 March 15, 2026
  2048	
-3872	leetcode.com Longest Arithmetic Sequen…nging At Most One Element  Weekly Contest 493
+3872	leetcode.com Longest Arithmetic Sequence After Changing At Most One Element  Weekly Contest 493
 array enumeration
 Dec. 25, 2021
  2047	
@@ -3551,7 +3551,7 @@ Oct. 12, 2025
 array greedy heap (priority queue)
 May 5, 2024
  2041	
-3135	leetcode.com Equalize Strings by Addin…moving Characters at Ends   
+3135	leetcode.com Equalize Strings by Adding or Removing Characters at Ends
 binary search dynamic programming hash function sliding window string
 Sept. 7, 2025
  2041	
@@ -3593,7 +3593,7 @@ Oct. 18, 2020
 array dynamic programming sorting
 Dec. 20, 2025
  2038	
-3782	leetcode.com Last Remaining Integer Af…ating Deletion Operations  Biweekly Contest 172
+3782	leetcode.com Last Remaining Integer After Alternating Deletion Operations  Biweekly Contest 172
 math recursion
 March 16, 2025
  2038	
@@ -3617,7 +3617,7 @@ March 8, 2026
 divide and conquer prefix sum string
 Jan. 19, 2025
  2036	
-3428	leetcode.com Maximum and Minimum Sums…Most Size K Subsequences  Weekly Contest 433
+3428	leetcode.com Maximum and Minimum Sums of at Most Size K Subsequences  Weekly Contest 433
 array combinatorics dynamic programming math sorting
 Jan. 26, 2020
  2036	
@@ -3637,7 +3637,7 @@ Sept. 4, 2021
 array greedy
 Sept. 18, 2021
  2034	
-2004	leetcode.com The Number of Seniors and…niors to Join the Company database   
+2004	leetcode.com The Number of Seniors and Juniors to Join the Company
 database
 Aug. 20, 2016
  2034	
@@ -3645,7 +3645,7 @@ Aug. 20, 2016
 array binary search matrix ordered set prefix sum
 Nov. 26, 2023
  2033	
-2948	leetcode.com Make Lexicographically Sm…rray by Swapping Elements  Weekly Contest 373
+2948	leetcode.com Make Lexicographically Smallest Array by Swapping Elements  Weekly Contest 373
 array sorting union find
 March 23, 2025
  2033	
@@ -3673,7 +3673,7 @@ Oct. 13, 2019
 array dynamic programming
 March 7, 2020
  2030	
-1371	leetcode.com Find the Longest Substrin…ing Vowels in Even Counts  Biweekly Contest 21
+1371	leetcode.com Find the Longest Substring Containing Vowels in Even Counts  Biweekly Contest 21
 bit manipulation hash table prefix sum string
 May 14, 2022
  2030	
@@ -3697,7 +3697,7 @@ April 24, 2022
 array binary search hash table ordered set prefix sum sorting
 Oct. 22, 2023
  2028	
-2907	leetcode.com Maximum Profitable Triple…With Increasing Prices I   
+2907	leetcode.com Maximum Profitable Triplets With Increasing Prices I
 array binary indexed tree segment tree
 Oct. 26, 2024
  2027	
@@ -3732,7 +3732,7 @@ July 13, 2025
 simulation string
 Oct. 29, 2023
  2022	
-2919	leetcode.com Minimum Increment Operati…s to Make Array Beautiful  Weekly Contest 369
+2919	leetcode.com Minimum Increment Operations to Make Array Beautiful  Weekly Contest 369
 array dynamic programming
 Feb. 16, 2020
  2022	
@@ -3748,7 +3748,7 @@ Aug. 26, 2018
 design hash table ordered set stack
 Nov. 13, 2022
  2021	
-2472	leetcode.com Maximum Number of Non-ove…ing Palindrome Substrings  Weekly Contest 319
+2472	leetcode.com Maximum Number of Non-overlapping Palindrome Substrings  Weekly Contest 319
 dynamic programming string
 Sept. 12, 2021
  2020	
@@ -3840,7 +3840,7 @@ Nov. 27, 2022
 array hash table prefix sum
 June 6, 2021
  2009	
-1888	leetcode.com Minimum Number of Flips t…Binary String Alternating  Weekly Contest 244
+1888	leetcode.com Minimum Number of Flips to Make the Binary String Alternating  Weekly Contest 244
 dynamic programming greedy sliding window string
 May 18, 2025
  2009	
@@ -3953,7 +3953,7 @@ Aug. 29, 2021
 array hash table prefix sum
 Oct. 18, 2020
  1997	
-1625	leetcode.com Lexicographically Smalles…After Applying Operations  Weekly Contest 211
+1625	leetcode.com Lexicographically Smallest String After Applying Operations  Weekly Contest 211
 breadth-first search depth-first search enumeration string
 Dec. 15, 2019
  1996	
@@ -3988,7 +3988,7 @@ Feb. 15, 2026
 3844	leetcode.com Longest Almost-Palindromic Substring  Weekly Contest 489
 Aug. 22, 2021
  1994	
-1981	leetcode.com Minimize the Difference B…arget and Chosen Elements  Weekly Contest 255
+1981	leetcode.com Minimize the Difference Between Target and Chosen Elements  Weekly Contest 255
 array dynamic programming matrix
 Jan. 4, 2026
  1994	
@@ -4008,7 +4008,7 @@ Oct. 10, 2021
 array binary indexed tree binary search divide and conquer hash table merge sort ordered set segment tree
 Dec. 27, 2024
  1992	
-3400	leetcode.com Maximum Number of Matchin…ndices After Right Shifts   
+3400	leetcode.com Maximum Number of Matching Indices After Right Shifts
 array simulation two pointers
 Nov. 30, 2019
  1992	
@@ -4094,7 +4094,7 @@ March 3, 2026
 array hash table string
 July 14, 2025
  1982	
-3616	leetcode.com Number of Student Replacements   
+3616	leetcode.com Coupon Code Validator   
 array simulation
 Feb. 13, 2025
  1982	
@@ -4150,7 +4150,7 @@ Aug. 20, 2016
 breadth-first search hash table string
 Jan. 24, 2021
  1974	
-1737	leetcode.com Change Minimum Characters…y One of Three Conditions  Weekly Contest 225
+1737	leetcode.com Change Minimum Characters to Satisfy One of Three Conditions  Weekly Contest 225
 counting hash table prefix sum string
 June 18, 2017
  1974	
@@ -4289,7 +4289,7 @@ July 4, 2021
 array binary search sliding window
 Oct. 9, 2022
  1958	
-2434	leetcode.com Using a Robot to Print th…aphically Smallest String  Weekly Contest 314
+2434	leetcode.com Using a Robot to Print the Lexicographically Smallest String  Weekly Contest 314
 greedy hash table stack string
 June 8, 2025
  1957	
@@ -4393,7 +4393,7 @@ Aug. 10, 2019
 hash table string
 Aug. 8, 2021
  1946	
-1964	leetcode.com Find the Longest Valid Ob…e Course at Each Position  Weekly Contest 253
+1964	leetcode.com Find the Longest Valid Obstacle Course at Each Position  Weekly Contest 253
 array binary indexed tree binary search
 Aug. 20, 2016
  1946	
@@ -4417,7 +4417,7 @@ March 21, 2021
 binary search greedy
 May 16, 2020
  1942	
-1449	leetcode.com Form Largest Integer With…its That Add up to Target  Biweekly Contest 26
+1449	leetcode.com Form Largest Integer With Digits That Add up to Target  Biweekly Contest 26
 array dynamic programming
 July 16, 2023
  1942	
@@ -4483,7 +4483,7 @@ Aug. 20, 2016
 binary tree breadth-first search depth-first search design string tree
 July 30, 2023
  1937	
-2795	leetcode.com Parallel Execution of Pro…ividual Results Retrieval javascript   
+2795	leetcode.com Parallel Execution of Promises for Individual Results Retrieval
 javascript
 Oct. 25, 2020
  1937	
@@ -4495,7 +4495,7 @@ Dec. 18, 2016
 design doubly-linked list hash table linked list
 April 23, 2023
  1936	
-2654	leetcode.com Minimum Number of Operati…Array Elements Equal to 1  Weekly Contest 342
+2654	leetcode.com Minimum Number of Operations to Make All Array Elements Equal to 1  Weekly Contest 342
 array math number theory
 Aug. 20, 2016
  1936	
@@ -4559,7 +4559,7 @@ April 28, 2024
 bit manipulation
 Oct. 19, 2025
  1932	
-3720	leetcode.com Lexicographically Smalles…ation Greater Than Target  Weekly Contest 472
+3720	leetcode.com Lexicographically Smallest Permutation Greater Than Target  Weekly Contest 472
 counting enumeration greedy hash table string
 April 27, 2024
  1932	
@@ -4595,7 +4595,7 @@ June 30, 2024
 array dynamic programming
 March 2, 2024
  1929	
-3067	leetcode.com Count Pairs of Connectabl…n a Weighted Tree Network  Biweekly Contest 125
+3067	leetcode.com Count Pairs of Connectable Servers in a Weighted Tree Network  Biweekly Contest 125
 array depth-first search tree
 Oct. 15, 2022
  1929	
@@ -4643,7 +4643,7 @@ Aug. 16, 2020
 array binary search sorting
 Sept. 5, 2020
  1925	
-1574	leetcode.com Shortest Subarray to be R…oved to Make Array Sorted  Biweekly Contest 34
+1574	leetcode.com Shortest Subarray to be Removed to Make Array Sorted  Biweekly Contest 34
 array binary search monotonic stack stack two pointers
 May 21, 2023
  1925	
@@ -4659,7 +4659,7 @@ April 18, 2020
 dynamic programming string
 July 16, 2023
  1923	
-2776	leetcode.com Convert Callback Based Fu…to Promise Based Function javascript   
+2776	leetcode.com Convert Callback Based Function to Promise Based Function
 javascript
 Dec. 25, 2022
  1923	
@@ -4719,7 +4719,7 @@ Aug. 20, 2016
 array binary indexed tree binary search divide and conquer merge sort ordered set segment tree
 Aug. 20, 2016
  1920	
-158	leetcode.com Read N Characters Given r…II - Call Multiple Times   
+158	leetcode.com Read N Characters Given read4 II - Call Multiple Times
 array interactive simulation
 May 7, 2023
  1920	
@@ -4727,7 +4727,7 @@ May 7, 2023
 array binary tree dynamic programming greedy tree
 March 20, 2021
  1920	
-1794	leetcode.com Count Pairs of Equal Subs…s With Minimum Difference   
+1794	leetcode.com Count Pairs of Equal Substrings With Minimum Difference
 greedy hash table string
 Aug. 23, 2020
  1919	
@@ -4822,7 +4822,7 @@ Aug. 20, 2016
 dynamic programming math recursion
 March 16, 2024
  1911	
-3081	leetcode.com Replace Question Marks in…ing to Minimize Its Value  Biweekly Contest 126
+3081	leetcode.com Replace Question Marks in String to Minimize Its Value  Biweekly Contest 126
 counting greedy hash table heap (priority queue) sorting string
 April 15, 2023
  1911	
@@ -4913,7 +4913,7 @@ May 6, 2025
 array prefix sum
 April 27, 2024
  1904	
-3125	leetcode.com Maximum Number That Makes…esult of Bitwise AND Zero   
+3125	leetcode.com Maximum Number That Makes Result of Bitwise AND Zero
 greedy sorting string
 Nov. 22, 2020
  1904	
@@ -4921,7 +4921,7 @@ Nov. 22, 2020
 array greedy sorting
 July 8, 2025
  1904	
-3611	leetcode.com Find Overbooked Employees database  
+3611	leetcode.com Find Overlapping Shifts II  
 database
 Oct. 21, 2024
  1904	
@@ -4957,7 +4957,7 @@ Oct. 26, 2025
 array greedy sorting two pointers
 April 29, 2025
  1901	
-3535	leetcode.com Unit Conversion II   
+3535	leetcode.com Path Existence Queries in a Graph II   
 array breadth-first search depth-first search graph math
 Nov. 23, 2025
  1900	
@@ -5043,7 +5043,7 @@ Jan. 29, 2023
 array greedy sorting
 Oct. 29, 2022
  1894	
-2450	leetcode.com Number of Distinct Binary…After Applying Operations   
+2450	leetcode.com Number of Distinct Binary Strings After Applying Operations
 math string
 June 12, 2022
  1893	
@@ -5055,7 +5055,7 @@ Aug. 20, 2016
 data stream design heap (priority queue) sorting two pointers
 Dec. 20, 2024
  1892	
-3391	leetcode.com Design a 3D Binary Matrix…Efficient Layer Tracking   
+3391	leetcode.com Design a 3D Binary Matrix with Efficient Layer Tracking
 array design hash table heap (priority queue) matrix ordered set
 Feb. 17, 2025
  1892	
@@ -5079,7 +5079,7 @@ Nov. 28, 2020
 array binary search dynamic programming greedy
 May 11, 2024
  1889	
-3144	leetcode.com Minimum Substring Partiti…Equal Character Frequency  Biweekly Contest 130
+3144	leetcode.com Minimum Substring Partition of Equal Character Frequency  Biweekly Contest 130
 counting dynamic programming hash table string
 Aug. 20, 2016
  1889	
@@ -5126,7 +5126,7 @@ Aug. 20, 2016
 array heap (priority queue) monotonic queue queue sliding window
 Oct. 26, 2025
  1886	
-3728	leetcode.com Stable Subarrays With Equ…Boundary and Interior Sum  Weekly Contest 473
+3728	leetcode.com Stable Subarrays With Equal Boundary and Interior Sum  Weekly Contest 473
 array hash table prefix sum
 March 18, 2023
  1885	
@@ -5194,7 +5194,7 @@ March 22, 2020
 hash function rolling hash string string matching
 Dec. 1, 2024
  1879	
-3372	leetcode.com Maximize the Number of Ta…After Connecting Trees I  Weekly Contest 426
+3372	leetcode.com Maximize the Number of Target Nodes After Connecting Trees I  Weekly Contest 426
 breadth-first search depth-first search tree
 May 12, 2019
  1878	
@@ -5206,7 +5206,7 @@ Aug. 18, 2019
 string two pointers
 Aug. 13, 2023
  1878	
-2817	leetcode.com Minimum Absolute Differen…Elements With Constraint  Weekly Contest 358
+2817	leetcode.com Minimum Absolute Difference Between Elements With Constraint  Weekly Contest 358
 array binary search ordered set
 Aug. 2, 2020
  1878	
@@ -5234,7 +5234,7 @@ July 30, 2017
 greedy queue string
 July 25, 2020
  1875	
-1526	leetcode.com Minimum Number of Increme…ys to Form a Target Array  Biweekly Contest 31
+1526	leetcode.com Minimum Number of Increments on Subarrays to Form a Target Array  Biweekly Contest 31
 array dynamic programming greedy monotonic stack stack
 Feb. 2, 2020
  1875	
@@ -5258,7 +5258,7 @@ July 1, 2025
 database
 Oct. 30, 2016
  1874	
-444	leetcode.com Sequence Reconstruction   Smarking Alg…hm Contest 2
+444	leetcode.com Sequence Reconstruction   Smarking Algorithm Contest 2
 array graph topological sort
 April 25, 2021
  1873	
@@ -5298,7 +5298,7 @@ March 11, 2018
 dynamic programming
 Sept. 12, 2021
  1868	
-2002	leetcode.com Maximum Product of the Le…Palindromic Subsequences  Weekly Contest 258
+2002	leetcode.com Maximum Product of the Length of Two Palindromic Subsequences  Weekly Contest 258
 backtracking bit manipulation bitmask dynamic programming string
 Oct. 31, 2021
  1868	
@@ -5314,15 +5314,15 @@ June 30, 2019
 recursion stack string
 Dec. 24, 2023
  1866	
-2975	leetcode.com Maximum Square Area by Re…oving Fences From a Field  Weekly Contest 377
+2975	leetcode.com Maximum Square Area by Removing Fences From a Field  Weekly Contest 377
 array enumeration hash table
 Dec. 25, 2021
  1865	
-2113	leetcode.com Elements in Array After R…ng and Replacing Elements   
+2113	leetcode.com Elements in Array After Removing and Replacing Elements
 array
 Oct. 15, 2022
  1865	
-2436	leetcode.com Minimum Split Into Subarr…With GCD Greater Than One   
+2436	leetcode.com Minimum Split Into Subarrays With GCD Greater Than One
 array dynamic programming greedy math number theory
 Aug. 20, 2016
  1864	
@@ -5385,7 +5385,7 @@ Jan. 6, 2024
 database
 Nov. 9, 2024
  1856	
-3346	leetcode.com Maximum Frequency of an E…r Performing Operations I  Biweekly Contest 143
+3346	leetcode.com Maximum Frequency of an Element After Performing Operations I  Biweekly Contest 143
 array binary search prefix sum sliding window sorting
 Aug. 20, 2016
  1856	
@@ -5421,7 +5421,7 @@ Dec. 28, 2019
 array dynamic programming matrix
 Jan. 16, 2022
  1853	
-2137	leetcode.com Pour Water Between Bucket…o Make Water Levels Equal   
+2137	leetcode.com Pour Water Between Buckets to Make Water Levels Equal
 array binary search
 Oct. 23, 2022
  1853	
@@ -5441,7 +5441,7 @@ Aug. 20, 2016
 array hash table union-find
 Sept. 22, 2024
  1851	
-3298	leetcode.com Count Substrings That Can…ed to Contain a String II  Weekly Contest 416
+3298	leetcode.com Count Substrings That Can Be Rearranged to Contain a String II  Weekly Contest 416
 hash table sliding window string
 Dec. 18, 2016
  1851	
@@ -5457,7 +5457,7 @@ July 30, 2023
 enumeration greedy string
 Jan. 31, 2021
  1850	
-1744	leetcode.com Can You Eat Your Favorite…ndy on Your Favorite Day?  Weekly Contest 226
+1744	leetcode.com Can You Eat Your Favorite Candy on Your Favorite Day?  Weekly Contest 226
 array prefix sum
 April 30, 2017
  1850	
@@ -5468,7 +5468,7 @@ Aug. 3, 2025
 3639	leetcode.com Minimum Time to Activate String  Weekly Contest 461
 Jan. 31, 2026
  1850	
-3825	leetcode.com Longest Strictly Increasi…With Non-Zero Bitwise AND  Biweekly Contest 175
+3825	leetcode.com Longest Strictly Increasing Subsequence With Non-Zero Bitwise AND  Biweekly Contest 175
 array binary search bit manipulation enumeration
 Aug. 20, 2016
  1850	
@@ -5495,7 +5495,7 @@ June 8, 2024
 array dynamic programming hash table
 March 19, 2023
  1847	
-2598	leetcode.com Smallest Missing Non-nega…Integer After Operations  Weekly Contest 337
+2598	leetcode.com Smallest Missing Non-negative Integer After Operations  Weekly Contest 337
 array greedy hash table math
 Oct. 11, 2020
  1847	
@@ -5527,7 +5527,7 @@ Aug. 20, 2023
 array binary search dynamic programming hash table sorting
 June 13, 2020
  1844	
-1477	leetcode.com Find Two Non-overlapping…rays Each With Target Sum  Biweekly Contest 28
+1477	leetcode.com Find Two Non-overlapping Sub-arrays Each With Target Sum  Biweekly Contest 28
 array binary search dynamic programming hash table sliding window
 Aug. 27, 2017
  1844	
@@ -5535,7 +5535,7 @@ Aug. 27, 2017
 array math
 Nov. 24, 2019
  1844	
-1269	leetcode.com Number of Ways to Stay in…me Place After Some Steps  Weekly Contest 164
+1269	leetcode.com Number of Ways to Stay in the Same Place After Some Steps  Weekly Contest 164
 dynamic programming
 Oct. 3, 2020
  1843	
@@ -5551,7 +5551,7 @@ July 5, 2020
 array dynamic programming matrix monotonic stack stack
 Aug. 9, 2020
  1842	
-1546	leetcode.com Maximum Number of Non-Ove…ys With Sum Equals Target  Weekly Contest 201
+1546	leetcode.com Maximum Number of Non-Overlapping Subarrays With Sum Equals Target  Weekly Contest 201
 array greedy hash table prefix sum
 Feb. 26, 2023
  1842	
@@ -5603,7 +5603,7 @@ Aug. 10, 2019
 array hash table sorting
 Nov. 22, 2025
  1836	
-3752	leetcode.com Lexicographically Smalles…ation that Sums to Target  Biweekly Contest 170
+3752	leetcode.com Lexicographically Smallest Negated Permutation that Sums to Target  Biweekly Contest 170
 array greedy math sorting two pointers
 May 7, 2017
  1835	
@@ -5706,7 +5706,7 @@ March 18, 2023
 array design hash table sorting string
 Nov. 7, 2021
  1826	
-2064	leetcode.com Minimized Maximum of Prod…Distributed to Any Store  Weekly Contest 266
+2064	leetcode.com Minimized Maximum of Products Distributed to Any Store  Weekly Contest 266
 array binary search
 Oct. 16, 2021
  1826	
@@ -5714,7 +5714,7 @@ Oct. 16, 2021
 array breadth-first search graph
 Jan. 26, 2020
  1825	
-1334	leetcode.com Find the City With the Sm…s at a Threshold Distance  Weekly Contest 173
+1334	leetcode.com Find the City With the Smallest Number of Neighbors at a Threshold Distance  Weekly Contest 173
 dynamic programming graph shortest path
 Nov. 12, 2017
  1825	
@@ -5746,7 +5746,7 @@ July 9, 2022
 array binary search sorting two pointers
 Dec. 8, 2019
  1819	
-1284	leetcode.com Minimum Number of Flips t…ary Matrix to Zero Matrix  Weekly Contest 166
+1284	leetcode.com Minimum Number of Flips to Convert Binary Matrix to Zero Matrix  Weekly Contest 166
 array bit manipulation breadth-first search hash table matrix
 Aug. 28, 2016
  1819	
@@ -5818,7 +5818,7 @@ June 11, 2022
 array binary search prefix sum sliding window
 March 2, 2025
  1807	
-3472	leetcode.com Longest Palindromic Subse…fter at Most K Operations  Weekly Contest 439
+3472	leetcode.com Longest Palindromic Subsequence After at Most K Operations  Weekly Contest 439
 dynamic programming string
 Aug. 20, 2016
  1807	
@@ -5887,7 +5887,7 @@ Dec. 30, 2018
 array hash table string
 July 19, 2020
  1795	
-1519	leetcode.com Number of Nodes in the Su…-Tree With the Same Label  Weekly Contest 198
+1519	leetcode.com Number of Nodes in the Sub-Tree With the Same Label  Weekly Contest 198
 breadth-first search counting depth-first search hash table tree
 April 15, 2023
  1795	
@@ -5899,7 +5899,7 @@ Feb. 5, 2022
 enumeration math
 Oct. 20, 2024
  1794	
-3326	leetcode.com Minimum Division Operatio…Make Array Non Decreasing  Weekly Contest 420
+3326	leetcode.com Minimum Division Operations to Make Array Non Decreasing  Weekly Contest 420
 array greedy math number theory
 July 1, 2018
  1792	
@@ -5935,7 +5935,7 @@ June 23, 2019
 array binary search interactive
 May 2, 2021
  1787	
-1849	leetcode.com Splitting a String Into D…ending Consecutive Values  Weekly Contest 239
+1849	leetcode.com Splitting a String Into Descending Consecutive Values  Weekly Contest 239
 backtracking string
 Nov. 29, 2020
  1787	
@@ -5987,7 +5987,7 @@ June 26, 2022
 array dynamic programming
 July 5, 2025
  1781	
-3604	leetcode.com Minimum Time to Reach Des…ination in Directed Graph  Biweekly Contest 160
+3604	leetcode.com Minimum Time to Reach Destination in Directed Graph  Biweekly Contest 160
 graph heap (priority queue) shortest path
 Aug. 20, 2016
  1781	
@@ -6003,11 +6003,11 @@ July 24, 2022
 design hash table heap (priority queue) ordered set
 Sept. 22, 2024
  1780	
-3297	leetcode.com Count Substrings That Can…ged to Contain a String I  Weekly Contest 416
+3297	leetcode.com Count Substrings That Can Be Rearranged to Contain a String I  Weekly Contest 416
 hash table sliding window string
 Dec. 5, 2021
  1780	
-2096	leetcode.com Step-By-Step Directions F…nary Tree Node to Another  Weekly Contest 270
+2096	leetcode.com Step-By-Step Directions From a Binary Tree Node to Another  Weekly Contest 270
 binary tree depth-first search string tree
 March 7, 2020
  1780	
@@ -6019,7 +6019,7 @@ June 26, 2021
 array bit manipulation brainteaser dynamic programming game theory math
 Jan. 5, 2020
  1779	
-1312	leetcode.com Minimum Insertion Steps t…Make a String Palindrome  Weekly Contest 170
+1312	leetcode.com Minimum Insertion Steps to Make a String Palindrome  Weekly Contest 170
 dynamic programming string
 Aug. 20, 2016
  1779	
@@ -6115,7 +6115,7 @@ June 12, 2021
 array matrix prefix sum
 Aug. 28, 2022
  1771	
-2388	leetcode.com Change Null Values in a T…ble to the Previous Value database   
+2388	leetcode.com Change Null Values in a Table to the Previous Value
 database
 July 10, 2022
  1770	
@@ -6168,7 +6168,7 @@ April 3, 2021
 array breadth-first search depth-first search graph theory heap (priority queue) interactive matrix shortest path
 March 5, 2022
  1764	
-2192	leetcode.com All Ancestors of a Node i…a Directed Acyclic Graph  Biweekly Contest 73
+2192	leetcode.com All Ancestors of a Node in a Directed Acyclic Graph  Biweekly Contest 73
 breadth-first search depth-first search graph topological sort
 April 26, 2020
  1763	
@@ -6246,7 +6246,7 @@ May 27, 2018
 backtracking string
 July 7, 2019
  1752	
-1111	leetcode.com Maximum Nesting Depth of…Valid Parentheses Strings  Weekly Contest 144
+1111	leetcode.com Maximum Nesting Depth of Two Valid Parentheses Strings  Weekly Contest 144
 stack string
 Aug. 1, 2021
  1752	
@@ -6278,7 +6278,7 @@ July 21, 2019
 breadth-first search graph
 Nov. 12, 2023
  1750	
-2934	leetcode.com Minimum Operations to Max…e Last Elements in Arrays  Weekly Contest 371
+2934	leetcode.com Minimum Operations to Maximize Last Elements in Arrays  Weekly Contest 371
 array enumeration
 Dec. 26, 2021
  1749	
@@ -6330,7 +6330,7 @@ April 9, 2023
 array hash table prefix sum
 Dec. 31, 2023
  1742	
-2982	leetcode.com Find Longest Special Subs…ing That Occurs Thrice II  Weekly Contest 378
+2982	leetcode.com Find Longest Special Substring That Occurs Thrice II  Weekly Contest 378
 binary search counting hash table sliding window string
 Aug. 20, 2016
  1742	
@@ -6358,7 +6358,7 @@ Dec. 27, 2020
 array matrix simulation
 Nov. 8, 2025
  1740	
-3738	leetcode.com Longest Non-Decreasing Su…acing at Most One Element  Biweekly Contest 169
+3738	leetcode.com Longest Non-Decreasing Subarray After Replacing at Most One Element  Biweekly Contest 169
 array dynamic programming
 March 22, 2020
  1739	
@@ -6366,7 +6366,7 @@ March 22, 2020
 array breadth-first search depth-first search matrix union find
 June 5, 2022
  1737	
-2292	leetcode.com Products With Three or Mo…in Two Consecutive Years database   
+2292	leetcode.com Products With Three or More Orders in Two Consecutive Years
 database
 Aug. 14, 2022
  1737	
@@ -6390,7 +6390,7 @@ July 28, 2019
 array dynamic programming matrix
 Dec. 15, 2019
  1734	
-1292	leetcode.com Maximum Side Length of a…han or Equal to Threshold  Weekly Contest 167
+1292	leetcode.com Maximum Side Length of a Square with Sum Less than or Equal to Threshold  Weekly Contest 167
 array binary search matrix prefix sum
 Sept. 27, 2020
  1734	
@@ -6465,11 +6465,11 @@ Jan. 6, 2024
 breadth-first search dynamic programming memoization
 June 15, 2025
  1730	
-3584	leetcode.com Maximum Product of First…Elements of a Subsequence  Weekly Contest 454
+3584	leetcode.com Maximum Product of First and Last Elements of a Subsequence  Weekly Contest 454
 array two pointers
 June 2, 2024
  1729	
-3170	leetcode.com Lexicographically Minimum…ring After Removing Stars  Weekly Contest 400
+3170	leetcode.com Lexicographically Minimum String After Removing Stars  Weekly Contest 400
 greedy hash table heap (priority queue) stack string
 April 14, 2019
  1729	
@@ -6493,7 +6493,7 @@ Aug. 25, 2019
 hash table linked list
 Sept. 4, 2022
  1727	
-2400	leetcode.com Number of Ways to Reach a…ion After Exactly k Steps  Weekly Contest 309
+2400	leetcode.com Number of Ways to Reach a Position After Exactly k Steps  Weekly Contest 309
 combinatorics dynamic programming math
 Aug. 28, 2022
  1727	
@@ -6505,7 +6505,7 @@ Dec. 11, 2016
 string
 Dec. 29, 2024
  1727	
-3403	leetcode.com Find the Lexicographicall…est String From the Box I  Weekly Contest 430
+3403	leetcode.com Find the Lexicographically Largest String From the Box I  Weekly Contest 430
 March 24, 2019
  1726	
 1016	leetcode.com Binary String With Substrings Representing 1 To N  Weekly Contest 129
@@ -6547,7 +6547,7 @@ Sept. 18, 2022
 array counting string trie
 Oct. 22, 2017
  1723	
-714	leetcode.com Best Time to Buy and Sell…tock with Transaction Fee  Weekly Contest 55
+714	leetcode.com Best Time to Buy and Sell Stock with Transaction Fee  Weekly Contest 55
 array dynamic programming greedy
 Jan. 14, 2018
  1723	
@@ -6670,7 +6670,7 @@ Dec. 11, 2022
 array design hash table simulation
 March 28, 2026
  1708	
-3881	leetcode.com Direction Assignments wit…Exactly K Visible People  Biweekly Contest 179
+3881	leetcode.com Direction Assignments with Exactly K Visible People  Biweekly Contest 179
 Nov. 25, 2018
  1707	
 948	leetcode.com Bag of Tokens  Weekly Contest 112
@@ -6797,7 +6797,7 @@ Sept. 21, 2019
 breadth-first search
 Feb. 17, 2024
  1693	
-3040	leetcode.com Maximum Number of Operati…ns With the Same Score II  Biweekly Contest 124
+3040	leetcode.com Maximum Number of Operations With the Same Score II  Biweekly Contest 124
 array dynamic programming memoization
 Jan. 7, 2018
  1692	
@@ -6813,7 +6813,7 @@ July 31, 2022
 depth-first search graph
 Aug. 19, 2018
  1691	
-889	leetcode.com Construct Binary Tree fro…r and Postorder Traversal  Weekly Contest 98
+889	leetcode.com Construct Binary Tree from Preorder and Postorder Traversal  Weekly Contest 98
 array binary tree divide and conquer hash table tree
 Aug. 4, 2019
  1691	
@@ -6848,7 +6848,7 @@ Feb. 12, 2023
 array binary search sorting two pointers
 Sept. 20, 2020
  1688	
-1593	leetcode.com Split a String Into the M…mber of Unique Substrings  Weekly Contest 207
+1593	leetcode.com Split a String Into the Max Number of Unique Substrings  Weekly Contest 207
 backtracking hash table string
 Nov. 25, 2023
  1688	
@@ -6888,7 +6888,7 @@ Sept. 3, 2022
 array backtracking bit manipulation enumeration matrix
 April 30, 2017
  1686	
-558	leetcode.com Logical OR of Two Binary…Represented as Quad-Trees  
+558	leetcode.com Logical OR of Two Binary Grids Represented as Quad-Trees
 divide and conquer tree
 July 27, 2019
  1686	
@@ -6947,7 +6947,7 @@ Dec. 18, 2016
 array backtracking bit manipulation bitmask dynamic programming
 June 25, 2022
  1679	
-2314	leetcode.com The First Day of the Maxi…orded Degree in Each City database   
+2314	leetcode.com The First Day of the Maximum Recorded Degree in Each City
 database
 May 7, 2023
  1678	
@@ -6983,7 +6983,7 @@ July 24, 2021
 array counting hash table
 Dec. 10, 2023
  1676	
-2962	leetcode.com Count Subarrays Where Max…Appears at Least K Times  Weekly Contest 375
+2962	leetcode.com Count Subarrays Where Max Element Appears at Least K Times  Weekly Contest 375
 array sliding window
 June 21, 2020
  1675	
@@ -7058,7 +7058,7 @@ May 21, 2017
 math simulation string
 March 26, 2023
  1667	
-2602	leetcode.com Minimum Operations to Mak…All Array Elements Equal  Weekly Contest 338
+2602	leetcode.com Minimum Operations to Make All Array Elements Equal  Weekly Contest 338
 array binary search prefix sum sorting
 April 29, 2018
  1667	
@@ -7094,7 +7094,7 @@ March 31, 2019
 math
 Aug. 8, 2021
  1665	
-1963	leetcode.com Minimum Number of Swaps t…Make the String Balanced  Weekly Contest 253
+1963	leetcode.com Minimum Number of Swaps to Make the String Balanced  Weekly Contest 253
 greedy stack string two pointers
 Sept. 11, 2016
  1665	
@@ -7142,7 +7142,7 @@ Oct. 30, 2022
 greedy math
 Oct. 27, 2019
  1658	
-1239	leetcode.com Maximum Length of a Conca…ng with Unique Characters  Weekly Contest 160
+1239	leetcode.com Maximum Length of a Concatenated String with Unique Characters  Weekly Contest 160
 array backtracking bit manipulation string
 May 31, 2026
  1657	
@@ -7150,7 +7150,7 @@ May 31, 2026
 array dynamic programming greedy
 May 3, 2020
  1657	
-1438	leetcode.com Longest Continuous Subarr…ss Than or Equal to Limit  Weekly Contest 187
+1438	leetcode.com Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit  Weekly Contest 187
 array heap (priority queue) monotonic queue ordered set queue sliding window
 Feb. 3, 2019
  1656	
@@ -7178,7 +7178,7 @@ Oct. 7, 2018
 binary tree breadth-first search design tree
 Oct. 24, 2021
  1654	
-2046	leetcode.com Sort Linked List Already…ted Using Absolute Values   
+2046	leetcode.com Sort Linked List Already Sorted Using Absolute Values
 linked list sorting two pointers
 May 9, 2021
  1652	
@@ -7260,7 +7260,7 @@ Nov. 12, 2022
 dynamic programming
 June 8, 2025
  1644	
-3577	leetcode.com Count the Number of Compu…er Unlocking Permutations  Weekly Contest 453
+3577	leetcode.com Count the Number of Computer Unlocking Permutations  Weekly Contest 453
 array brainteaser combinatorics math
 April 10, 2022
  1643	
@@ -7284,7 +7284,7 @@ Aug. 4, 2019
 binary tree depth-first search tree
 Sept. 22, 2024
  1640	
-3296	leetcode.com Minimum Number of Seconds…Make Mountain Height Zero  Weekly Contest 416
+3296	leetcode.com Minimum Number of Seconds to Make Mountain Height Zero  Weekly Contest 416
 array binary search math
 Feb. 19, 2017
  1640	
@@ -7402,7 +7402,7 @@ June 11, 2017
 database
 Oct. 23, 2016
  1627	
-438	leetcode.com Find All Anagrams in a String  Smarking Alg…ithm Contest
+438	leetcode.com Find All Anagrams in a String  Smarking Algorithm Contest
 hash table sliding window string
 April 10, 2022
  1627	
@@ -7530,11 +7530,11 @@ June 16, 2019
 array breadth-first search matrix
 May 31, 2020
  1613	
-1466	leetcode.com Reorder Routes to Make Al…ths Lead to the City Zero  Weekly Contest 191
+1466	leetcode.com Reorder Routes to Make All Paths Lead to the City Zero  Weekly Contest 191
 breadth-first search depth-first search graph
 Feb. 22, 2020
  1613	
-1358	leetcode.com Number of Substrings Cont…ning All Three Characters  Biweekly Contest 20
+1358	leetcode.com Number of Substrings Containing All Three Characters  Biweekly Contest 20
 hash table sliding window string
 Aug. 20, 2016
  1612	
@@ -7542,7 +7542,7 @@ Aug. 20, 2016
 array sorting two pointers
 July 16, 2023
  1612	
-2779	leetcode.com Maximum Beauty of an Arra…After Applying Operation  Weekly Contest 354
+2779	leetcode.com Maximum Beauty of an Array After Applying Operation  Weekly Contest 354
 array binary search sliding window sorting
 Aug. 20, 2016
  1612	
@@ -7554,7 +7554,7 @@ April 2, 2022
 dynamic programming prefix sum string
 July 13, 2025
  1611	
-3613	leetcode.com Minimize Maximum Component Cost  Weekly Contest 458
+3613	leetcode.com Process String with Special Operations II  Weekly Contest 458
 binary search graph sort union find
 Aug. 20, 2016
  1611	
@@ -7598,11 +7598,11 @@ Oct. 2, 2021
 array ordered set prefix sum sorting
 Oct. 28, 2023
  1605	
-2915	leetcode.com Length of the Longest Sub…uence That Sums to Target  Biweekly Contest 116
+2915	leetcode.com Length of the Longest Subsequence That Sums to Target  Biweekly Contest 116
 array dynamic programming
 Nov. 13, 2022
  1604	
-2471	leetcode.com Minimum Number of Operati…rt a Binary Tree by Level  Weekly Contest 319
+2471	leetcode.com Minimum Number of Operations to Sort a Binary Tree by Level  Weekly Contest 319
 binary tree breadth-first search tree
 April 3, 2022
  1604	
@@ -7622,7 +7622,7 @@ March 10, 2024
 array hash table string trie
 Sept. 4, 2016
  1602	
-395	leetcode.com Longest Substring with At…st K Repeating Characters  Weekly Contest 3
+395	leetcode.com Longest Substring with At Least K Repeating Characters  Weekly Contest 3
 divide and conquer hash table sliding window string
 Aug. 20, 2016
  1602	
@@ -7658,7 +7658,7 @@ Oct. 17, 2020
 array binary search interactive string
 July 11, 2020
  1598	
-1509	leetcode.com Minimum Difference Betwee…lest Value in Three Moves  Biweekly Contest 30
+1509	leetcode.com Minimum Difference Between Largest and Smallest Value in Three Moves  Biweekly Contest 30
 array greedy sorting
 May 21, 2023
  1598	
@@ -7682,7 +7682,7 @@ March 4, 2018
 array binary search dynamic programming hash table sorting string trie
 Nov. 13, 2016
  1596	
-456	leetcode.com 132 Pattern  Smarking Alg…hm Contest 4
+456	leetcode.com 132 Pattern  Smarking Algorithm Contest 4
 array binary search monotonic stack ordered set stack
 Sept. 24, 2023
  1596	
@@ -7690,7 +7690,7 @@ Sept. 24, 2023
 array monotonic stack sorting stack
 Dec. 22, 2024
  1596	
-3397	leetcode.com Maximum Number of Distinc…Elements After Operations  Weekly Contest 429
+3397	leetcode.com Maximum Number of Distinct Elements After Operations  Weekly Contest 429
 Aug. 20, 2016
  1595	
 194	leetcode.com Transpose File shell  
@@ -7757,7 +7757,7 @@ April 22, 2018
 array hash table string trie
 May 15, 2022
  1589	
-2275	leetcode.com Largest Combination With…ise AND Greater Than Zero  Weekly Contest 293
+2275	leetcode.com Largest Combination With Bitwise AND Greater Than Zero  Weekly Contest 293
 array bit manipulation counting hash table
 Jan. 21, 2024
  1589	
@@ -7773,7 +7773,7 @@ May 12, 2019
 breadth-first search depth-first search graph
 Aug. 22, 2020
  1589	
-1558	leetcode.com Minimum Numbers of Functi…alls to Make Target Array  Biweekly Contest 33
+1558	leetcode.com Minimum Numbers of Function Calls to Make Target Array  Biweekly Contest 33
 array bit manipulation greedy
 Oct. 2, 2021
  1589	
@@ -7977,7 +7977,7 @@ Oct. 17, 2020
 array enumeration
 June 29, 2025
  1566	
-3598	leetcode.com Longest Common Prefix Bet…nt Strings After Removals  Weekly Contest 456
+3598	leetcode.com Longest Common Prefix Between Adjacent Strings After Removals  Weekly Contest 456
 array string
 July 10, 2021
  1566	
@@ -8025,7 +8025,7 @@ Aug. 8, 2020
 hash table string
 April 7, 2024
  1556	
-3107	leetcode.com Minimum Operations to Mak…edian of Array Equal to K  Weekly Contest 392
+3107	leetcode.com Minimum Operations to Make Median of Array Equal to K  Weekly Contest 392
 array greedy sorting
 Nov. 27, 2021
  1555	
@@ -8077,7 +8077,7 @@ Feb. 18, 2018
 breadth-first search depth-first search graph union find
 June 25, 2022
  1551	
-2316	leetcode.com Count Unreachable Pairs o…es in an Undirected Graph  Biweekly Contest 81
+2316	leetcode.com Count Unreachable Pairs of Nodes in an Undirected Graph  Biweekly Contest 81
 breadth-first search depth-first search graph union find
 Dec. 14, 2019
  1551	
@@ -8112,7 +8112,7 @@ May 14, 2017
 dynamic programming string
 Feb. 25, 2024
  1548	
-3047	leetcode.com Find the Largest Area of…are Inside Two Rectangles  Weekly Contest 386
+3047	leetcode.com Find the Largest Area of Square Inside Two Rectangles  Weekly Contest 386
 array geometry math
 Aug. 21, 2021
  1548	
@@ -8152,7 +8152,7 @@ Jan. 8, 2017
 geometry math randomized rejection sampling
 Aug. 1, 2021
  1545	
-1951	leetcode.com All the Pairs With the Ma…umber of Common Followers database   
+1951	leetcode.com All the Pairs With the Maximum Number of Common Followers
 database
 July 3, 2022
  1543	
@@ -8176,7 +8176,7 @@ March 14, 2026
 array counting greedy hash table
 July 21, 2024
  1539	
-3228	leetcode.com Maximum Number of Operati…s to Move Ones to the End  Weekly Contest 407
+3228	leetcode.com Maximum Number of Operations to Move Ones to the End  Weekly Contest 407
 counting greedy string
 July 7, 2019
  1539	
@@ -8191,7 +8191,7 @@ Sept. 30, 2018
 array hash table string
 Nov. 27, 2021
  1538	
-2086	leetcode.com Minimum Number of Food Bu…kets to Feed the Hamsters  Biweekly Contest 66
+2086	leetcode.com Minimum Number of Food Buckets to Feed the Hamsters  Biweekly Contest 66
 dynamic programming greedy string
 Oct. 21, 2018
  1537	
@@ -8199,7 +8199,7 @@ Oct. 21, 2018
 dynamic programming string
 May 17, 2020
  1536	
-1452	leetcode.com People Whose List of Favo…a Subset of Another List  Weekly Contest 189
+1452	leetcode.com People Whose List of Favorite Companies Is Not a Subset of Another List  Weekly Contest 189
 array hash table string
 Nov. 7, 2021
  1536	
@@ -8255,7 +8255,7 @@ Feb. 1, 2026
 array brainteaser game theory math
 Jan. 1, 2023
  1530	
-2522	leetcode.com Partition String Into Sub…ngs With Values at Most K  Weekly Contest 326
+2522	leetcode.com Partition String Into Substrings With Values at Most K  Weekly Contest 326
 dynamic programming greedy string
 Oct. 1, 2022
  1530	
@@ -8267,7 +8267,7 @@ July 29, 2018
 array dynamic programming game theory math
 Nov. 27, 2021
  1530	
-2084	leetcode.com Drop Type 1 Orders for Cu…tomers With Type 0 Orders database   
+2084	leetcode.com Drop Type 1 Orders for Customers With Type 0 Orders
 database
 Jan. 15, 2023
  1528	
@@ -8291,7 +8291,7 @@ March 8, 2020
 breadth-first search depth-first search tree
 Oct. 30, 2016
  1527	
-441	leetcode.com Arranging Coins  Smarking Alg…hm Contest 2
+441	leetcode.com Arranging Coins  Smarking Algorithm Contest 2
 binary search math
 Aug. 20, 2016
  1526	
@@ -8311,11 +8311,11 @@ Aug. 20, 2016
 array greedy heap (priority queue) prefix sum sorting two pointers
 April 18, 2020
  1524	
-1415	leetcode.com The k-th Lexicographical…Happy Strings of Length n  Biweekly Contest 24
+1415	leetcode.com The k-th Lexicographical String of All Happy Strings of Length n  Biweekly Contest 24
 backtracking string
 Nov. 13, 2016
  1524	
-454	leetcode.com 4Sum II  Smarking Alg…hm Contest 4
+454	leetcode.com 4Sum II  Smarking Algorithm Contest 4
 array hash table
 Nov. 23, 2025
  1524	
@@ -8339,7 +8339,7 @@ April 24, 2022
 array enumeration geometry hash table math
 May 23, 2026
  1522	
-3937	leetcode.com Minimum Operations to Mak…rray Modulo Alternating I  Biweekly Contest 183
+3937	leetcode.com Minimum Operations to Make Array Modulo Alternating I  Biweekly Contest 183
 Aug. 20, 2016
  1521	
 276	leetcode.com Paint Fence   
@@ -8437,7 +8437,7 @@ April 26, 2020
 array prefix sum sliding window
 April 10, 2022
  1512	
-2232	leetcode.com Minimize Result by Adding…Parentheses to Expression  Weekly Contest 288
+2232	leetcode.com Minimize Result by Adding Parentheses to Expression  Weekly Contest 288
 enumeration string
 Aug. 20, 2016
  1512	
@@ -8461,7 +8461,7 @@ Aug. 20, 2016
 binary tree depth-first search tree
 Nov. 6, 2016
  1509	
-453	leetcode.com Minimum Moves to Equal Array Elements  Smarking Alg…hm Contest 3
+453	leetcode.com Minimum Moves to Equal Array Elements  Smarking Algorithm Contest 3
 array math
 Sept. 5, 2020
  1508	
@@ -8485,11 +8485,11 @@ Jan. 31, 2021
 array hash table
 May 16, 2021
  1507	
-1864	leetcode.com Minimum Number of Swaps t…Binary String Alternating  Weekly Contest 241
+1864	leetcode.com Minimum Number of Swaps to Make the Binary String Alternating  Weekly Contest 241
 greedy string
 March 10, 2019
  1507	
-1008	leetcode.com Construct Binary Search T…e from Preorder Traversal  Weekly Contest 127
+1008	leetcode.com Construct Binary Search Tree from Preorder Traversal  Weekly Contest 127
 array binary search tree binary tree monotonic stack stack tree
 Aug. 20, 2016
  1507	
@@ -8561,7 +8561,7 @@ Aug. 20, 2016
 dynamic programming string two pointers
 Oct. 3, 2020
  1500	
-1604	leetcode.com Alert Using Same Key-Card…imes in a One Hour Period  Biweekly Contest 36
+1604	leetcode.com Alert Using Same Key-Card Three or More Times in a One Hour Period  Biweekly Contest 36
 array hash table sorting string
 Aug. 20, 2016
  1500	
@@ -8688,7 +8688,7 @@ Sept. 24, 2017
 backtracking enumeration hash table string
 Sept. 6, 2020
  1488	
-1577	leetcode.com Number of Ways Where Squa…to Product of Two Numbers  Weekly Contest 205
+1577	leetcode.com Number of Ways Where Square of Number Is Equal to Product of Two Numbers  Weekly Contest 205
 array hash table math two pointers
 Aug. 20, 2016
  1488	
@@ -8720,7 +8720,7 @@ Aug. 20, 2016
 breadth-first search dynamic programming math
 Jan. 8, 2022
  1485	
-2131	leetcode.com Longest Palindrome by Con…tenating Two Letter Words  Biweekly Contest 69
+2131	leetcode.com Longest Palindrome by Concatenating Two Letter Words  Biweekly Contest 69
 array counting greedy hash table string
 Feb. 3, 2019
  1485	
@@ -8740,7 +8740,7 @@ Sept. 29, 2019
 stack string
 Aug. 15, 2021
  1484	
-1968	leetcode.com Array With Elements Not E…l to Average of Neighbors  Weekly Contest 254
+1968	leetcode.com Array With Elements Not Equal to Average of Neighbors  Weekly Contest 254
 array greedy sorting
 March 19, 2022
  1484	
@@ -8895,7 +8895,7 @@ May 19, 2024
 array binary search prefix sum
 May 10, 2020
  1470	
-1442	leetcode.com Count Triplets That Can F…m Two Arrays of Equal XOR  Weekly Contest 188
+1442	leetcode.com Count Triplets That Can Form Two Arrays of Equal XOR  Weekly Contest 188
 array bit manipulation hash table math prefix sum
 Jan. 7, 2023
  1469	
@@ -8911,7 +8911,7 @@ July 4, 2021
 array greedy sorting
 Dec. 9, 2023
  1468	
-2958	leetcode.com Length of Longest Subarra…With at Most K Frequency  Biweekly Contest 119
+2958	leetcode.com Length of Longest Subarray With at Most K Frequency  Biweekly Contest 119
 array hash table sliding window
 Aug. 20, 2016
  1467	
@@ -8931,7 +8931,7 @@ Aug. 22, 2020
 database
 Sept. 29, 2024
  1467	
-3305	leetcode.com Count of Substrings Conta…Vowel and K Consonants I  Weekly Contest 417
+3305	leetcode.com Count of Substrings Containing Every Vowel and K Consonants I  Weekly Contest 417
 hash table sliding window string
 Oct. 8, 2017
  1466	
@@ -9189,7 +9189,7 @@ Aug. 20, 2016
 array dynamic programming
 May 30, 2020
  1444	
-1461	leetcode.com Check If a String Contain…ll Binary Codes of Size K  Biweekly Contest 27
+1461	leetcode.com Check If a String Contains All Binary Codes of Size K  Biweekly Contest 27
 bit manipulation hash function hash table rolling hash string
 Sept. 27, 2020
  1443	
@@ -9201,7 +9201,7 @@ Aug. 27, 2017
 array binary tree depth-first search hash table tree
 Nov. 2, 2025
  1443	
-3732	leetcode.com Maximum Product of Three…nts After One Replacement  Weekly Contest 474
+3732	leetcode.com Maximum Product of Three Elements After One Replacement  Weekly Contest 474
 array greedy math sorting
 Aug. 20, 2016
  1442	
@@ -9209,7 +9209,7 @@ Aug. 20, 2016
 array design iterator two pointers
 Oct. 23, 2016
  1442	
-439	leetcode.com Ternary Expression Parser   Smarking Alg…ithm Contest
+439	leetcode.com Ternary Expression Parser   Smarking Algorithm Contest
 recursion stack string
 Nov. 17, 2024
  1441	
@@ -9253,7 +9253,7 @@ Feb. 12, 2017
 binary search tree binary tree tree
 Feb. 6, 2021
  1437	
-1750	leetcode.com Minimum Length of String…ter Deleting Similar Ends  Biweekly Contest 45
+1750	leetcode.com Minimum Length of String After Deleting Similar Ends  Biweekly Contest 45
 string two pointers
 Dec. 22, 2019
  1437	
@@ -9261,11 +9261,11 @@ Dec. 22, 2019
 array greedy hash table sorting
 April 7, 2024
  1436	
-3106	leetcode.com Lexicographically Smalles…perations With Constraint  Weekly Contest 392
+3106	leetcode.com Lexicographically Smallest String After Operations With Constraint  Weekly Contest 392
 greedy string
 March 3, 2024
  1436	
-3070	leetcode.com Count Submatrices with To…ement and Sum Less Than k  Weekly Contest 387
+3070	leetcode.com Count Submatrices with Top-Left Element and Sum Less Than k  Weekly Contest 387
 array matrix prefix sum
 Sept. 24, 2023
  1436	
@@ -9328,7 +9328,7 @@ Aug. 20, 2016
 array backtracking depth-first search matrix string
 Aug. 20, 2016
  1430	
-34	leetcode.com Find First and Last Posit…f Element in Sorted Array  
+34	leetcode.com Find First and Last Position of Element in Sorted Array  
 array binary search
 Sept. 29, 2019
  1429	
@@ -9368,11 +9368,11 @@ Aug. 22, 2020
 graph
 Oct. 30, 2016
  1427	
-435	leetcode.com Non-overlapping Intervals  Smarking Alg…hm Contest 2
+435	leetcode.com Non-overlapping Intervals  Smarking Algorithm Contest 2
 array dynamic programming greedy sorting
 Jan. 3, 2026
  1427	
-3795	leetcode.com Minimum Subarray Length W…h Distinct Sum At Least K  Biweekly Contest 173
+3795	leetcode.com Minimum Subarray Length With Distinct Sum At Least K  Biweekly Contest 173
 array hash table sliding window
 Nov. 12, 2023
  1426	
@@ -9468,7 +9468,7 @@ Dec. 12, 2021
 array monotonic stack stack
 Sept. 15, 2019
  1419	
-1190	leetcode.com Reverse Substrings Betwee…Each Pair of Parentheses  Weekly Contest 154
+1190	leetcode.com Reverse Substrings Between Each Pair of Parentheses  Weekly Contest 154
 stack string
 June 6, 2026
  1419	
@@ -9535,7 +9535,7 @@ April 29, 2023
 array breadth-first search depth-first search matrix union find
 Oct. 15, 2023
  1413	
-2904	leetcode.com Shortest and Lexicographi…Smallest Beautiful String  Weekly Contest 367
+2904	leetcode.com Shortest and Lexicographically Smallest Beautiful String  Weekly Contest 367
 sliding window string
 March 29, 2020
  1412	
@@ -9626,7 +9626,7 @@ Aug. 20, 2016
 array design hash table string two pointers
 Dec. 31, 2023
  1403	
-2981	leetcode.com Find Longest Special Subs…ring That Occurs Thrice I  Weekly Contest 378
+2981	leetcode.com Find Longest Special Substring That Occurs Thrice I  Weekly Contest 378
 binary search counting hash table sliding window string
 March 22, 2020
  1403	
@@ -9696,7 +9696,7 @@ Aug. 20, 2016
 array dynamic programming
 Nov. 6, 2016
  1397	
-447	leetcode.com Number of Boomerangs  Smarking Alg…hm Contest 3
+447	leetcode.com Number of Boomerangs  Smarking Algorithm Contest 3
 array hash table math
 Dec. 7, 2025
  1397	
@@ -9720,7 +9720,7 @@ May 14, 2023
 array bit manipulation
 March 24, 2024
  1395	
-3091	leetcode.com Apply Operations to Make…reater Than or Equal to k  Weekly Contest 390
+3091	leetcode.com Apply Operations to Make Sum of Array Greater Than or Equal to k  Weekly Contest 390
 enumeration greedy math
 Aug. 20, 2016
  1395	
@@ -9792,7 +9792,7 @@ July 23, 2017
 dynamic programming string two pointers
 Oct. 29, 2023
  1388	
-2918	leetcode.com Minimum Equal Sum of Two…ays After Replacing Zeros  Weekly Contest 369
+2918	leetcode.com Minimum Equal Sum of Two Arrays After Replacing Zeros  Weekly Contest 369
 array greedy
 Oct. 16, 2016
  1388	
@@ -9840,7 +9840,7 @@ Nov. 6, 2016
 binary search tree binary tree breadth-first search depth-first search design string tree
 Dec. 4, 2016
  1384	
-426	leetcode.com Convert Binary Search Tre…Sorted Doubly Linked List   
+426	leetcode.com Convert Binary Search Tree to Sorted Doubly Linked List
 binary search tree binary tree depth-first search doubly-linked list linked list stack tree
 Oct. 9, 2016
  1384	
@@ -9868,7 +9868,7 @@ Aug. 20, 2016
 breadth-first search depth-first search stack
 Nov. 8, 2020
  1381	
-1647	leetcode.com Minimum Deletions to Make…racter Frequencies Unique  Weekly Contest 214
+1647	leetcode.com Minimum Deletions to Make Character Frequencies Unique  Weekly Contest 214
 greedy hash table sorting string
 April 30, 2023
  1380	
@@ -9876,7 +9876,7 @@ April 30, 2023
 array hash table matrix
 May 5, 2024
  1379	
-3137	leetcode.com Minimum Number of Operati…s to Make Word K-Periodic  Weekly Contest 396
+3137	leetcode.com Minimum Number of Operations to Make Word K-Periodic  Weekly Contest 396
 counting hash table string
 Oct. 22, 2023
  1379	
@@ -9888,7 +9888,7 @@ Jan. 14, 2024
 binary search hash function rolling hash string string matching two pointers
 May 31, 2020
  1378	
-1465	leetcode.com Maximum Area of a Piece o…izontal and Vertical Cuts  Weekly Contest 191
+1465	leetcode.com Maximum Area of a Piece of Cake After Horizontal and Vertical Cuts  Weekly Contest 191
 array greedy sorting
 July 2, 2023
  1378	
@@ -9928,7 +9928,7 @@ Jan. 20, 2024
 array bit manipulation sorting
 Nov. 6, 2016
  1373	
-452	leetcode.com Minimum Number of Arrows to Burst Balloons  Smarking Alg…hm Contest 3
+452	leetcode.com Minimum Number of Arrows to Burst Balloons  Smarking Algorithm Contest 3
 array greedy sorting
 Aug. 20, 2016
  1373	
@@ -9948,7 +9948,7 @@ Nov. 27, 2022
 linked list monotonic stack recursion stack
 Aug. 20, 2016
  1370	
-323	leetcode.com Number of Connected Compo…ts in an Undirected Graph   
+323	leetcode.com Number of Connected Components in an Undirected Graph
 breadth-first search depth-first search graph theory union-find
 July 19, 2025
  1370	
@@ -9964,7 +9964,7 @@ March 5, 2022
 array sorting
 Nov. 13, 2016
  1367	
-455	leetcode.com Assign Cookies  Smarking Alg…hm Contest 4
+455	leetcode.com Assign Cookies  Smarking Algorithm Contest 4
 array greedy sorting two pointers
 Jan. 23, 2021
  1367	
@@ -10024,7 +10024,7 @@ Feb. 14, 2021
 math string
 June 22, 2024
  1362	
-3192	leetcode.com Minimum Operations to Mak…Elements Equal to One II  Biweekly Contest 133
+3192	leetcode.com Minimum Operations to Make Binary Array Elements Equal to One II  Biweekly Contest 133
 array dynamic programming greedy
 Feb. 7, 2021
  1362	
@@ -10052,7 +10052,7 @@ May 23, 2021
 array two pointers
 April 18, 2020
  1361	
-1414	leetcode.com Find the Minimum Number o…ci Numbers Whose Sum Is K  Biweekly Contest 24
+1414	leetcode.com Find the Minimum Number of Fibonacci Numbers Whose Sum Is K  Biweekly Contest 24
 greedy math
 Nov. 22, 2020
  1361	
@@ -10084,7 +10084,7 @@ Aug. 20, 2016
 string
 Sept. 2, 2023
  1357	
-2840	leetcode.com Check if Strings Can be M…Equal With Operations II  Biweekly Contest 112
+2840	leetcode.com Check if Strings Can be Made Equal With Operations II  Biweekly Contest 112
 hash table sorting string
 July 13, 2019
  1357	
@@ -10092,7 +10092,7 @@ July 13, 2019
 concurrency
 Oct. 28, 2023
  1357	
-2914	leetcode.com Minimum Number of Changes…e Binary String Beautiful  Biweekly Contest 116
+2914	leetcode.com Minimum Number of Changes to Make Binary String Beautiful  Biweekly Contest 116
 string
 Nov. 15, 2020
  1356	
@@ -10104,7 +10104,7 @@ Jan. 11, 2020
 array matrix prefix sum
 Dec. 18, 2022
  1356	
-2507	leetcode.com Smallest Value After Repl…With Sum of Prime Factors  Weekly Contest 324
+2507	leetcode.com Smallest Value After Replacing With Sum of Prime Factors  Weekly Contest 324
 math number theory simulation
 Aug. 20, 2016
  1356	
@@ -10116,7 +10116,7 @@ Aug. 20, 2016
 bit manipulation math
 Feb. 20, 2021
  1355	
-1764	leetcode.com Form Array by Concatenati…ubarrays of Another Array  Biweekly Contest 46
+1764	leetcode.com Form Array by Concatenating Subarrays of Another Array  Biweekly Contest 46
 array greedy string matching two pointers
 Aug. 20, 2016
  1355	
@@ -10191,7 +10191,7 @@ Aug. 20, 2016
 bit manipulation
 May 28, 2023
  1349	
-2711	leetcode.com Difference of Number of D…tinct Values on Diagonals  Weekly Contest 347
+2711	leetcode.com Difference of Number of Distinct Values on Diagonals  Weekly Contest 347
 array hash table matrix
 July 21, 2024
  1347	
@@ -10207,7 +10207,7 @@ Nov. 18, 2018
 array greedy string two pointers
 Jan. 6, 2024
  1346	
-2997	leetcode.com Minimum Number of Operati…Make Array XOR Equal to K  Biweekly Contest 121
+2997	leetcode.com Minimum Number of Operations to Make Array XOR Equal to K  Biweekly Contest 121
 array bit manipulation
 Sept. 30, 2018
  1345	
@@ -10254,7 +10254,7 @@ March 27, 2022
 array greedy
 March 28, 2021
  1342	
-1806	leetcode.com Minimum Number of Operati…einitialize a Permutation  Weekly Contest 234
+1806	leetcode.com Minimum Number of Operations to Reinitialize a Permutation  Weekly Contest 234
 array math simulation
 May 2, 2020
  1342	
@@ -10364,7 +10364,7 @@ July 20, 2024
 counting hash table string
 Aug. 20, 2016
  1325	
-106	leetcode.com Construct Binary Tree fro…r and Postorder Traversal  
+106	leetcode.com Construct Binary Tree from Inorder and Postorder Traversal  
 array binary tree divide and conquer hash table tree
 Sept. 1, 2019
  1325	
@@ -10376,11 +10376,11 @@ Jan. 15, 2025
 database
 June 11, 2023
  1325	
-2734	leetcode.com Lexicographically Smalles…After Substring Operation  Weekly Contest 349
+2734	leetcode.com Lexicographically Smallest String After Substring Operation  Weekly Contest 349
 greedy string
 April 11, 2026
  1325	
-3896	leetcode.com Minimum Operations to Tra…ay into Alternating Prime  Biweekly Contest 180
+3896	leetcode.com Minimum Operations to Transform Array into Alternating Prime  Biweekly Contest 180
 June 3, 2018
  1324	
 845	leetcode.com Longest Mountain in Array  Weekly Contest 87
@@ -10450,14 +10450,14 @@ May 1, 2021
 design heap (priority queue)
 Aug. 20, 2016
  1319	
-340	leetcode.com Longest Substring with At…ost K Distinct Characters   
+340	leetcode.com Longest Substring with At Most K Distinct Characters
 hash table sliding window string
 June 7, 2026
  1319	
 3955	leetcode.com Valid Binary Strings With Cost Limit  Weekly Contest 505
 May 2, 2020
  1319	
-1432	leetcode.com Max Difference You Can Ge…From Changing an Integer  Biweekly Contest 25
+1432	leetcode.com Max Difference You Can Get From Changing an Integer  Biweekly Contest 25
 greedy math
 Oct. 20, 2024
  1318	
@@ -10577,7 +10577,7 @@ Feb. 5, 2023
 array prefix sum string
 Aug. 20, 2016
  1305	
-105	leetcode.com Construct Binary Tree fro…der and Inorder Traversal  
+105	leetcode.com Construct Binary Tree from Preorder and Inorder Traversal  
 array binary tree divide and conquer hash table tree
 Dec. 29, 2019
  1305	
@@ -10692,7 +10692,7 @@ Feb. 11, 2018
 array greedy hash table math
 Oct. 30, 2016
  1293	
-436	leetcode.com Find Right Interval  Smarking Alg…hm Contest 2
+436	leetcode.com Find Right Interval  Smarking Algorithm Contest 2
 array binary search sorting
 Nov. 24, 2019
  1292	
@@ -10732,7 +10732,7 @@ Sept. 21, 2019
 concurrency
 May 2, 2020
  1288	
-1430	leetcode.com Check If a String Is a Va…ves Path in a Binary Tree   
+1430	leetcode.com Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree
 binary tree breadth-first search depth-first search tree
 June 16, 2024
  1288	
@@ -10755,7 +10755,7 @@ April 12, 2020
 hash table string
 May 11, 2025
  1287	
-3546	leetcode.com Equal Sum Grid Partition I  Weekly Contest 449
+3546	leetcode.com Equal Sum Grid Partition II  Weekly Contest 449
 array enumeration matrix prefix sum
 Dec. 19, 2021
  1286	
@@ -10967,7 +10967,7 @@ Aug. 20, 2016
 array backtracking
 Dec. 26, 2021
  1264	
-2120	leetcode.com Execution of All Suffix I…uctions Staying in a Grid  Weekly Contest 273
+2120	leetcode.com Execution of All Suffix Instructions Staying in a Grid  Weekly Contest 273
 simulation string
 June 23, 2019
  1262	
@@ -11042,7 +11042,7 @@ Feb. 8, 2020
 database
 Oct. 16, 2021
  1252	
-2038	leetcode.com Remove Colored Pieces if…ghbors are the Same Color  Biweekly Contest 63
+2038	leetcode.com Remove Colored Pieces if Both Neighbors are the Same Color  Biweekly Contest 63
 game theory greedy math string
 May 30, 2021
  1252	
@@ -11086,11 +11086,11 @@ Dec. 2, 2018
 binary tree depth-first search tree
 April 5, 2020
  1246	
-1404	leetcode.com Number of Steps to Reduce…ary Representation to One  Weekly Contest 183
+1404	leetcode.com Number of Steps to Reduce a Number in Binary Representation to One  Weekly Contest 183
 bit manipulation string
 March 17, 2019
  1244	
-1010	leetcode.com Pairs of Songs With Total…Durations Divisible by 60  Weekly Contest 128
+1010	leetcode.com Pairs of Songs With Total Durations Divisible by 60  Weekly Contest 128
 array counting hash table
 Jan. 25, 2026
  1243	
@@ -11132,7 +11132,7 @@ March 29, 2020
 array binary indexed tree dynamic programming
 Sept. 27, 2020
  1241	
-1596	leetcode.com The Most Frequently Order…roducts for Each Customer database   
+1596	leetcode.com The Most Frequently Ordered Products for Each Customer
 database
 Aug. 29, 2021
  1239	
@@ -11140,7 +11140,7 @@ Aug. 29, 2021
 array divide and conquer heap (priority queue) quickselect sorting string
 Aug. 20, 2016
  1239	
-159	leetcode.com Longest Substring with At…t Two Distinct Characters   
+159	leetcode.com Longest Substring with At Most Two Distinct Characters
 hash table sliding window string
 Oct. 3, 2021
  1239	
@@ -11228,7 +11228,7 @@ May 5, 2019
 binary search tree binary tree depth-first search tree
 Jan. 30, 2022
  1233	
-2155	leetcode.com All Divisions With the Hi…t Score of a Binary Array  Weekly Contest 278
+2155	leetcode.com All Divisions With the Highest Score of a Binary Array  Weekly Contest 278
 array
 Aug. 20, 2016
  1233	
@@ -11483,7 +11483,7 @@ May 30, 2020
 database
 Aug. 3, 2024
  1201	
-3239	leetcode.com Minimum Number of Flips t…Binary Grid Palindromic I  Biweekly Contest 136
+3239	leetcode.com Minimum Number of Flips to Make Binary Grid Palindromic I  Biweekly Contest 136
 array matrix two pointers
 Feb. 4, 2018
  1201	
@@ -11529,7 +11529,7 @@ Sept. 17, 2017
 greedy string two pointers
 Nov. 26, 2022
  1192	
-2482	leetcode.com Difference Between Ones a…d Zeros in Row and Column  Biweekly Contest 92
+2482	leetcode.com Difference Between Ones and Zeros in Row and Column  Biweekly Contest 92
 array matrix simulation
 Jan. 27, 2019
  1191	
@@ -11537,7 +11537,7 @@ Jan. 27, 2019
 greedy string
 June 6, 2021
  1191	
-1887	leetcode.com Reduction Operations to M…the Array Elements Equal  Weekly Contest 244
+1887	leetcode.com Reduction Operations to Make the Array Elements Equal  Weekly Contest 244
 array sorting
 Aug. 26, 2018
  1191	
@@ -11561,7 +11561,7 @@ July 13, 2019
 binary tree depth-first search tree
 Dec. 13, 2020
  1190	
-1689	leetcode.com Partitioning Into Minimum…er Of Deci-Binary Numbers  Weekly Contest 219
+1689	leetcode.com Partitioning Into Minimum Number Of Deci-Binary Numbers  Weekly Contest 219
 greedy string
 Nov. 14, 2020
  1189	
@@ -11569,7 +11569,7 @@ Nov. 14, 2020
 binary tree hash table tree two pointers
 June 22, 2024
  1189	
-3191	leetcode.com Minimum Operations to Mak…y Elements Equal to One I  Biweekly Contest 133
+3191	leetcode.com Minimum Operations to Make Binary Array Elements Equal to One I  Biweekly Contest 133
 array bit manipulation prefix sum queue sliding window
 July 30, 2023
  1189	
@@ -11689,7 +11689,7 @@ July 18, 2021
 database
 March 17, 2024
  1171	
-3084	leetcode.com Count Substrings Starting…ding with Given Character  Weekly Contest 389
+3084	leetcode.com Count Substrings Starting and Ending with Given Character  Weekly Contest 389
 counting math string
 Nov. 11, 2018
  1170	
@@ -11725,7 +11725,7 @@ Jan. 2, 2022
 array greedy sorting
 Oct. 31, 2020
  1167	
-1637	leetcode.com Widest Vertical Area Betw…ints Containing No Points  Biweekly Contest 38
+1637	leetcode.com Widest Vertical Area Between Two Points Containing No Points  Biweekly Contest 38
 array sorting
 Jan. 19, 2020
  1167	
@@ -11789,7 +11789,7 @@ Oct. 17, 2021
 array design hash table simulation
 Oct. 23, 2016
  1160	
-437	leetcode.com Path Sum III  Smarking Alg…ithm Contest
+437	leetcode.com Path Sum III  Smarking Algorithm Contest
 binary tree depth-first search tree
 July 17, 2022
  1160	
@@ -11813,7 +11813,7 @@ June 14, 2020
 array counting greedy hash table sorting
 Feb. 8, 2020
  1158	
-1343	leetcode.com Number of Sub-arrays of S…han or Equal to Threshold  Biweekly Contest 19
+1343	leetcode.com Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold  Biweekly Contest 19
 array sliding window
 Dec. 1, 2019
  1157	
@@ -11825,7 +11825,7 @@ March 17, 2025
 array sorting string trie
 Feb. 4, 2023
  1156	
-2554	leetcode.com Maximum Number of Integer…to Choose From a Range I  Biweekly Contest 97
+2554	leetcode.com Maximum Number of Integers to Choose From a Range I  Biweekly Contest 97
 array binary search greedy hash table sorting
 May 27, 2018
  1156	
@@ -11865,7 +11865,7 @@ March 14, 2021
 counting hash table string
 Nov. 13, 2016
  1150	
-459	leetcode.com Repeated Substring Pattern  Smarking Alg…hm Contest 4
+459	leetcode.com Repeated Substring Pattern  Smarking Algorithm Contest 4
 string string matching
 Feb. 24, 2019
  1150	
@@ -11925,7 +11925,7 @@ Nov. 16, 2025
 counting stack string
 Oct. 31, 2021
  1141	
-2058	leetcode.com Find the Minimum and Maxi…s Between Critical Points  Weekly Contest 265
+2058	leetcode.com Find the Minimum and Maximum Number of Nodes Between Critical Points  Weekly Contest 265
 linked list
 Jan. 5, 2020
  1141	
@@ -11985,7 +11985,7 @@ Aug. 20, 2016
 hash table linked list two pointers
 June 29, 2019
  1131	
-1100	leetcode.com Find K-Length Substrings…th No Repeated Characters   Biweekly Contest 3
+1100	leetcode.com Find K-Length Substrings With No Repeated Characters   Biweekly Contest 3
 hash table sliding window string
 July 30, 2023
  1131	
@@ -12001,7 +12001,7 @@ June 25, 2017
 database
 June 26, 2021
  1130	
-1909	leetcode.com Remove One Element to Mak…Array Strictly Increasing  Biweekly Contest 55
+1909	leetcode.com Remove One Element to Make the Array Strictly Increasing  Biweekly Contest 55
 array
 Nov. 26, 2023
  1130	
@@ -12021,7 +12021,7 @@ July 16, 2023
 javascript
 June 6, 2021
  1128	
-1886	leetcode.com Determine Whether Matrix…n Be Obtained By Rotation  Weekly Contest 244
+1886	leetcode.com Determine Whether Matrix Can Be Obtained By Rotation  Weekly Contest 244
 array matrix
 April 25, 2026
  1127	
@@ -12032,7 +12032,7 @@ Feb. 22, 2020
 database
 Feb. 21, 2021
  1126	
-1769	leetcode.com Minimum Number of Operati…ove All Balls to Each Box  Weekly Contest 229
+1769	leetcode.com Minimum Number of Operations to Move All Balls to Each Box  Weekly Contest 229
 array string
 May 19, 2019
  1125	
@@ -12048,7 +12048,7 @@ March 5, 2017
 array hash table matrix
 May 24, 2020
  1123	
-1456	leetcode.com Maximum Number of Vowels…Substring of Given Length  Weekly Contest 190
+1456	leetcode.com Maximum Number of Vowels in a Substring of Given Length  Weekly Contest 190
 sliding window string
 Aug. 20, 2016
  1123	
@@ -12108,7 +12108,7 @@ April 15, 2023
 javascript
 Feb. 9, 2020
  1112	
-1347	leetcode.com Minimum Number of Steps t…Make Two Strings Anagram  Weekly Contest 175
+1347	leetcode.com Minimum Number of Steps to Make Two Strings Anagram  Weekly Contest 175
 counting hash table string
 April 27, 2025
  1112	
@@ -12215,7 +12215,7 @@ Aug. 20, 2016
 array sorting two pointers
 Dec. 8, 2019
  1095	
-1282	leetcode.com Group the People Given th…Group Size They Belong To  Weekly Contest 166
+1282	leetcode.com Group the People Given the Group Size They Belong To  Weekly Contest 166
 array hash table
 May 3, 2026
  1095	
@@ -12230,7 +12230,7 @@ March 19, 2017
 binary tree depth-first search tree
 July 18, 2021
  1094	
-1933	leetcode.com Check if String Is Decomp…to Value-Equal Substrings   
+1933	leetcode.com Check if String Is Decomposable Into Value-Equal Substrings
 string
 Feb. 12, 2017
  1093	
@@ -12298,7 +12298,7 @@ April 23, 2017
 binary tree depth-first search tree
 April 2, 2023
  1077	
-2609	leetcode.com Find the Longest Balanced…string of a Binary String  Weekly Contest 339
+2609	leetcode.com Find the Longest Balanced Substring of a Binary String  Weekly Contest 339
 string
 June 12, 2021
  1077	
@@ -12321,7 +12321,7 @@ Aug. 20, 2016
 brainteaser game theory math
 Jan. 26, 2020
  1072	
-1333	leetcode.com Filter Restaurants by Veg…endly, Price and Distance  Weekly Contest 173
+1333	leetcode.com Filter Restaurants by Vegan-Friendly, Price and Distance  Weekly Contest 173
 array sorting
 Aug. 20, 2016
  1071	
@@ -12357,7 +12357,7 @@ Aug. 20, 2016
 linked list recursion stack two pointers
 Oct. 27, 2019
  1067	
-1237	leetcode.com Find Positive Integer Sol…tion for a Given Equation  Weekly Contest 160
+1237	leetcode.com Find Positive Integer Solution for a Given Equation  Weekly Contest 160
 binary search interactive math two pointers
 June 4, 2023
  1064	
@@ -12377,7 +12377,7 @@ Aug. 20, 2016
 string two pointers
 Aug. 25, 2019
  1063	
-1170	leetcode.com Compare Strings by Freque…of the Smallest Character  Weekly Contest 151
+1170	leetcode.com Compare Strings by Frequency of the Smallest Character  Weekly Contest 151
 array binary search hash table sorting string
 Feb. 24, 2025
  1063	
@@ -12564,7 +12564,7 @@ May 22, 2022
 array greedy sorting
 Feb. 27, 2022
  1033	
-2186	leetcode.com Minimum Number of Steps t…ke Two Strings Anagram II  Weekly Contest 282
+2186	leetcode.com Minimum Number of Steps to Make Two Strings Anagram II  Weekly Contest 282
 counting hash table string
 Sept. 16, 2023
  1032	
@@ -12644,7 +12644,7 @@ March 29, 2020
 database
 Dec. 20, 2025
  1017	
-3779	leetcode.com Minimum Number of Operati…to Have Distinct Elements  Biweekly Contest 172
+3779	leetcode.com Minimum Number of Operations to Have Distinct Elements  Biweekly Contest 172
 array hash table
 Dec. 1, 2019
  1017	
@@ -12660,7 +12660,7 @@ Aug. 20, 2016
 design queue stack
 Sept. 18, 2022
  1013	
-2414	leetcode.com Length of the Longest Alp…ical Continuous Substring  Weekly Contest 311
+2414	leetcode.com Length of the Longest Alphabetical Continuous Substring  Weekly Contest 311
 string
 Dec. 3, 2017
  1012	
@@ -12711,7 +12711,7 @@ April 11, 2021
 array math
 Jan. 6, 2024
  1004	
-2996	leetcode.com Smallest Missing Integer…han Sequential Prefix Sum  Biweekly Contest 121
+2996	leetcode.com Smallest Missing Integer Greater Than Sequential Prefix Sum  Biweekly Contest 121
 array hash table sorting
 April 2, 2022
  1003	
@@ -12787,7 +12787,7 @@ Feb. 5, 2017
 array hash table monotonic stack stack
 April 14, 2024
  992	
-3114	leetcode.com Latest Time You Can Obtai…fter Replacing Characters  Weekly Contest 393
+3114	leetcode.com Latest Time You Can Obtain After Replacing Characters  Weekly Contest 393
 enumeration string
 May 7, 2023
  991	
@@ -12803,7 +12803,7 @@ Nov. 19, 2023
 string
 Oct. 2, 2021
  988	
-2023	leetcode.com Number of Pairs of String…atenation Equal to Target  Biweekly Contest 62
+2023	leetcode.com Number of Pairs of Strings With Concatenation Equal to Target  Biweekly Contest 62
 array counting hash table string
 Oct. 14, 2023
  987	
@@ -12847,7 +12847,7 @@ May 21, 2023
 database
 Oct. 16, 2022
  983	
-2442	leetcode.com Count Number of Distinct…After Reverse Operations  Weekly Contest 315
+2442	leetcode.com Count Number of Distinct Integers After Reverse Operations  Weekly Contest 315
 array hash table math
 June 25, 2023
  982	
@@ -12883,7 +12883,7 @@ Jan. 12, 2020
 math
 Aug. 30, 2020
  974	
-1566	leetcode.com Detect Pattern of Length…Repeated K or More Times  Weekly Contest 204
+1566	leetcode.com Detect Pattern of Length M Repeated K or More Times  Weekly Contest 204
 array enumeration
 April 5, 2020
  973	
@@ -13102,7 +13102,7 @@ Feb. 12, 2017
 math
 Feb. 19, 2022
  928	
-2177	leetcode.com Find Three Consecutive In…hat Sum to a Given Number  Biweekly Contest 72
+2177	leetcode.com Find Three Consecutive Integers That Sum to a Given Number  Biweekly Contest 72
 math simulation
 Aug. 27, 2023
  928	
@@ -13150,7 +13150,7 @@ Jan. 4, 2025
 string string matching
 Oct. 4, 2020
  923	
-1608	leetcode.com Special Array With X Elem…s Greater Than or Equal X  Weekly Contest 209
+1608	leetcode.com Special Array With X Elements Greater Than or Equal X  Weekly Contest 209
 array binary search sorting
 Feb. 5, 2023
  923	
@@ -13170,7 +13170,7 @@ May 9, 2021
 array counting prefix sum
 Sept. 2, 2023
  919	
-2839	leetcode.com Check if Strings Can be M…e Equal With Operations I  Biweekly Contest 112
+2839	leetcode.com Check if Strings Can be Made Equal With Operations I  Biweekly Contest 112
 string
 Jan. 17, 2026
  919	
@@ -13207,7 +13207,7 @@ Aug. 16, 2025
 3648	leetcode.com Minimum Sensors to Cover Grid  Biweekly Contest 163
 Aug. 29, 2021
  911	
-1984	leetcode.com Minimum Difference Betwee…st and Lowest of K Scores  Weekly Contest 256
+1984	leetcode.com Minimum Difference Between Highest and Lowest of K Scores  Weekly Contest 256
 array sliding window sorting
 April 15, 2023
  911	
@@ -13219,7 +13219,7 @@ Aug. 20, 2016
 binary search interactive
 Oct. 20, 2024
  910	
-3324	leetcode.com Find the Sequence of Stri…gs Appeared on the Screen  Weekly Contest 420
+3324	leetcode.com Find the Sequence of Strings Appeared on the Screen  Weekly Contest 420
 simulation string
 Dec. 6, 2025
  909	
@@ -13267,7 +13267,7 @@ June 4, 2023
 hash table string
 Dec. 25, 2022
  902	
-2515	leetcode.com Shortest Distance to Targ…tring in a Circular Array  Weekly Contest 325
+2515	leetcode.com Shortest Distance to Target String in a Circular Array  Weekly Contest 325
 array string
 March 15, 2025
  898	
@@ -13374,7 +13374,7 @@ Aug. 20, 2016
 array dynamic programming
 Sept. 6, 2020
  878	
-1576	leetcode.com Replace All ?'s to Avoid…tive Repeating Characters  Weekly Contest 205
+1576	leetcode.com Replace All ?'s to Avoid Consecutive Repeating Characters  Weekly Contest 205
 string
 Oct. 3, 2021
  877	
@@ -13482,7 +13482,7 @@ July 5, 2025
 math string
 March 15, 2020
  856	
-1379	leetcode.com Find a Corresponding Node…e in a Clone of That Tree  
+1379	leetcode.com Find a Corresponding Node of a Binary Tree in a Clone of That Tree
 binary tree breadth-first search depth-first search tree
 Jan. 5, 2020
  854	
@@ -13538,7 +13538,7 @@ Aug. 20, 2016
 binary tree breadth-first search depth-first search tree
 Feb. 5, 2022
  842	
-2160	leetcode.com Minimum Sum of Four Digit…er After Splitting Digits  Biweekly Contest 71
+2160	leetcode.com Minimum Sum of Four Digit Number After Splitting Digits  Biweekly Contest 71
 greedy math sorting
 Jan. 21, 2024
  840	
@@ -13872,7 +13872,7 @@ May 14, 2017
 database
 Jan. 8, 2023
  787	
-2529	leetcode.com Maximum Count of Positive…eger and Negative Integer  Weekly Contest 327
+2529	leetcode.com Maximum Count of Positive Integer and Negative Integer  Weekly Contest 327
 array binary search counting
 April 23, 2023
  786	
@@ -14034,7 +14034,7 @@ April 1, 2023
 array enumeration hash table
 Jan. 23, 2022
  755	
-2148	leetcode.com Count Elements With Stric…ler and Greater Elements  Weekly Contest 277
+2148	leetcode.com Count Elements With Strictly Smaller and Greater Elements   Weekly Contest 277
 array sorting
 July 13, 2019
  754	
@@ -14050,7 +14050,7 @@ May 14, 2017
 database
 Oct. 16, 2022
  752	
-2441	leetcode.com Largest Positive Integer…Exists With Its Negative  Weekly Contest 315
+2441	leetcode.com Largest Positive Integer That Exists With Its Negative  Weekly Contest 315
 array hash table sorting two pointers
 March 21, 2020
  752	
@@ -14182,7 +14182,7 @@ April 30, 2017
 breadth-first search depth-first search tree
 March 6, 2021
  726	
-1779	leetcode.com Find Nearest Point That H…he Same X or Y Coordinate  Biweekly Contest 47
+1779	leetcode.com Find Nearest Point That Has the Same X or Y Coordinate  Biweekly Contest 47
 array
 Aug. 6, 2023
  725	
@@ -14214,7 +14214,7 @@ June 8, 2024
 hash table simulation string
 Jan. 18, 2025
  721	
-3423	leetcode.com Maximum Difference Betwee…ments in a Circular Array  Biweekly Contest 148
+3423	leetcode.com Maximum Difference Between Adjacent Elements in a Circular Array  Biweekly Contest 148
 array
 Feb. 1, 2026
  719	
@@ -14250,7 +14250,7 @@ May 29, 2021
 database
 April 7, 2024
  716	
-3105	leetcode.com Longest Strictly Increasi…ictly Decreasing Subarray  Weekly Contest 392
+3105	leetcode.com Longest Strictly Increasing or Strictly Decreasing Subarray  Weekly Contest 392
 array
 Aug. 8, 2021
  715	
@@ -14281,7 +14281,7 @@ April 15, 2023
 javascript
 March 7, 2021
  711	
-1784	leetcode.com Check if Binary String Ha…Most One Segment of Ones  Weekly Contest 231
+1784	leetcode.com Check if Binary String Has at Most One Segment of Ones  Weekly Contest 231
 string
 April 30, 2023
  711	
@@ -14312,7 +14312,7 @@ Aug. 31, 2025
 3668	leetcode.com Restore Finishing Order  Weekly Contest 465
 March 17, 2024
  709	
-3083	leetcode.com Existence of a Substring…a String and Its Reverse  Weekly Contest 389
+3083	leetcode.com Existence of a Substring in a String and Its Reverse  Weekly Contest 389
 hash table string
 Oct. 22, 2017
  708	
@@ -14332,7 +14332,7 @@ May 25, 2024
 array bit manipulation hash table
 April 12, 2025
  708	
-3512	leetcode.com Minimum Operations to Mak…Array Sum Divisible by K  Biweekly Contest 154
+3512	leetcode.com Minimum Operations to Make Array Sum Divisible by K  Biweekly Contest 154
 array math
 Aug. 20, 2016
  707	
@@ -14442,7 +14442,7 @@ Oct. 8, 2023
 pandas
 Jan. 25, 2026
  698	
-3818	leetcode.com Minimum Prefix Removal to…Array Strictly Increasing  Weekly Contest 486
+3818	leetcode.com Minimum Prefix Removal to Make Array Strictly Increasing  Weekly Contest 486
 Jan. 24, 2021
  698	
 1736	leetcode.com Latest Time by Replacing Hidden Digits  Weekly Contest 225
@@ -14523,7 +14523,7 @@ Oct. 8, 2023
 pandas
 March 8, 2020
  686	
-1374	leetcode.com Generate a String With Ch…ters That Have Odd Counts  Weekly Contest 179
+1374	leetcode.com Generate a String With Characters That Have Odd Counts  Weekly Contest 179
 string
 Dec. 12, 2021
  686	
@@ -14563,7 +14563,7 @@ July 28, 2019
 dynamic programming math memoization
 Dec. 28, 2019
  683	
-1299	leetcode.com Replace Elements with Gre…est Element on Right Side  Biweekly Contest 16
+1299	leetcode.com Replace Elements with Greatest Element on Right Side  Biweekly Contest 16
 array
 Oct. 14, 2018
  683	
@@ -14667,7 +14667,7 @@ April 15, 2023
 javascript
 Dec. 22, 2024
  667	
-3396	leetcode.com Minimum Number of Operati…lements in Array Distinct  Weekly Contest 429
+3396	leetcode.com Minimum Number of Operations to Make Elements in Array Distinct  Weekly Contest 429
 June 24, 2023
  667	
 2744	leetcode.com Find Maximum Number of String Pairs  Biweekly Contest 107
@@ -14721,7 +14721,7 @@ March 20, 2021
 hash table string
 Jan. 31, 2026
  660	
-3823	leetcode.com Reverse Letters Then Spec…al Characters in a String  Biweekly Contest 175
+3823	leetcode.com Reverse Letters Then Special Characters in a String  Biweekly Contest 175
 simulation string two pointers
 July 23, 2017
  660	
@@ -14761,7 +14761,7 @@ April 22, 2018
 array string two pointers
 Feb. 23, 2025
  656	
-3461	leetcode.com Check If Digits Are Equal…String After Operations I  Weekly Contest 438
+3461	leetcode.com Check If Digits Are Equal in String After Operations I  Weekly Contest 438
 combinatorics math number theory simulation string
 July 7, 2024
  656	
@@ -14800,7 +14800,7 @@ Nov. 18, 2018
 array
 May 28, 2022
  649	
-2283	leetcode.com Check if Number Has Equal…git Count and Digit Value  Biweekly Contest 79
+2283	leetcode.com Check if Number Has Equal Digit Count and Digit Value  Biweekly Contest 79
 counting hash table string
 Jan. 19, 2020
  648	
@@ -14823,7 +14823,7 @@ Jan. 18, 2026
 3813	leetcode.com Vowel-Consonant Score  Weekly Contest 485
 Jan. 23, 2021
  645	
-1731	leetcode.com The Number of Employees W…h Report to Each Employee database  
+1731	leetcode.com The Number of Employees Which Report to Each Employee
 database
 March 29, 2026
  645	
@@ -14900,7 +14900,7 @@ March 31, 2024
 math
 Oct. 30, 2022
  635	
-2455	leetcode.com Average Value of Even Num…at Are Divisible by Three  Weekly Contest 317
+2455	leetcode.com Average Value of Even Numbers That Are Divisible by Three  Weekly Contest 317
 array math
 July 27, 2019
  634	
@@ -14936,11 +14936,11 @@ Oct. 22, 2017
 binary search tree binary tree tree
 May 24, 2020
  628	
-1455	leetcode.com Check If a Word Occurs As…of Any Word in a Sentence  Weekly Contest 190
+1455	leetcode.com Check If a Word Occurs As a Prefix of Any Word in a Sentence  Weekly Contest 190
 string string matching two pointers
 March 1, 2020
  627	
-1365	leetcode.com How Many Numbers Are Smal…r Than the Current Number  Weekly Contest 178
+1365	leetcode.com How Many Numbers Are Smaller Than the Current Number  Weekly Contest 178
 array counting hash table sorting
 May 2, 2020
  625	
@@ -15004,11 +15004,11 @@ Oct. 10, 2021
 array bit manipulation hash table
 Jan. 15, 2023
  618	
-2535	leetcode.com Difference Between Elemen…and Digit Sum of an Array  Weekly Contest 328
+2535	leetcode.com Difference Between Element Sum and Digit Sum of an Array  Weekly Contest 328
 array math
 June 22, 2024
  618	
-3190	leetcode.com Find Minimum Operations t…ements Divisible by Three  Biweekly Contest 133
+3190	leetcode.com Find Minimum Operations to Make All Elements Divisible by Three  Biweekly Contest 133
 array math
 July 31, 2022
  618	
@@ -15024,7 +15024,7 @@ Nov. 14, 2020
 array sliding window
 May 26, 2019
  615	
-1050	leetcode.com Actors and Directors Who…ated At Least Three Times database  
+1050	leetcode.com Actors and Directors Who Cooperated At Least Three Times
 database
 Aug. 20, 2016
  615	
@@ -15052,7 +15052,7 @@ Aug. 30, 2020
 database
 Aug. 15, 2021
  613	
-1967	leetcode.com Number of Strings That Ap…ear as Substrings in Word  Weekly Contest 254
+1967	leetcode.com Number of Strings That Appear as Substrings in Word  Weekly Contest 254
 string
 March 28, 2026
  612	
@@ -15071,11 +15071,11 @@ April 11, 2021
 database
 Sept. 1, 2024
  610	
-3274	leetcode.com Check if Two Chessboard S…uares Have the Same Color  Weekly Contest 413
+3274	leetcode.com Check if Two Chessboard Squares Have the Same Color  Weekly Contest 413
 math string
 June 7, 2025
  608	
-3572	leetcode.com Maximize Y‑Sum by Picking…plet of Distinct X‑Values  Biweekly Contest 158
+3572	leetcode.com Maximize Y‑Sum by Picking a Triplet of Distinct X‑Values  Biweekly Contest 158
 array greedy hash table heap (priority queue) sorting
 Jan. 7, 2018
  607	
@@ -15107,7 +15107,7 @@ May 1, 2021
 string
 June 27, 2020
  600	
-1491	leetcode.com Average Salary Excluding…inimum and Maximum Salary  Biweekly Contest 29
+1491	leetcode.com Average Salary Excluding the Minimum and Maximum Salary  Biweekly Contest 29
 array sorting
 Aug. 30, 2025
  599	
@@ -15205,7 +15205,7 @@ March 27, 2022
 array hash table
 May 11, 2025
  583	
-3545	leetcode.com Minimum Deletions for At…ost K Distinct Characters  Weekly Contest 449
+3545	leetcode.com Minimum Deletions for At Most K Distinct Characters  Weekly Contest 449
 counting greedy hash table sorting string
 Sept. 5, 2020
  583	
@@ -15261,7 +15261,7 @@ Sept. 10, 2017
 array
 Aug. 10, 2019
  574	
-1150	leetcode.com Check If a Number Is Majo…Element in a Sorted Array   Biweekly Contest 6
+1150	leetcode.com Check If a Number Is Majority Element in a Sorted Array   Biweekly Contest 6
 array binary search
 Jan. 20, 2019
  573	
@@ -15281,7 +15281,7 @@ Nov. 27, 2021
 array counting hash table string
 Feb. 2, 2025
  571	
-3442	leetcode.com Maximum Difference Betwee…Even and Odd Frequency I  Weekly Contest 435
+3442	leetcode.com Maximum Difference Between Even and Odd Frequency I  Weekly Contest 435
 counting hash table string
 May 4, 2025
  570	
@@ -15333,7 +15333,7 @@ Nov. 3, 2024
 string
 Aug. 25, 2024
  562	
-3264	leetcode.com Final Array State After K…ltiplication Operations I  Weekly Contest 412
+3264	leetcode.com Final Array State After K Multiplication Operations I  Weekly Contest 412
 array heap (priority queue) math simulation
 April 17, 2021
  561	
@@ -15476,7 +15476,7 @@ Nov. 22, 2020
 database
 Jan. 17, 2021
  538	
-1725	leetcode.com Number Of Rectangles That…n Form The Largest Square  Weekly Contest 224
+1725	leetcode.com Number Of Rectangles That Can Form The Largest Square  Weekly Contest 224
 array
 Oct. 17, 2020
  538	
@@ -15561,7 +15561,7 @@ Dec. 29, 2019
 database
 Dec. 8, 2019
  518	
-1281	leetcode.com Subtract the Product and…m of Digits of an Integer  Weekly Contest 166
+1281	leetcode.com Subtract the Product and Sum of Digits of an Integer  Weekly Contest 166
 math
 Dec. 30, 2018
  517	
@@ -15659,7 +15659,7 @@ May 9, 2026
 3921	leetcode.com Score Validator  Biweekly Contest 182
 Sept. 13, 2020
  498	
-1581	leetcode.com Customer Who Visited but…Not Make Any Transactions database  
+1581	leetcode.com Customer Who Visited but Did Not Make Any Transactions
 database
 Feb. 28, 2021
  497	
@@ -15683,7 +15683,7 @@ Jan. 22, 2022
 array greedy sorting
 Dec. 14, 2025
  490	
-3774	leetcode.com Absolute Difference Betwe…um and Minimum K Elements  Weekly Contest 480
+3774	leetcode.com Absolute Difference Between Maximum and Minimum K Elements  Weekly Contest 480
 Dec. 26, 2021
  490	
 2119	leetcode.com A Number After a Double Reversal  Weekly Contest 273
@@ -15702,7 +15702,7 @@ July 9, 2017
 binary tree breadth-first search depth-first search tree
 Dec. 29, 2024
  484	
-3402	leetcode.com Minimum Operations to Mak…lumns Strictly Increasing  Weekly Contest 430
+3402	leetcode.com Minimum Operations to Make Columns Strictly Increasing  Weekly Contest 430
 Sept. 1, 2019
  484	
 1173	leetcode.com Immediate Food Delivery I database   
@@ -15851,7 +15851,7 @@ June 15, 2019
 array math
 Sept. 19, 2021
  399	
-2011	leetcode.com Final Value of Variable A…ter Performing Operations  Weekly Contest 259
+2011	leetcode.com Final Value of Variable After Performing Operations  Weekly Contest 259
 array simulation string
 Sept. 5, 2020
  399	
@@ -15887,7 +15887,7 @@ June 27, 2021
 array sorting
 July 24, 2021
  346	
-1941	leetcode.com Check if All Characters H…ual Number of Occurrences  Biweekly Contest 57
+1941	leetcode.com Check if All Characters Have Equal Number of Occurrences  Biweekly Contest 57
 counting hash table string
 July 16, 2017
  343	
