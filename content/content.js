@@ -1,13 +1,19 @@
 (() => {
 
-  const LOG_PREFIX = "[CF Mode]";
   const FEATURE_ATTRIBUTE = "data-cfmode-feature";
   const HIDDEN_BY_ATTRIBUTE = "data-cfmode-hidden-by";
   const HIDDEN_CLASS = "cfmode-hidden";
+  const MANAGED_SELECTOR = `[${FEATURE_ATTRIBUTE}]`;
   const PROBLEM_PATH_PATTERN = /^\/problems\/[^/]+/;
+  const LISTING_PATH_PATTERN = /^\/(problemset|problem-list|explore|studyplan|study-plan|tag|company)/;
+  const PROBLEM_LINK_SELECTOR = 'a[href*="/problems/"]';
   const DISCUSSION_TEXT_PATTERN = /^Discuss(?:ion)?(?:\s*\(\d+\+?\))?$/i;
+  const DISCUSSION_MUTATION_PATTERN = /\bDiscuss(?:ion)?\b/;
+  const ACCEPTANCE_PERCENT_PATTERN = /^\d+(?:\.\d+)?%$/;
   
   const DIFFICULTIES = ["Easy", "Medium", "Hard", "Med.", "Med"];
+  const DIFFICULTY_SET = new Set(DIFFICULTIES);
+  const RELEVANT_TEXT_MARKERS = [...DIFFICULTIES, "Acceptance"];
 
   function isValidProblemLink(link) {
     const href = link.getAttribute("href") || link.href || "";
@@ -20,13 +26,8 @@
 
   const state = {
     observer: null,
-    scheduled: false,
     lastUrl: location.href,
     lastProblemSlug: null,
-    lastLoggedProblemSlug: null,
-    waitingLoggedForUrl: null,
-    topicsFoundForUrl: null,
-    topicsHiddenForUrl: null,
   };
 
   let ratingsMap = null;
@@ -59,7 +60,7 @@
     const replacedElements = Array.from(root.querySelectorAll('[data-original-text]'));
     replacedElements.forEach((el) => {
       const originalText = el.getAttribute("data-original-text").trim();
-      if (DIFFICULTIES.includes(originalText)) {
+      if (DIFFICULTY_SET.has(originalText)) {
         seen.add(el);
         elements.push(el);
       }
@@ -70,7 +71,7 @@
       if (el.children.length > 5) continue; // Only check deep leaves
       
       const text = el.textContent.trim();
-      if (DIFFICULTIES.includes(text)) {
+      if (DIFFICULTY_SET.has(text)) {
         if (!seen.has(el)) {
           seen.add(el);
           elements.push(el);
@@ -93,7 +94,7 @@
     }
 
     const links = Array.from(
-      document.querySelectorAll('a[href*="/problems/"]'),
+      document.querySelectorAll(PROBLEM_LINK_SELECTOR),
     );
     const rows = new Set();
 
@@ -102,9 +103,7 @@
       let depth = 0;
 
       while (candidate && candidate !== document.body && depth < 25) {
-        const problemLinks = candidate.querySelectorAll(
-          'a[href*="/problems/"]',
-        );
+        const problemLinks = candidate.querySelectorAll(PROBLEM_LINK_SELECTOR);
 
         if (problemLinks.length > 5) {
           break; // Stop searching if we hit a list container
@@ -125,20 +124,6 @@
     return Array.from(rows);
   }
 
-  function getBestProblemLink(container) {
-    const links = Array.from(
-      container.querySelectorAll('a[href*="/problems/"]'),
-    );
-
-    if (links.length === 0 || links.length > 5) {
-      return null;
-    }
-
-    return links.find(isValidProblemLink) || links[0] || null;
-  }
-
-
-
   function findPercentageElements(root) {
     const elements = [];
     const seen = new Set();
@@ -150,7 +135,7 @@
       // Remove all non-numeric characters to reliably extract percentage
       // even if there's hidden text like `<span class="sr-only">Acceptance</span>`
       const text = el.textContent.replace(/[^0-9.%]/g, '');
-      if (/^\d+(?:\.\d+)?%$/.test(text)) {
+      if (ACCEPTANCE_PERCENT_PATTERN.test(text)) {
         if (!seen.has(el)) {
           seen.add(el);
           elements.push(el);
@@ -199,9 +184,9 @@
     let depth = 0;
 
     while (candidate && candidate !== document.body && depth < 25) {
-      const allLinks = Array.from(candidate.querySelectorAll('a[href*="/problems/"]'));
-
-      const links = allLinks.filter(isValidProblemLink);
+      const links = Array.from(
+        candidate.querySelectorAll(PROBLEM_LINK_SELECTOR),
+      ).filter(isValidProblemLink);
 
       if (links.length === 1) {
         return links[0];
@@ -233,7 +218,7 @@
   }
 
   function isProblemsetPage() {
-    return /^\/(problemset|problem-list|explore|studyplan|study-plan|tag|company)/.test(window.location.pathname);
+    return LISTING_PATH_PATTERN.test(window.location.pathname);
   }
 
   // --- Core Utilities ---
@@ -260,7 +245,7 @@
 
       if (isMatch) {
         // Prevent tagging child nodes if a parent container was already matched and hidden
-        if (el.closest(`[${FEATURE_ATTRIBUTE}]`)) {
+        if (el.closest(MANAGED_SELECTOR)) {
           continue;
         }
 
@@ -452,10 +437,8 @@
     const difficultyElements = findDifficultyTextElements(document.body).filter((el) => {
       const originalText = el.getAttribute("data-original-text");
       const currentText = el.textContent.trim();
-      return DIFFICULTIES.includes(originalText || currentText);
+      return DIFFICULTY_SET.has(originalText || currentText);
     });
-    let appliedCount = 0;
-
 
     difficultyElements.forEach((diffEl, index) => {
       const link = getProblemLinkForElement(diffEl);
@@ -464,19 +447,14 @@
 
 
       if (!slug) {
-        if (applyDifficultyReplacement(diffEl, "?", `listing:unknown_${index}`)) {
-          appliedCount++;
-        }
+        applyDifficultyReplacement(diffEl, "?", `listing:unknown_${index}`);
         return;
       }
 
       const displayRating = rating !== null ? rating : "?";
 
-      if (applyDifficultyReplacement(diffEl, displayRating, `listing:${slug}`)) {
-        appliedCount++;
-      }
+      applyDifficultyReplacement(diffEl, displayRating, `listing:${slug}`);
     });
-
   }
 
   // --- Feature Implementations ---
@@ -488,15 +466,12 @@
       // 1. Identify virtualized rows dynamically without relying on brittle inner classes
       const rows = findProblemsetRows();
 
-
-      let visibleCount = 0;
-
       for (let i = 0; i < rows.length; i++) {
         const row = rows[i];
 
         // 2. Find the anchor to extract the slug
         const linksInRow = Array.from(
-          row.querySelectorAll('a[href*="/problems/"]'),
+          row.querySelectorAll(PROBLEM_LINK_SELECTOR),
         );
 
 
@@ -529,7 +504,6 @@
           continue;
         }
 
-        const href = link.getAttribute("href") || link.href || "";
         const rowSlug = getProblemSlugFromLink(link);
         const rowRating = getRatingForSlug(rowSlug);
 
@@ -545,23 +519,6 @@
           ).length;
 
           if (unmanagedCount > 0) {
-            if (isVisibleElement(row) && visibleCount < 20) {
-              // Provide snippet of the row HTML
-              const snippet = row.outerHTML
-                ? row.outerHTML.substring(0, 200)
-                : "";
-
-              const allLinksInfo = linksInRow.map((l) => {
-                const h = l.getAttribute("href") || l.href || "";
-                const t = l.textContent.trim();
-                return `[href: ${h}, text: "${t}"]`;
-              });
-
-              console.log(`chosen href: ${href}`);
-
-              visibleCount++;
-            }
-
             difficultyElements.forEach((diffEl) => {
               applyDifficultyReplacement(
                 diffEl,
@@ -584,24 +541,13 @@
       (el) => {
         const originalText = el.getAttribute("data-original-text");
         const currentText = el.textContent.trim();
-        return DIFFICULTIES.includes(
-          originalText || currentText,
-        );
+        return DIFFICULTY_SET.has(originalText || currentText);
       },
     );
 
     const unmanagedDifficulties = difficultyElements.filter(
       (el) => !el.hasAttribute(FEATURE_ATTRIBUTE),
     );
-
-    // Only log once per unique slug or if new elements appeared
-    if (
-      state.lastLoggedProblemSlug !== slug ||
-      unmanagedDifficulties.length > 0
-    ) {
- // We don't have a fallback mechanism right now, it returns null
-      state.lastLoggedProblemSlug = slug;
-    }
 
     if (slug && state.lastProblemSlug && state.lastProblemSlug !== slug) {
       restoreDifficulty();
@@ -624,13 +570,10 @@
     // For now, we'll assume difficulty elements within the first visible problem container
     // or those that appear before any problem link rows are the main problem
 
-    // 2. Find related problems and process each one individually
-    let relatedProblemsProcessed = 0;
-
     if (unmanagedDifficulties.length > 0) {
 
       // For each unmanaged difficulty element, find its associated problem link
-      unmanagedDifficulties.forEach((diffEl, diffIndex) => {
+      unmanagedDifficulties.forEach((diffEl) => {
         // Strategy: Find the problem link that's in the same row/immediate container as this difficulty element.
         // We need to find the CORRECT link for THIS difficulty, not just any link in an ancestor.
         let nearestLink = null;
@@ -639,7 +582,7 @@
         let currentParent = diffEl.parentElement;
         if (currentParent) {
           const parentLinks = Array.from(
-            currentParent.querySelectorAll('a[href*="/problems/"]'),
+            currentParent.querySelectorAll(PROBLEM_LINK_SELECTOR),
           ).filter(isValidProblemLink);
 
           if (parentLinks.length > 0) {
@@ -654,7 +597,7 @@
 
           while (searchRoot && searchDepth < 6 && !nearestLink) {
             const allProblemLinks = Array.from(
-              searchRoot.querySelectorAll('a[href*="/problems/"]'),
+              searchRoot.querySelectorAll(PROBLEM_LINK_SELECTOR),
             ).filter(isValidProblemLink);
 
             if (allProblemLinks.length > 0) {
@@ -684,9 +627,6 @@
           }
         }
 
-        if (!nearestLink) {
-        }
-
         let effectiveSlug = null;
         let effectiveRating = null;
 
@@ -700,7 +640,6 @@
 
             effectiveSlug = linkedSlug;
             effectiveRating = linkedRating !== null ? linkedRating : "?";
-            relatedProblemsProcessed++;
 
           } else if (linkedSlug === slug) {
             // This difficulty belongs to the main problem
@@ -724,11 +663,6 @@
           }
         }
 
-        // === DIAGNOSTIC LOGGING ===
-        const rowHref = nearestLink
-          ? nearestLink.getAttribute("href") || nearestLink.href || ""
-          : "NO_LINK";
-
         // Apply the CORRECT rating for this specific element
         applyDifficultyReplacement(
           diffEl,
@@ -736,9 +670,6 @@
           `problem:${effectiveSlug}`,
         );
       });
-
-      if (relatedProblemsProcessed > 0) {
-      }
     }
 
     // 3. Update previously managed difficulty elements
@@ -748,7 +679,7 @@
       .forEach((el) => {
         const originalText = el.getAttribute("data-original-text");
 
-        if (!DIFFICULTIES.includes(originalText)) {
+        if (!DIFFICULTY_SET.has(originalText)) {
           return;
         }
 
@@ -758,7 +689,7 @@
 
         if (storedContext.startsWith(`problem:${slug}`)) {
           // This element belongs to the current page's main problem, update it
-          el.textContent = rating;
+          el.textContent = pageDisplayRating;
           el.setAttribute("data-problem-context", `problem:${slug}`);
         }
         // Elements for related problems keep their individual ratings
@@ -862,7 +793,7 @@
 
     while ((node = walk.nextNode())) {
       const text = node.nodeValue.trim();
-      if (DIFFICULTIES.includes(text)) {
+      if (DIFFICULTY_SET.has(text)) {
         const parent = node.parentElement;
         if (parent && !isInsideEditor(parent) && !elements.includes(parent)) {
           elements.push(parent);
@@ -959,6 +890,51 @@
   let currentSettings = {};
   let applyTimeout = null;
 
+  function getFallbackSettings() {
+    return window.CFModeSettings
+      ? window.CFModeSettings.DEFAULT_SETTINGS
+      : {
+          hideTopics: true,
+          hideHints: true,
+          hideCompanies: true,
+          hideDiscussion: true,
+          replaceDifficulty: true,
+          hideAcceptanceRate: true,
+          hideHardnessTag: false,
+        };
+  }
+
+  function getElementFromNode(node) {
+    return node?.nodeType === Node.ELEMENT_NODE ? node : node?.parentElement;
+  }
+
+  function isManagedNode(node) {
+    const el = getElementFromNode(node);
+    return Boolean(el?.closest?.(MANAGED_SELECTOR));
+  }
+
+  function hasUnmanagedNodes(nodes) {
+    for (let i = 0; i < nodes.length; i++) {
+      if (!isManagedNode(nodes[i])) {
+        return true;
+      }
+    }
+
+    return false;
+  }
+
+  function isRelevantCharacterDataMutation(mutation) {
+    const text = mutation.target.nodeValue
+      ? mutation.target.nodeValue.trim()
+      : "";
+
+    return (
+      RELEVANT_TEXT_MARKERS.some((marker) => text.includes(marker)) ||
+      DISCUSSION_MUTATION_PATTERN.test(text) ||
+      ACCEPTANCE_PERCENT_PATTERN.test(text)
+    );
+  }
+
   function applyFeatures() {
     if (!isProblemPage() && !isProblemsetPage()) return;
     featureRegistry.forEach((feature) => {
@@ -1051,76 +1027,21 @@
 
             if (!shouldTrigger) {
               for (const mutation of mutations) {
-                let targetEl = mutation.target;
-                if (targetEl && targetEl.nodeType !== Node.ELEMENT_NODE) {
-                  targetEl = targetEl.parentElement;
-                }
-
-                const isManaged =
-                  targetEl &&
-                  targetEl.closest &&
-                  targetEl.closest(`[${FEATURE_ATTRIBUTE}]`);
-
-                // Log the mutation specifics as requested
-
                 // Ignore mutations on nodes managed by CF Mode
-                if (isManaged) {
+                if (isManagedNode(mutation.target)) {
                   continue;
                 }
 
                 if (mutation.type === "childList") {
-                  let hasUnmanagedNodes = false;
-
-                  for (let i = 0; i < mutation.addedNodes.length; i++) {
-                    const node = mutation.addedNodes[i];
-                    const el =
-                      node.nodeType === Node.ELEMENT_NODE
-                        ? node
-                        : node.parentElement;
-                    if (
-                      !el ||
-                      (el.closest && !el.closest(`[${FEATURE_ATTRIBUTE}]`))
-                    ) {
-                      hasUnmanagedNodes = true;
-                      break;
-                    }
-                  }
-
-                  if (!hasUnmanagedNodes) {
-                    for (let i = 0; i < mutation.removedNodes.length; i++) {
-                      const node = mutation.removedNodes[i];
-                      const el =
-                        node.nodeType === Node.ELEMENT_NODE
-                          ? node
-                          : node.parentElement;
-                      if (
-                        !el ||
-                        (el.closest && !el.closest(`[${FEATURE_ATTRIBUTE}]`))
-                      ) {
-                        hasUnmanagedNodes = true;
-                        break;
-                      }
-                    }
-                  }
-
-                  if (hasUnmanagedNodes) {
+                  if (
+                    hasUnmanagedNodes(mutation.addedNodes) ||
+                    hasUnmanagedNodes(mutation.removedNodes)
+                  ) {
                     shouldTrigger = true;
                     break;
                   }
                 } else if (mutation.type === "characterData") {
-                  // Ignore characterData on unrelated things like timers
-                  // Only trigger if text matches a difficulty or acceptance keyword
-                  const text = mutation.target.nodeValue
-                    ? mutation.target.nodeValue.trim()
-                    : "";
-                  const isRelevantText =
-                    [...DIFFICULTIES, "Acceptance"].some((t) =>
-                      text.includes(t),
-                    ) ||
-                    /\bDiscuss(?:ion)?\b/.test(text) ||
-                    /^\d+(?:\.\d+)?%$/.test(text);
-
-                  if (isRelevantText) {
+                  if (isRelevantCharacterDataMutation(mutation)) {
                     shouldTrigger = true;
                     break;
                   }
@@ -1150,34 +1071,14 @@
       } catch (error) {
         console.error("[CF Mode] Error during initialization:", error);
         // Fall back to default settings
-        currentSettings = window.CFModeSettings
-          ? window.CFModeSettings.DEFAULT_SETTINGS
-          : {
-              hideTopics: true,
-              hideHints: true,
-              hideCompanies: true,
-              hideDiscussion: true,
-              replaceDifficulty: true,
-              hideAcceptanceRate: true,
-              hideHardnessTag: false,
-            };
+        currentSettings = getFallbackSettings();
         applyFeatures();
       }
     })
     .catch((error) => {
       console.error("[CF Mode] Failed to load ratings:", error);
       ratingsMap = {};
-      currentSettings = window.CFModeSettings
-        ? window.CFModeSettings.DEFAULT_SETTINGS
-        : {
-            hideTopics: true,
-            hideHints: true,
-            hideCompanies: true,
-            hideDiscussion: true,
-            replaceDifficulty: true,
-            hideAcceptanceRate: true,
-            hideHardnessTag: false,
-          };
+      currentSettings = getFallbackSettings();
       applyFeatures();
     });
 
