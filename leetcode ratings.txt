@@ -15908,3 +15908,94 @@ May 31, 2026
  325	
 3945	 Digit Frequency Score  Weekly Contest 504
 hash table math
+today
+ 2511	
+4029	leetcode.com Minimum Operations to Make a Rotated Palindrome II
+
+yesterday
+ 2199	
+4027	leetcode.com Elevator Requests III   Weekly Contest 515
+
+yesterday
+ 1657	
+4026	leetcode.com Maximum Gap Between Stations   Weekly Contest 515
+
+yesterday
+ 1404	
+4025	leetcode.com Minimize the Maximum Waiting Time in Synchronized Traffic Lights   Weekly Contest 515
+
+yesterday
+ 556	
+4024	leetcode.com Nearest Available Drone   Weekly Contest 515
+
+Aug. 15, 2026
+ 2257	
+4023	leetcode.com Elevator Requests II   Biweekly Contest 189
+
+Aug. 15, 2026
+ 1902	
+4022	leetcode.com K-th Digit in Infinite String   Biweekly Contest 189
+
+Aug. 15, 2026
+ 1480	
+4021	leetcode.com Minimum Operations to Make a Rotated Palindrome I   Biweekly Contest 189
+
+Aug. 15, 2026
+ 374	
+4020	leetcode.com Elevator Requests I   Biweekly Contest 189
+
+Aug. 14, 2026
+ 1974	
+4019	leetcode.com Merge Close Characters II
+
+Aug. 11, 2026
+ 2554	
+4018	leetcode.com Total Sum of Interaction Cost in Tree Groups II
+
+Aug. 9, 2026
+ 2511	
+4017	leetcode.com Peaks in Array II   Weekly Contest 514
+
+Aug. 9, 2026
+ 1937	
+4016	leetcode.com Maximum Area of Two Non-Overlapping Square Submatrices   Weekly Contest 514
+
+Aug. 9, 2026
+ 1468	
+4015	leetcode.com Weighted Sum of a Tree   Weekly Contest 514
+
+Aug. 9, 2026
+ 519	
+4014	leetcode.com Minimum Total Price After Applying Discounts   Weekly Contest 514
+
+Aug. 2, 2026
+ 2168	
+4013	leetcode.com Count Subarrays With Even Odd Ratio II   Weekly Contest 513
+
+Aug. 2, 2026
+ 1734	
+4012	leetcode.com Count of Unfinished Tasks After Each Shift   Weekly Contest 513
+
+Aug. 2, 2026
+ 1290	
+4011	leetcode.com Count Subarrays With Even Odd Ratio I   Weekly Contest 513
+
+Aug. 2, 2026
+ 754	
+4010	leetcode.com Maximize Pair Strength Using GCD   Weekly Contest 513
+
+Aug. 1, 2026
+ 2495	
+4009	leetcode.com Minimum Possible Maximum Waiting Time   Biweekly Contest 188
+
+Aug. 1, 2026
+ 1765	
+4008	leetcode.com Minimum Initial Strength to Defeat All Monsters   Biweekly Contest 188
+
+Aug. 1, 2026
+ 1909	
+4007	leetcode.com Widest Possible Fence   Biweekly Contest 188
+
+Aug. 1, 2026
+ 363	
+4006	leetcode.com Count Valid Prefixes   Biweekly Contest 188
